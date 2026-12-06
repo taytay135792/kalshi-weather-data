@@ -36,6 +36,10 @@ CITIES = {
     "Boston":  {"station": "KBOS", "lat": 42.3606, "lon": -71.0097,  "lst": -5, "series": "KXHIGHTBOS"},
     "LA":      {"station": "KLAX", "lat": 33.9382, "lon": -118.3866, "lst": -8, "series": "KXHIGHLAX"},
     "Seattle": {"station": "KSEA", "lat": 47.4447, "lon": -122.3144, "lst": -8, "series": "KXHIGHTSEA"},
+    # NYC settles on Central Park (KNYC), not an airport.
+    "NYC":     {"station": "KNYC", "lat": 40.7790, "lon": -73.9692,  "lst": -5, "series": "KXHIGHNY"},
+    # Chicago settles on Midway (KMDW), not O'Hare.
+    "Chicago": {"station": "KMDW", "lat": 41.7861, "lon": -87.7522,  "lst": -6, "series": "KXHIGHCHI"},
 }
 
 # Deterministic models on Open-Meteo. Each entry lists alternative model ids;
