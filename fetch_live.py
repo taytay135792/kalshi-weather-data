@@ -17,6 +17,7 @@ import json
 import os
 import re
 import time
+import urllib.error
 import urllib.parse
 
 import fetch_forecasts as ff
@@ -25,7 +26,9 @@ UTC = dt.timezone.utc
 CITIES = ff.CITIES
 # IEM network for each station (IEM ids drop the leading K)
 IEM_NET = {"KBOS": "MA_ASOS", "KLAX": "CA_ASOS", "KSEA": "WA_ASOS", "KNYC": "NY_ASOS", "KMDW": "IL_ASOS"}
-CURVE_MODELS = {"hrrr": ["ncep_hrrr_conus", "gfs_hrrr"], "nbm": ["ncep_nbm_conus"], "gfs": ["ncep_gfs_seamless", "gfs_seamless"]}
+# GFS first, so a model that turns out to be a copy of GFS is the one dropped.
+CURVE_MODELS = {"gfs": ["ncep_gfs_seamless", "gfs_seamless"], "nbm": ["ncep_nbm_conus"],
+                "hrrr": ["ncep_hrrr_conus", "gfs_hrrr"], "rrfs": ff.OPEN_METEO_MODELS["rrfs"]}
 
 
 def c_to_f(c):
@@ -107,6 +110,8 @@ def fetch_curves(city, day, errors):
     out = {}
     for name, ids in CURVE_MODELS.items():
         for mid in ids:
+            if mid in ff.REJECTED_MODEL_IDS:
+                continue
             try:
                 d = ff.get_json(ff.open_meteo_url("https://api.open-meteo.com/v1/forecast", city, day, mid))
                 h = d.get("hourly", {})
@@ -115,9 +120,18 @@ def fetch_curves(city, day, errors):
                 if len(pts) >= 20:
                     out[name] = {"model_id": mid, "points": pts}
                     break
+            except urllib.error.HTTPError as ex:
+                if ex.code == 400:
+                    ff.REJECTED_MODEL_IDS.add(mid)
+                errors.append(f"{city} curve {mid}: {ex}")
             except Exception as ex:
                 errors.append(f"{city} curve {mid}: {ex}")
             time.sleep(0.3)
+    try:
+        kept = ff.drop_duplicates({k: dict(map(tuple, v["points"])) for k, v in out.items()}, city, errors, label="curve")
+        out = {k: v for k, v in out.items() if k in kept}
+    except Exception as ex:
+        errors.append(f"{city} curve duplicate check failed: {ex}")
     return out
 
 

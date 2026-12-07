@@ -44,10 +44,13 @@ CITIES = {
 
 # Deterministic models on Open-Meteo. Each entry lists alternative model ids;
 # the first one that returns a full day of data is used.
+# NAM was retired by NOAA on Nov 3, 2026 (NWS SCN 26-47) and is no longer listed.
+# RRFS replaced it; Open-Meteo serves RRFS but its docs do not give the model id,
+# so several likely ids are tried and the one that works is recorded as model_id.
 OPEN_METEO_MODELS = {
     "gfs":         ["ncep_gfs_seamless", "gfs_seamless"],
     "hrrr":        ["ncep_hrrr_conus", "gfs_hrrr"],
-    "nam":         ["ncep_nam_conus"],
+    "rrfs":        ["ncep_rrfs_conus", "ncep_rrfs_north_america", "ncep_rrfs", "rrfs_conus", "rrfs"],
     "nbm_om":      ["ncep_nbm_conus"],
     "ecmwf":       ["ecmwf_ifs025", "ecmwf_ifs"],
     "ecmwf_aifs":  ["ecmwf_aifs025_single", "ecmwf_aifs025"],
@@ -79,7 +82,7 @@ def http_get(url, accept="application/json", tries=4, timeout=45):
                 return r.read()
         except urllib.error.HTTPError as e:
             last = e
-            if e.code == 404:
+            if e.code in (400, 404):  # bad request / not found: retrying will not help
                 raise
             time.sleep(3 * (i + 1) if e.code != 429 else 8 * (i + 1))
         except Exception as e:  # network hiccup
@@ -144,11 +147,40 @@ def open_meteo_url(base, city, day, model):
     return f"{base}?{urllib.parse.urlencode(q)}"
 
 
+def window_series(times, temps, start, end):
+    """{unix time: temp} for the hours in [start, end)."""
+    s, e = start.timestamp(), end.timestamp()
+    return {t: v for t, v in zip(times, temps) if v is not None and s <= t < e}
+
+
+def same_series(a, b, tol=0.05):
+    """True if two hourly series are the same forecast (one model standing in for another)."""
+    common = set(a) & set(b)
+    return len(common) >= 12 and all(abs(a[t] - b[t]) <= tol for t in common)
+
+
+def drop_duplicates(series, city, errors, label="model"):
+    """Keep the first of any group of identical series; log the ones dropped. Returns kept names."""
+    kept = []
+    for name in series:
+        twin = next((k for k in kept if same_series(series[name], series[k])), None)
+        if twin:
+            errors.append(f"{city} {label} {name} dropped: identical to {twin} (the data source is substituting one model for another)")
+        else:
+            kept.append(name)
+    return kept
+
+
+REJECTED_MODEL_IDS = set()  # ids Open-Meteo refused (HTTP 400) in this run; not retried for other cities
+
+
 def fetch_models(city, day, errors):
     start, end = lst_window(city, day)
-    out = {}
+    out, series = {}, {}
     for name, ids in OPEN_METEO_MODELS.items():
         for mid in ids:
+            if mid in REJECTED_MODEL_IDS:
+                continue
             try:
                 d = get_json(open_meteo_url("https://api.open-meteo.com/v1/forecast", city, day, mid))
                 h = d.get("hourly", {})
@@ -156,10 +188,21 @@ def fetch_models(city, day, errors):
                 mx, n = max_in_window(h.get("time", []), h.get(key, []), start, end)
                 if mx is not None:
                     out[name] = {"model_id": mid, "max_f": r1(mx), "hours": n}
+                    series[name] = window_series(h.get("time", []), h.get(key, []), start, end)
                     break
+                errors.append(f"{city} open-meteo {mid}: only {n} hours for the day")
+            except urllib.error.HTTPError as e:
+                if e.code == 400:
+                    REJECTED_MODEL_IDS.add(mid)
+                errors.append(f"{city} open-meteo {mid}: {e}")
             except Exception as e:
                 errors.append(f"{city} open-meteo {mid}: {e}")
             time.sleep(0.3)
+    try:
+        kept = drop_duplicates(series, city, errors)
+        out = {k: v for k, v in out.items() if k in kept}
+    except Exception as e:  # never let the check itself stop the run
+        errors.append(f"{city} duplicate check failed: {e}")
     return out
 
 
