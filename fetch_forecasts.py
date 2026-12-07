@@ -276,6 +276,17 @@ def fetch_iem_bulletin(pil, errors):
         return url, None
 
 
+def fetch_nam_mos(st, station, day, errors, max_age_h=24):
+    """NAM MOS ('MET' bulletin): station-specific guidance from NOAA's NAM model, read the
+    same way as GFS MOS. Never raises, so a problem here cannot stop the nightly run."""
+    try:
+        u, t = fetch_iem_bulletin(f"MET{st}", errors)
+        return bulletin_result(t, station, day, u, max_age_h=max_age_h)
+    except Exception as e:
+        errors.append(f"NAM MOS MET{st}: {e}")
+        return {"error": str(e)}
+
+
 def bulletin_result(text, station, day, source, max_age_h=24):
     block = station_block(text, station) if text else None
     if not block:
@@ -362,6 +373,7 @@ def summarize(city_data):
     ens_members = [x for v in city_data["ensembles"].values() for x in v["members"]]
     nbm = city_data.get("nbm", {})
     mos = city_data.get("gfs_mos", {})
+    nam = city_data.get("nam_mos") or {}
     return {
         "models_mean_f": r1(statistics.fmean(models)) if models else None,
         "models_sd_f": r1(statistics.pstdev(models)) if len(models) > 1 else None,
@@ -372,6 +384,7 @@ def summarize(city_data):
         "nbm_max_f": None if nbm.get("stale") else nbm.get("max_f"),
         "nbm_sd_f": None if nbm.get("stale") else nbm.get("sd_f"),
         "gfs_mos_max_f": None if mos.get("stale") else mos.get("max_f"),
+        "nam_mos_max_f": None if nam.get("stale") else nam.get("max_f"),
         "nws_high_f": city_data.get("nws", {}).get("daytime_high_f"),
     }
 
@@ -405,6 +418,7 @@ def main():
                 cd["nbm"] = alt
         u, t = fetch_iem_bulletin(f"MAV{st}", errors)
         cd["gfs_mos"] = bulletin_result(t, c["station"], day, u)
+        cd["nam_mos"] = fetch_nam_mos(st, c["station"], day, errors)
         cd["nws"] = fetch_nws(city, day, errors)
         cd["summary"] = summarize(cd)
         forecast["cities"][city] = cd
