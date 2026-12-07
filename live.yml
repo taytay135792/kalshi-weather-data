@@ -1,4 +1,4 @@
-name: Live same-day data
+name: .github/workflows/Live same-day data
 
 # Times are UTC. In winter (PST): 11:20 / 11:50 UTC = 3:20 / 3:50 AM PT (pre-dawn re-forecast),
 # then observations every 30 minutes from 4:10 AM to 5:40 PM PT. One hour later in summer (PDT).
