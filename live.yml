@@ -1,0 +1,56 @@
+name: Live same-day data
+
+# Times are UTC. In winter (PST): 11:20 / 11:50 UTC = 3:20 / 3:50 AM PT (pre-dawn re-forecast),
+# then observations every 30 minutes from 4:10 AM to 5:40 PM PT. One hour later in summer (PDT).
+on:
+  schedule:
+    - cron: "20 11 * * *"
+    - cron: "50 11 * * *"
+    - cron: "10,40 12-23 * * *"
+    - cron: "10,40 0-1 * * *"
+  push:
+    branches: [main]
+    paths: ["fetch_live.py", ".github/workflows/live.yml"]
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "am (pre-dawn forecast + obs) or obs"
+        default: "obs"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: live-data
+  cancel-in-progress: false
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Pick mode
+        id: mode
+        run: |
+          MODE="obs"
+          case "${{ github.event_name }}:${{ github.event.schedule }}" in
+            "schedule:20 11 * * *"|"schedule:50 11 * * *"|push:*) MODE="am" ;;
+            workflow_dispatch:*) MODE="${{ github.event.inputs.mode }}" ;;
+          esac
+          echo "mode=$MODE" >> "$GITHUB_OUTPUT"
+      - name: Fetch live data
+        run: python fetch_live.py --mode ${{ steps.mode.outputs.mode }}
+      - name: Commit results
+        if: always()
+        run: |
+          git config user.name "forecast-bot"
+          git config user.email "forecast-bot@users.noreply.github.com"
+          git add data
+          git diff --cached --quiet && exit 0
+          git commit -m "Live data (${{ steps.mode.outputs.mode }}) $(date -u +%Y-%m-%dT%H:%MZ)"
+          for i in 1 2 3; do git pull --rebase --quiet && git push && exit 0; sleep 5; done
+          exit 1
