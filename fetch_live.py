@@ -183,6 +183,7 @@ def morning_forecast(day, out_dir, lamp):
                 cd["nbm"] = alt
         u, t = ff.fetch_iem_bulletin(f"MAV{st}", errors)
         cd["gfs_mos"] = ff.bulletin_result(t, c["station"], day, u, max_age_h=12)
+        cd["nam_mos"] = ff.fetch_nam_mos(st, c["station"], day, errors, max_age_h=12)
         cd["nws"] = ff.fetch_nws(city, day, errors)
         cd["lamp"] = {k: v for k, v in lamp.get(city, {}).items() if k != "points"}
         cd["summary"] = ff.summarize(cd)
