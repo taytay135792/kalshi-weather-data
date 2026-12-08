@@ -42,6 +42,15 @@ CITIES = {
     "Chicago": {"station": "KMDW", "lat": 41.7861, "lon": -87.7522,  "lst": -6, "series": "KXHIGHCHI"},
 }
 
+# Daily LOW temperature markets (added Dec 7, 2026). Same climate day as the highs
+# (midnight to midnight local standard time); settle on CLINYC / CLITTN / CLIATL.
+LOWS = {
+    "NYC low":     {"station": "KNYC", "lat": 40.7790, "lon": -73.9692, "lst": -5, "series": "KXLOWTNYC"},
+    "Trenton low": {"station": "KTTN", "lat": 40.2767, "lon": -74.8135, "lst": -5, "series": "KXLOWTTTN"},
+    "Atlanta low": {"station": "KATL", "lat": 33.6367, "lon": -84.4281, "lst": -5, "series": "KXLOWTATL"},
+}
+ALL = {**CITIES, **LOWS}
+
 # Deterministic models on Open-Meteo. Each entry lists alternative model ids;
 # the first one that returns a full day of data is used.
 # NAM was retired by NOAA on Nov 3, 2026 (NWS SCN 26-47) and is no longer listed.
@@ -97,7 +106,7 @@ def get_json(url, **kw):
 
 def lst_window(city, day):
     """UTC start/end of the NWS climate day (local standard time) for `day`."""
-    off = dt.timezone(dt.timedelta(hours=CITIES[city]["lst"]))
+    off = dt.timezone(dt.timedelta(hours=ALL[city]["lst"]))
     start = dt.datetime.combine(day, dt.time(0, 0), off).astimezone(UTC)
     return start, start + dt.timedelta(days=1)
 
@@ -123,11 +132,11 @@ def stats(values):
     }
 
 
-def max_in_window(times, temps, start, end, min_hours=20):
-    """Max of hourly values whose time is in [start, end). Needs most hours present."""
+def max_in_window(times, temps, start, end, min_hours=20, agg=max):
+    """Max (or, with agg=min, min) of hourly values whose time is in [start, end). Needs most hours present."""
     s, e = start.timestamp(), end.timestamp()
     vals = [t for ts, t in zip(times, temps) if t is not None and s <= ts < e]
-    return (max(vals) if len(vals) >= min_hours else None), len(vals)
+    return (agg(vals) if len(vals) >= min_hours else None), len(vals)
 
 
 def kalshi_code(day):
@@ -136,7 +145,7 @@ def kalshi_code(day):
 
 # ---------------------------------------------------------------- Open-Meteo
 def open_meteo_url(base, city, day, model):
-    c = CITIES[city]
+    c = ALL[city]
     q = {
         "latitude": c["lat"], "longitude": c["lon"], "hourly": "temperature_2m",
         "temperature_unit": "fahrenheit", "timezone": "GMT", "timeformat": "unixtime",
@@ -174,7 +183,9 @@ def drop_duplicates(series, city, errors, label="model"):
 REJECTED_MODEL_IDS = set()  # ids Open-Meteo refused (HTTP 400) in this run; not retried for other cities
 
 
-def fetch_models(city, day, errors):
+def fetch_models(city, day, errors, agg=max):
+    """Each model's daily max (or min, with agg=min) over the climate day."""
+    field = "max_f" if agg is max else "min_f"
     start, end = lst_window(city, day)
     out, series = {}, {}
     for name, ids in OPEN_METEO_MODELS.items():
@@ -185,9 +196,9 @@ def fetch_models(city, day, errors):
                 d = get_json(open_meteo_url("https://api.open-meteo.com/v1/forecast", city, day, mid))
                 h = d.get("hourly", {})
                 key = "temperature_2m" if "temperature_2m" in h else f"temperature_2m_{mid}"
-                mx, n = max_in_window(h.get("time", []), h.get(key, []), start, end)
+                mx, n = max_in_window(h.get("time", []), h.get(key, []), start, end, agg=agg)
                 if mx is not None:
-                    out[name] = {"model_id": mid, "max_f": r1(mx), "hours": n}
+                    out[name] = {"model_id": mid, field: r1(mx), "hours": n}
                     series[name] = window_series(h.get("time", []), h.get(key, []), start, end)
                     break
                 errors.append(f"{city} open-meteo {mid}: only {n} hours for the day")
@@ -206,7 +217,7 @@ def fetch_models(city, day, errors):
     return out
 
 
-def fetch_ensembles(city, day, errors):
+def fetch_ensembles(city, day, errors, agg=max):
     start, end = lst_window(city, day)
     out = {}
     for name, ids in ENSEMBLES.items():
@@ -218,7 +229,7 @@ def fetch_ensembles(city, day, errors):
                 members = [k for k in h if k.startswith("temperature_2m")]
                 maxes = []
                 for k in members:
-                    mx, _ = max_in_window(times, h[k], start, end)
+                    mx, _ = max_in_window(times, h[k], start, end, agg=agg)
                     if mx is not None:
                         maxes.append(mx)
                 if len(maxes) >= 5:
@@ -231,10 +242,12 @@ def fetch_ensembles(city, day, errors):
 
 
 # ---------------------------------------------------------------- NWS text bulletins
-def parse_bulletin(block, day):
+def parse_bulletin(block, day, kind="max"):
     """Parse an NBM 'NBS' or GFS MOS 'MAV' station block.
-    Returns (run_time_utc, max_for_day, sd_for_day). The daytime max for a local
-    date sits under the 00 UTC column at the start of the NEXT UTC date."""
+    Returns (run_time_utc, value_for_day, sd_for_day). The daytime max for a local
+    date sits under the 00 UTC column at the start of the NEXT UTC date; with
+    kind="min", the overnight min ending that morning sits under the 12 UTC column
+    of the date itself (for US stations; the guidance min covers roughly 7 PM-8 AM local)."""
     lines = block.splitlines()
     head = next((l for l in lines if re.search(r"\d\d/\d\d/\d{4}\s+\d{4}\s+UTC", l)), None)
     if not head:
@@ -260,7 +273,8 @@ def parse_bulletin(block, day):
         prev = hr
     target_col = None
     for i, (_, hr) in enumerate(cols):
-        if hr == 0 and dates[i] == day + dt.timedelta(days=1):
+        if (kind == "max" and hr == 0 and dates[i] == day + dt.timedelta(days=1)) or \
+           (kind == "min" and hr == 12 and dates[i] == day):
             target_col = cols[i][0]
             break
     if target_col is None:
@@ -330,29 +344,37 @@ def fetch_nam_mos(st, station, day, errors, max_age_h=24):
         return {"error": str(e)}
 
 
-def bulletin_result(text, station, day, source, max_age_h=24):
+def bulletin_result(text, station, day, source, max_age_h=24, kind="max"):
     block = station_block(text, station) if text else None
     if not block:
         return {"source": source, "error": f"{station} block not found"}
-    run, mx, sd = parse_bulletin(block, day)
+    run, mx, sd = parse_bulletin(block, day, kind)
     age = None if run is None else round((dt.datetime.now(UTC) - run).total_seconds() / 3600, 1)
     res = {"source": source, "run_utc": run.isoformat() if run else None, "age_hours": age,
-           "max_f": mx, "sd_f": sd}
+           ("max_f" if kind == "max" else "min_f"): mx, "sd_f": sd}
     if age is not None and age > max_age_h:
         res["stale"] = True
     return res
 
 
 # ---------------------------------------------------------------- NWS forecast API
-def fetch_nws(city, day, errors):
-    c = CITIES[city]
+def fetch_nws(city, day, errors, kind="max"):
+    """NWS forecast for the day: the daytime high, or with kind="min" the overnight low
+    from the night period that starts the evening before (the low usually comes near dawn)."""
+    c = ALL[city]
     try:
         p = get_json(f"https://api.weather.gov/points/{c['lat']},{c['lon']}", accept="application/geo+json")
         props = p["properties"]
         out = {}
         fc = get_json(props["forecast"], accept="application/geo+json")["properties"]
+        prev = (day - dt.timedelta(days=1)).isoformat()
         for per in fc.get("periods", []):
-            if per.get("isDaytime") and per["startTime"][:10] == day.isoformat():
+            if kind == "min" and not per.get("isDaytime") and per["startTime"][:10] == prev:
+                out["overnight_low_f"] = per["temperature"]
+                out["period_name"] = per.get("name")
+                out["short_forecast"] = per.get("shortForecast")
+                break
+            if kind == "max" and per.get("isDaytime") and per["startTime"][:10] == day.isoformat():
                 out["daytime_high_f"] = per["temperature"]
                 out["period_name"] = per.get("name")
                 out["short_forecast"] = per.get("shortForecast")
@@ -365,7 +387,7 @@ def fetch_nws(city, day, errors):
             t = dt.datetime.fromisoformat(per["startTime"]).astimezone(UTC)
             if start <= t < end and per.get("temperature") is not None:
                 vals.append(per["temperature"])
-        out["hourly_max_f"] = max(vals) if len(vals) >= 20 else None
+        out["hourly_max_f" if kind == "max" else "hourly_min_f"] = (max(vals) if kind == "max" else min(vals)) if len(vals) >= 20 else None
         return out
     except Exception as e:
         errors.append(f"{city} NWS API: {e}")
@@ -432,6 +454,55 @@ def summarize(city_data):
     }
 
 
+def summarize_low(city_data):
+    """Summary for a daily LOW market: the same sources as the highs, each giving its minimum."""
+    models = [v["min_f"] for v in city_data["models"].values()]
+    ens_members = [x for v in city_data["ensembles"].values() for x in v["members"]]
+    nbm = city_data.get("nbm", {})
+    mos = city_data.get("gfs_mos", {})
+    return {
+        "kind": "low",
+        "models_mean_f": r1(statistics.fmean(models)) if models else None,
+        "models_sd_f": r1(statistics.pstdev(models)) if len(models) > 1 else None,
+        "models_count": len(models),
+        "ensemble_mean_f": r1(statistics.fmean(ens_members)) if ens_members else None,
+        "ensemble_sd_f": r1(statistics.pstdev(ens_members)) if len(ens_members) > 1 else None,
+        "ensemble_members": len(ens_members),
+        "nbm_min_f": None if nbm.get("stale") else nbm.get("min_f"),
+        "nbm_sd_f": None if nbm.get("stale") else nbm.get("sd_f"),
+        "gfs_mos_min_f": None if mos.get("stale") else mos.get("min_f"),
+        "nws_low_f": city_data.get("nws", {}).get("overnight_low_f"),
+    }
+
+
+def low_forecast(city, day, nbm_url, nbm_text, errors, max_age_h=24):
+    """Everything for one daily LOW market. Never raises."""
+    c = ALL[city]
+    cd = {"station": c["station"], "kind": "low"}
+    try:
+        cd["models"] = fetch_models(city, day, errors, agg=min)
+        cd["ensembles"] = fetch_ensembles(city, day, errors, agg=min)
+        st = c["station"][1:]
+        if nbm_text:
+            cd["nbm"] = bulletin_result(nbm_text, c["station"], day, nbm_url, max_age_h, kind="min")
+        if not nbm_text or cd["nbm"].get("min_f") is None or cd["nbm"].get("stale"):
+            u, t = fetch_iem_bulletin(f"NBS{st}", errors)
+            alt = bulletin_result(t, c["station"], day, u, max_age_h, kind="min")
+            if alt.get("min_f") is not None and not alt.get("stale"):
+                cd["nbm"] = alt
+            elif "nbm" not in cd:
+                cd["nbm"] = alt
+        u, t = fetch_iem_bulletin(f"MAV{st}", errors)
+        cd["gfs_mos"] = bulletin_result(t, c["station"], day, u, max_age_h, kind="min")
+        cd["nws"] = fetch_nws(city, day, errors, kind="min")
+        cd["summary"] = summarize_low(cd)
+    except Exception as e:
+        errors.append(f"{city} low forecast failed: {e}")
+        cd.setdefault("models", {}); cd.setdefault("ensembles", {})
+        cd["summary"] = summarize_low(cd)
+    return cd
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--date", help="target date YYYY-MM-DD (default: tomorrow PT)")
@@ -443,7 +514,7 @@ def main():
 
     nbm_url, nbm_text = fetch_nbm_file(errors)
     forecast = {"target_date": day.isoformat(), "generated_at_utc": now.isoformat(timespec="seconds"),
-                "note": "Weather only. Daily highs are for the NWS climate day (midnight to midnight local standard time).",
+                "note": "Weather only. Daily highs and lows are for the NWS climate day (midnight to midnight local standard time). Entries named '<city> low' are daily LOW markets.",
                 "cities": {}, "errors": errors}
     for city, c in CITIES.items():
         cd = {"station": c["station"]}
@@ -465,10 +536,12 @@ def main():
         cd["nws"] = fetch_nws(city, day, errors)
         cd["summary"] = summarize(cd)
         forecast["cities"][city] = cd
+    for city in LOWS:
+        forecast["cities"][city] = low_forecast(city, day, nbm_url, nbm_text, errors)
 
     kalshi = {"target_date": day.isoformat(), "generated_at_utc": dt.datetime.now(UTC).isoformat(timespec="seconds"),
               "markets": {}, "recent_results": {}, "errors": []}
-    for city, c in CITIES.items():
+    for city, c in ALL.items():
         ev, mk = kalshi_markets(c["series"], day, kalshi["errors"])
         kalshi["markets"][city] = {"event_ticker": ev, "markets": mk}
         res = []
@@ -497,8 +570,8 @@ def main():
     print(f"  weather errors: {len(errors)}, kalshi errors: {len(kalshi['errors'])}")
     for e in errors + kalshi["errors"]:
         print("   -", e)
-    ok = all(cd["summary"]["models_count"] > 0 or cd["summary"]["nbm_max_f"] is not None
-             for cd in forecast["cities"].values())
+    ok = all(forecast["cities"][c]["summary"]["models_count"] > 0 or forecast["cities"][c]["summary"].get("nbm_max_f") is not None
+             for c in CITIES)
     sys.exit(0 if ok else 1)
 
 

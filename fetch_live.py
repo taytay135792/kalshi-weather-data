@@ -24,8 +24,10 @@ import fetch_forecasts as ff
 
 UTC = dt.timezone.utc
 CITIES = ff.CITIES
+ALL = ff.ALL  # highs and the daily-low markets
 # IEM network for each station (IEM ids drop the leading K)
-IEM_NET = {"KBOS": "MA_ASOS", "KLAX": "CA_ASOS", "KSEA": "WA_ASOS", "KNYC": "NY_ASOS", "KMDW": "IL_ASOS"}
+IEM_NET = {"KBOS": "MA_ASOS", "KLAX": "CA_ASOS", "KSEA": "WA_ASOS", "KNYC": "NY_ASOS", "KMDW": "IL_ASOS",
+           "KTTN": "NJ_ASOS", "KATL": "GA_ASOS"}
 # GFS first, so a model that turns out to be a copy of GFS is the one dropped.
 CURVE_MODELS = {"gfs": ["ncep_gfs_seamless", "gfs_seamless"], "nbm": ["ncep_nbm_conus"],
                 "hrrr": ["ncep_hrrr_conus", "gfs_hrrr"], "rrfs": ff.OPEN_METEO_MODELS["rrfs"]}
@@ -37,17 +39,18 @@ def c_to_f(c):
 
 def today_climate(city, now):
     """The climate day (local standard time) that `now` falls in."""
-    off = dt.timezone(dt.timedelta(hours=CITIES[city]["lst"]))
+    off = dt.timezone(dt.timedelta(hours=ALL[city]["lst"]))
     return now.astimezone(off).date()
 
 
 # ---------------------------------------------------------------- observations
-def six_hour_max(raw, obs_time):
-    """6-hour max group '1snTTT' in METAR remarks (tenths of deg C). Returns (start, end, degF)."""
+def six_hour_max(raw, obs_time, group="1"):
+    """6-hour max group '1snTTT' (or min group '2snTTT' with group="2") in METAR remarks
+    (tenths of deg C). Returns (start, end, degF)."""
     if not raw or " RMK" not in raw:
         return None
     rmk = raw.split(" RMK", 1)[1]
-    m = re.search(r"\s1([01])(\d{3})(?=\s|$)", rmk)
+    m = re.search(r"\s" + group + r"([01])(\d{3})(?=\s|$)", rmk)
     if not m:
         return None
     c = int(m.group(2)) / 10.0 * (-1 if m.group(1) == "1" else 1)
@@ -55,7 +58,7 @@ def six_hour_max(raw, obs_time):
 
 
 def fetch_obs(city, now, errors):
-    c = CITIES[city]
+    c = ALL[city]
     st = c["station"]
     day = today_climate(city, now)
     start, end = ff.lst_window(city, day)
@@ -65,7 +68,7 @@ def fetch_obs(city, now, errors):
         q = urllib.parse.urlencode({"start": start.isoformat().replace("+00:00", "Z"),
                                      "end": min(now, end).isoformat(timespec="seconds").replace("+00:00", "Z")})
         d = ff.get_json(f"https://api.weather.gov/stations/{st}/observations?{q}", accept="application/geo+json")
-        six = []
+        six, six_min = [], []
         for f in d.get("features", []):
             p = f.get("properties", {})
             t = dt.datetime.fromisoformat(p["timestamp"]).astimezone(UTC)
@@ -74,10 +77,15 @@ def fetch_obs(city, now, errors):
             sm = six_hour_max(p.get("rawMessage"), t)
             if sm and sm[0] >= start - dt.timedelta(minutes=15):
                 six.append(sm[2])
+            sn = six_hour_max(p.get("rawMessage"), t, group="2")
+            if sn and sn[0] >= start - dt.timedelta(minutes=15):
+                six_min.append(sn[2])
         out["obs"].sort()
         temps = [x[1] for x in out["obs"] if x[1] is not None]
         out["nws_max_f"] = max(temps) if temps else None
         out["six_hour_max_f"] = max(six) if six else None
+        out["nws_min_f"] = min(temps) if temps else None
+        out["six_hour_min_f"] = min(six_min) if six_min else None
         last = next((x for x in reversed(out["obs"]) if x[1] is not None), None)
         if last:
             out["current_f"], out["current_utc"] = last[1], dt.datetime.fromtimestamp(last[0], UTC).isoformat()
@@ -90,6 +98,7 @@ def fetch_obs(city, now, errors):
         if rows:
             r = rows[0]
             out["iem_max_f"] = r.get("max_tmpf")
+            out["iem_min_f"] = r.get("min_tmpf")
             out["iem_local_valid"] = r.get("local_valid")
             out["iem_tmpf"] = r.get("tmpf")
             lv = (r.get("local_valid") or "")[:10]
@@ -100,6 +109,10 @@ def fetch_obs(city, now, errors):
              out.get("iem_max_f") if out.get("iem_same_day") else None]
     cands = [x for x in cands if isinstance(x, (int, float))]
     out["high_so_far_f"] = max(cands) if cands else None
+    lows = [out.get("nws_min_f"), out.get("six_hour_min_f"),
+            out.get("iem_min_f") if out.get("iem_same_day") else None]
+    lows = [x for x in lows if isinstance(x, (int, float))]
+    out["low_so_far_f"] = min(lows) if lows else None
     return out
 
 
@@ -138,7 +151,7 @@ def fetch_curves(city, day, errors):
 # ---------------------------------------------------------------- LAMP
 def fetch_lamp(city, day, errors):
     """GFS-LAMP hourly temperatures (station-specific, refreshed every hour) via the IEM MOS archive."""
-    st = CITIES[city]["station"]
+    st = ALL[city]["station"]
     start, end = ff.lst_window(city, day)
     try:
         d = ff.get_json(f"https://mesonet.agron.iastate.edu/api/1/mos.json?station={st}&model=LAV")
@@ -157,7 +170,8 @@ def fetch_lamp(city, day, errors):
                 pts.append([int(t.timestamp()), float(tmp)])
         pts.sort()
         res = {"source": "IEM mos.json model=LAV", "runtime": run, "points": pts,
-               "hours": len(pts), "max_f": max(p[1] for p in pts) if pts else None}
+               "hours": len(pts), "max_f": max(p[1] for p in pts) if pts else None,
+               "min_f": min(p[1] for p in pts) if pts else None}
         # LAMP only reaches ~25 h ahead; a max over a partial day is not a full-day max
         res["covers_full_day"] = bool(pts) and pts[-1][0] >= end.timestamp() - 3 * 3600 and pts[0][0] <= max(start.timestamp(), time.time()) + 3600
         return res
@@ -179,7 +193,7 @@ def morning_forecast(day, out_dir, lamp):
     errors = []
     nbm_url, nbm_text = ff.fetch_nbm_file(errors)
     fc = {"target_date": day.isoformat(), "generated_at_utc": dt.datetime.now(UTC).isoformat(timespec="seconds"),
-          "run": "pre-dawn", "note": "Weather only. Same-day re-forecast; highs are for the NWS climate day.",
+          "run": "pre-dawn", "note": "Weather only. Same-day re-forecast; highs and lows are for the NWS climate day. Entries named '<city> low' are daily LOW markets.",
           "cities": {}, "errors": errors}
     for city, c in CITIES.items():
         cd = {"station": c["station"]}
@@ -204,6 +218,12 @@ def morning_forecast(day, out_dir, lamp):
         lp = cd["lamp"]
         cd["summary"]["lamp_max_f"] = lp.get("max_f") if lp.get("covers_full_day") else None
         fc["cities"][city] = cd
+    for city in ff.LOWS:
+        cd = ff.low_forecast(city, day, nbm_url, nbm_text, errors, max_age_h=12)
+        lp = {k: v for k, v in lamp.get(city, {}).items() if k != "points"}
+        cd["lamp"] = lp
+        cd["summary"]["lamp_min_f"] = lp.get("min_f") if lp.get("covers_full_day") else None
+        fc["cities"][city] = cd
     write([out_dir, "latest", "forecast_am.json"], fc)
     write([out_dir, "archive", day.isoformat(), "forecast_am.json"], fc)
     return fc
@@ -220,9 +240,9 @@ def main():
             "note": "Weather only. Observations since the start of each city's climate day (local standard time), latest hourly model curves and LAMP.",
             "cities": {}, "errors": errors}
     lamp_all = {}
-    for city in CITIES:
+    for city in ALL:
         day = today_climate(city, now)
-        cd = {"station": CITIES[city]["station"], "climate_day": day.isoformat()}
+        cd = {"station": ALL[city]["station"], "climate_day": day.isoformat()}
         cd["obs"] = fetch_obs(city, now, errors)
         cd["curves"] = fetch_curves(city, day, errors)
         cd["lamp"] = fetch_lamp(city, day, errors)
@@ -232,7 +252,7 @@ def main():
     print(f"live.json at {now:%H:%MZ}:")
     for city, cd in live["cities"].items():
         o = cd["obs"]
-        print(f"  {city}: high so far {o.get('high_so_far_f')} (nws {o.get('nws_max_f')}, 6h {o.get('six_hour_max_f')}, iem {o.get('iem_max_f')}), "
+        print(f"  {city}: low so far {o.get('low_so_far_f')}, high so far {o.get('high_so_far_f')} (nws {o.get('nws_max_f')}, 6h {o.get('six_hour_max_f')}, iem {o.get('iem_max_f')}), "
               f"now {o.get('current_f')}, curves {sorted(cd['curves'])}, lamp max {cd['lamp'].get('max_f')} full={cd['lamp'].get('covers_full_day')}")
     if args.mode == "am":
         day = ff.dt.datetime.now(ff.PT).date()
