@@ -1,13 +1,21 @@
 name: Live same-day data
 
-# Times are UTC. In winter (PST): 11:20 / 11:50 UTC = 3:20 / 3:50 AM PT (pre-dawn re-forecast),
-# then observations every 30 minutes from 4:10 AM to 5:40 PM PT. One hour later in summer (PDT).
+# Times are UTC. Active window: 11:15 UTC to 02:00 UTC (3:15 AM to 6:00 PM PT in winter).
+# GitHub runs frequent schedules late or skips them (30-min crons were landing
+# every ~80 minutes, with one 11-hour gap). Instead, scheduled runs stay up for
+# up to ~5h40m inside the active window and repeat:
+#   - "am" mode (pre-dawn re-forecast + obs) on the first cycle at or after 11:15 UTC
+#     and again around 11:45 UTC, as before
+#   - "obs" mode every 10 minutes otherwise (stations report hourly, ~51-54 past the hour)
+# Three runs a day are scheduled; the concurrency group queues each behind the
+# current one, so the window is covered continuously.
+# A push to the workflow or script starts the loop right away. Manual runs do a single
+# pass in the mode you pick.
 on:
   schedule:
-    - cron: "20 11 * * *"
-    - cron: "50 11 * * *"
-    - cron: "10,40 12-23 * * *"
-    - cron: "10,40 0-1 * * *"
+    - cron: "10 11 * * *"
+    - cron: "0 16 * * *"
+    - cron: "0 21 * * *"
   push:
     branches: [main]
     paths: ["fetch_live.py", ".github/workflows/live.yml"]
@@ -27,31 +35,46 @@ concurrency:
 jobs:
   fetch:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 350
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: Pick mode
-        id: mode
-        run: |
-          MODE="obs"
-          case "${{ github.event_name }}:${{ github.event.schedule }}" in
-            "schedule:20 11 * * *"|"schedule:50 11 * * *"|push:*) MODE="am" ;;
-            workflow_dispatch:*) MODE="${{ github.event.inputs.mode }}" ;;
-          esac
-          echo "mode=$MODE" >> "$GITHUB_OUTPUT"
       - name: Fetch live data
-        run: python fetch_live.py --mode ${{ steps.mode.outputs.mode }}
-      - name: Commit results
-        if: always()
         run: |
           git config user.name "forecast-bot"
           git config user.email "forecast-bot@users.noreply.github.com"
-          git add data
-          git diff --cached --quiet && exit 0
-          git commit -m "Live data (${{ steps.mode.outputs.mode }}) $(date -u +%Y-%m-%dT%H:%MZ)"
-          for i in 1 2 3; do git pull --rebase --quiet && git push && exit 0; sleep 5; done
-          exit 1
+          commit() {
+            git add data
+            git diff --cached --quiet && return 0
+            git commit -q -m "Live data ($1) $(date -u +%Y-%m-%dT%H:%MZ)"
+            for i in 1 2 3; do git pull --rebase --quiet && git push --quiet && return 0; sleep 5; done
+          }
+          # minutes since 00:00 UTC; active window is 11:15 (675) .. 26:00 (i.e. 02:00 next day)
+          mins() { echo $(( 10#$(date -u +%H) * 60 + 10#$(date -u +%M) )); }
+          active() { m=$(mins); [ $m -ge 675 ] || [ $m -lt 120 ]; }
 
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            MODE="${{ github.event.inputs.mode }}"
+            python fetch_live.py --mode "${MODE:-obs}"
+            commit "${MODE:-obs}"
+            exit 0
+          fi
+
+          END=$((SECONDS + 340*60))
+          AM_RUNS=0; LAST_AM=-100000
+          while [ $SECONDS -lt $END ] && active; do
+            START=$SECONDS
+            m=$(mins)
+            MODE="obs"
+            # two pre-dawn re-forecasts, ~30 minutes apart, between 11:15 and 12:15 UTC
+            if [ $m -ge 675 ] && [ $m -lt 735 ] && [ $AM_RUNS -lt 2 ] && [ $((SECONDS - LAST_AM)) -ge 1500 ]; then
+              MODE="am"; AM_RUNS=$((AM_RUNS + 1)); LAST_AM=$SECONDS
+            fi
+            git pull --rebase --quiet || true
+            timeout 900 python fetch_live.py --mode $MODE || echo "run failed, retrying next cycle"
+            commit $MODE
+            WAIT=$((600 - (SECONDS - START)))
+            [ $WAIT -gt 0 ] && [ $((SECONDS + WAIT)) -lt $END ] && sleep $WAIT || true
+          done
