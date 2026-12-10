@@ -1,21 +1,23 @@
 name: Live same-day data
 
-# Times are UTC. Active window: 11:15 UTC to 02:00 UTC (3:15 AM to 6:00 PM PT in winter).
+# Times are UTC. Active window: 08:30 UTC to 02:00 UTC (12:30 AM to 6:00 PM PT in winter; from 3:30 AM
+# Eastern, so the pre-dawn hours when the daily LOW is usually set are covered).
 # GitHub runs frequent schedules late or skips them (30-min crons were landing
 # every ~80 minutes, with one 11-hour gap). Instead, scheduled runs stay up for
 # up to ~5h40m inside the active window and repeat:
 #   - "am" mode (pre-dawn re-forecast + obs) on the first cycle at or after 11:15 UTC
 #     and again around 11:45 UTC, as before
 #   - "obs" mode every 10 minutes otherwise (stations report hourly, ~51-54 past the hour)
-# Three runs a day are scheduled; the concurrency group queues each behind the
+# Four runs a day are scheduled; the concurrency group queues each behind the
 # current one, so the window is covered continuously.
 # A push to the workflow or script starts the loop right away. Manual runs do a single
 # pass in the mode you pick.
 on:
   schedule:
-    - cron: "10 11 * * *"
-    - cron: "0 16 * * *"
-    - cron: "0 21 * * *"
+    - cron: "25 8 * * *"
+    - cron: "0 13 * * *"
+    - cron: "0 18 * * *"
+    - cron: "0 23 * * *"
   push:
     branches: [main]
     paths: ["fetch_live.py", ".github/workflows/live.yml"]
@@ -51,9 +53,9 @@ jobs:
             git commit -q -m "Live data ($1) $(date -u +%Y-%m-%dT%H:%MZ)"
             for i in 1 2 3; do git pull --rebase --quiet && git push --quiet && return 0; sleep 5; done
           }
-          # minutes since 00:00 UTC; active window is 11:15 (675) .. 26:00 (i.e. 02:00 next day)
+          # minutes since 00:00 UTC; active window is 08:30 (510) .. 26:00 (i.e. 02:00 next day)
           mins() { echo $(( 10#$(date -u +%H) * 60 + 10#$(date -u +%M) )); }
-          active() { m=$(mins); [ $m -ge 675 ] || [ $m -lt 120 ]; }
+          active() { m=$(mins); [ $m -ge 510 ] || [ $m -lt 120 ]; }
 
           if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
             MODE="${{ github.event.inputs.mode }}"
