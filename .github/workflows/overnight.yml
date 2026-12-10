@@ -1,0 +1,58 @@
+name: Overnight forecast updates
+
+# The night-before burst of informed trading in the daily-high markets (about 10 PM to
+# midnight station time, i.e. ~03:00-08:00 UTC across the stations) lines up with the
+# overnight model runs being published. This job re-runs fetch_forecasts.py about every
+# hour from 00:25 to 08:45 UTC and keeps each vintage, WITHOUT touching the files the
+# nightly job writes (data/latest/forecast.json, data/archive/<date>/...):
+#   data/overnight/<target date>/forecast_<HHMM>Z.json   every run
+#   data/latest/forecast_overnight.json                  newest run
+# Two scheduled starts; the concurrency group queues the second behind the first
+# (GitHub limits one job to 6 hours).
+on:
+  schedule:
+    - cron: "20 0 * * *"
+    - cron: "30 5 * * *"
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: overnight-forecast
+  cancel-in-progress: false
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Fetch forecasts about hourly, overnight
+        run: |
+          git config user.name "forecast-bot"
+          git config user.email "forecast-bot@users.noreply.github.com"
+          mins() { echo $(( 10#$(date -u +%H) * 60 + 10#$(date -u +%M) )); }
+          active() { m=$(mins); [ $m -ge 15 ] && [ $m -lt 525 ]; }   # 00:15 to 08:45 UTC
+          END=$((SECONDS + 340*60))
+          while [ $SECONDS -lt $END ] && active; do
+            START=$SECONDS
+            rm -rf /tmp/ov
+            timeout 1200 python fetch_forecasts.py --out /tmp/ov || echo "run had errors; keeping whatever it wrote"
+            if [ -f /tmp/ov/latest/forecast.json ]; then
+              DAY=$(python -c "import json;print(json.load(open('/tmp/ov/latest/forecast.json'))['target_date'])")
+              mkdir -p "data/overnight/$DAY" data/latest
+              cp /tmp/ov/latest/forecast.json "data/overnight/$DAY/forecast_$(date -u +%H%M)Z.json"
+              cp /tmp/ov/latest/forecast.json data/latest/forecast_overnight.json
+              git add data/overnight data/latest/forecast_overnight.json
+              if ! git diff --cached --quiet; then
+                git commit -q -m "Overnight forecast $(date -u +%Y-%m-%dT%H:%MZ)"
+                for i in 1 2 3; do git pull --rebase --quiet && git push --quiet && break; sleep 5; done
+              fi
+            fi
+            WAIT=$((3600 - (SECONDS - START)))
+            [ $WAIT -gt 0 ] && [ $((SECONDS + WAIT)) -lt $END ] && sleep $WAIT || true
+          done
