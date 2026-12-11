@@ -7,12 +7,13 @@ name: Overnight forecast updates
 # nightly job writes (data/latest/forecast.json, data/archive/<date>/...):
 #   data/overnight/<target date>/forecast_<HHMM>Z.json   every run
 #   data/latest/forecast_overnight.json                  newest run
-# Two scheduled starts; the concurrency group queues the second behind the first
-# (GitHub limits one job to 6 hours).
+# GitHub starts scheduled runs late (1.5-2 hours was seen), so the first run is
+# scheduled at 22:30 UTC and waits for 00:15; the second queues behind it
+# (concurrency group; GitHub limits one job to 6 hours).
 on:
   schedule:
-    - cron: "20 0 * * *"
-    - cron: "30 5 * * *"
+    - cron: "30 22 * * *"
+    - cron: "30 3 * * *"
   workflow_dispatch: {}
 
 permissions:
@@ -38,6 +39,10 @@ jobs:
           mins() { echo $(( 10#$(date -u +%H) * 60 + 10#$(date -u +%M) )); }
           active() { m=$(mins); [ $m -ge 15 ] && [ $m -lt 525 ]; }   # 00:15 to 08:45 UTC
           END=$((SECONDS + 340*60))
+          # started early (before 00:15 UTC)? wait for the window instead of exiting
+          m=$(mins)
+          if ! active && [ $m -ge 1200 ]; then sleep $(( (1440 + 15 - m) * 60 )); fi
+          if ! active && [ $m -lt 15 ]; then sleep $(( (15 - m) * 60 )); fi
           while [ $SECONDS -lt $END ] && active; do
             START=$SECONDS
             rm -rf /tmp/ov
@@ -54,5 +59,6 @@ jobs:
               fi
             fi
             WAIT=$((3600 - (SECONDS - START)))
-            [ $WAIT -gt 0 ] && [ $((SECONDS + WAIT)) -lt $END ] && sleep $WAIT || true
+            [ $((SECONDS + WAIT)) -ge $END ] && break     # not enough time for another full cycle
+            [ $WAIT -gt 0 ] && sleep $WAIT
           done
