@@ -8,16 +8,17 @@ name: Live same-day data
 #   - "am" mode (pre-dawn re-forecast + obs) on the first cycle at or after 11:15 UTC
 #     and again around 11:45 UTC, as before
 #   - "obs" mode every 10 minutes otherwise (stations report hourly, ~51-54 past the hour)
-# Four runs a day are scheduled; the concurrency group queues each behind the
-# current one, so the window is covered continuously.
+# GitHub starts scheduled runs late, often 1.5-2 hours around these times, so the first run
+# is scheduled at 06:15 UTC and waits for 08:30; later runs queue behind the current one
+# (concurrency group), so the window is covered continuously.
 # A push to the workflow or script starts the loop right away. Manual runs do a single
 # pass in the mode you pick.
 on:
   schedule:
-    - cron: "25 8 * * *"
-    - cron: "0 13 * * *"
-    - cron: "0 18 * * *"
-    - cron: "0 23 * * *"
+    - cron: "15 6 * * *"
+    - cron: "0 11 * * *"
+    - cron: "0 16 * * *"
+    - cron: "0 21 * * *"
   push:
     branches: [main]
     paths: ["fetch_live.py", ".github/workflows/live.yml"]
@@ -65,6 +66,9 @@ jobs:
           fi
 
           END=$((SECONDS + 340*60))
+          # started early (before 08:30 UTC)? wait for the window instead of exiting
+          m=$(mins)
+          if ! active && [ $m -lt 510 ] && [ $((510 - m)) -le 240 ]; then sleep $(( (510 - m) * 60 )); fi
           AM_RUNS=0; LAST_AM=-100000
           while [ $SECONDS -lt $END ] && active; do
             START=$SECONDS
@@ -78,5 +82,6 @@ jobs:
             timeout 900 python fetch_live.py --mode $MODE || echo "run failed, retrying next cycle"
             commit $MODE
             WAIT=$((600 - (SECONDS - START)))
-            [ $WAIT -gt 0 ] && [ $((SECONDS + WAIT)) -lt $END ] && sleep $WAIT || true
+            [ $((SECONDS + WAIT)) -ge $END ] && break     # not enough time for another full cycle
+            [ $WAIT -gt 0 ] && sleep $WAIT
           done
