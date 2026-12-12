@@ -1,5 +1,5 @@
 {
- "generated_at_utc": "2026-12-12T17:12:17+00:00",
+ "generated_at_utc": "2026-12-12T17:22:17+00:00",
  "mode": "obs",
  "note": "Weather only. Observations since the start of each city's climate day (local standard time), latest hourly model curves and LAMP.",
  "cities": {
@@ -177,14 +177,18 @@
      [
       1797091500,
       46.4
+     ],
+     [
+      1797094440,
+      48.0
      ]
     ],
-    "nws_max_f": 46.4,
+    "nws_max_f": 48.0,
     "six_hour_max_f": 39.0,
     "nws_min_f": 37.4,
     "six_hour_min_f": 37.0,
-    "current_f": 46.4,
-    "current_utc": "2026-12-12T16:05:00+00:00",
+    "current_f": 48.0,
+    "current_utc": "2026-12-12T16:54:00+00:00",
     "iem_max_f": 48.0,
     "iem_min_f": 37.0,
     "iem_local_valid": "2026-12-12T11:54:00",
@@ -679,20 +683,28 @@
      [
       1797091200,
       55.4
+     ],
+     [
+      1797094380,
+      60.1
+     ],
+     [
+      1797094800,
+      60.8
      ]
     ],
-    "nws_max_f": 59.0,
+    "nws_max_f": 60.8,
     "six_hour_max_f": null,
     "nws_min_f": 53.6,
     "six_hour_min_f": null,
-    "current_f": 55.4,
-    "current_utc": "2026-12-12T16:00:00+00:00",
+    "current_f": 60.8,
+    "current_utc": "2026-12-12T17:00:00+00:00",
     "iem_max_f": 60.0,
     "iem_min_f": 54.0,
     "iem_local_valid": "2026-12-12T08:53:00",
     "iem_tmpf": 60.0,
     "iem_same_day": true,
-    "high_so_far_f": 60.0,
+    "high_so_far_f": 60.8,
     "low_so_far_f": 53.6
    },
    "curves": {
@@ -1121,14 +1133,18 @@
      [
       1797090660,
       44.1
+     ],
+     [
+      1797094260,
+      45.0
      ]
     ],
-    "nws_max_f": 44.1,
+    "nws_max_f": 45.0,
     "six_hour_max_f": 43.0,
     "nws_min_f": 41.0,
     "six_hour_min_f": 41.0,
-    "current_f": 44.1,
-    "current_utc": "2026-12-12T15:51:00+00:00",
+    "current_f": 45.0,
+    "current_utc": "2026-12-12T16:51:00+00:00",
     "iem_max_f": 45.0,
     "iem_min_f": 41.0,
     "iem_local_valid": "2026-12-12T11:51:00",
@@ -1671,14 +1687,18 @@
      [
       1797091500,
       48.2
+     ],
+     [
+      1797094380,
+      50.0
      ]
     ],
-    "nws_max_f": 48.2,
+    "nws_max_f": 50.0,
     "six_hour_max_f": 39.9,
     "nws_min_f": 39.0,
     "six_hour_min_f": 39.0,
-    "current_f": 48.2,
-    "current_utc": "2026-12-12T16:05:00+00:00",
+    "current_f": 50.0,
+    "current_utc": "2026-12-12T16:53:00+00:00",
     "iem_max_f": 50.0,
     "iem_min_f": 39.0,
     "iem_local_valid": "2026-12-12T10:53:00",
@@ -2253,20 +2273,24 @@
      [
       1797091500,
       75.2
+     ],
+     [
+      1797094380,
+      78.1
      ]
     ],
-    "nws_max_f": 77.0,
+    "nws_max_f": 78.1,
     "six_hour_max_f": 61.0,
     "nws_min_f": 57.2,
     "six_hour_min_f": 57.0,
-    "current_f": 75.2,
-    "current_utc": "2026-12-12T16:05:00+00:00",
+    "current_f": 78.1,
+    "current_utc": "2026-12-12T16:53:00+00:00",
     "iem_max_f": 78.0,
     "iem_min_f": 57.0,
     "iem_local_valid": "2026-12-12T11:53:00",
     "iem_tmpf": 78.0,
     "iem_same_day": true,
-    "high_so_far_f": 78.0,
+    "high_so_far_f": 78.1,
     "low_so_far_f": 57.0
    },
    "curves": {
@@ -3185,14 +3209,18 @@
      [
       1797090660,
       44.1
+     ],
+     [
+      1797094260,
+      45.0
      ]
     ],
-    "nws_max_f": 44.1,
+    "nws_max_f": 45.0,
     "six_hour_max_f": 43.0,
     "nws_min_f": 41.0,
     "six_hour_min_f": 41.0,
-    "current_f": 44.1,
-    "current_utc": "2026-12-12T15:51:00+00:00",
+    "current_f": 45.0,
+    "current_utc": "2026-12-12T16:51:00+00:00",
     "iem_max_f": 45.0,
     "iem_min_f": 41.0,
     "iem_local_valid": "2026-12-12T11:51:00",
@@ -3735,20 +3763,24 @@
      [
       1797091500,
       48.2
+     ],
+     [
+      1797094320,
+      51.1
      ]
     ],
-    "nws_max_f": 50.0,
+    "nws_max_f": 51.1,
     "six_hour_max_f": 39.9,
     "nws_min_f": 35.1,
     "six_hour_min_f": 35.1,
-    "current_f": 48.2,
-    "current_utc": "2026-12-12T16:05:00+00:00",
+    "current_f": 51.1,
+    "current_utc": "2026-12-12T16:52:00+00:00",
     "iem_max_f": 51.0,
     "iem_min_f": 35.0,
     "iem_local_valid": "2026-12-12T11:52:00",
     "iem_tmpf": 51.0,
     "iem_same_day": true,
-    "high_so_far_f": 51.0,
+    "high_so_far_f": 51.1,
     "low_so_far_f": 35.0
    },
    "curves": {
