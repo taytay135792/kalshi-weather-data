@@ -14,6 +14,7 @@ Outputs (data/backfill/):
     status.json                   what was fetched, which model ids worked, errors
 
 Free Open-Meteo API (non-commercial); this run makes roughly 100-150 calls, far under the daily limit.
+Saves after every series and resumes on the next run if cut off (same date range).
 Run by .github/workflows/backfill.yml (manual or on push of this file). Read-only; no trading.
 """
 import csv
@@ -36,21 +37,25 @@ UA = "kalshi-weather-backfill (personal research)"
 MODELS = {"best_match": ["best_match"], **OPEN_METEO_MODELS}
 
 
-def get_json(url, tries=4):
+def get_json(url, tries=2):
+    """Short retries only: a failed series is recorded and picked up by the next run (resume)."""
+    last = None
     for i in range(tries):
         try:
             req = urllib.request.Request(url, headers={"User-Agent": UA})
-            with urllib.request.urlopen(req, timeout=90) as r:
+            with urllib.request.urlopen(req, timeout=45) as r:
                 return json.load(r)
         except urllib.error.HTTPError as e:
             body = e.read().decode("utf-8", "ignore")[:200]
             if e.code == 429:
-                time.sleep(30 * (i + 1))
+                last = f"HTTP 429 (rate limited): {body}"
+                time.sleep(20)
                 continue
             raise RuntimeError(f"HTTP {e.code}: {body}")
-        except urllib.error.URLError:
-            time.sleep(5 * (i + 1))
-    raise RuntimeError("gave up after retries")
+        except Exception as e:          # timeouts, connection errors
+            last = str(e)
+            time.sleep(5)
+    raise RuntimeError(f"gave up: {last}")
 
 
 def url_for(city, model_id):
@@ -89,19 +94,47 @@ def daily(rows, lst):
     return {key: (max(v), min(v), len(v)) for key, v in acc.items()}
 
 
+FIELDS = ["city", "series", "date", "model", "model_id", "lead_days", "fcst_high", "fcst_low", "hours"]
+
+
+def save(status, out_rows):
+    """Write everything fetched so far; called after every series so a cut-off run keeps its progress."""
+    with (OUT / "daily_forecasts.csv").open("w", newline="") as fh:
+        w = csv.DictWriter(fh, fieldnames=FIELDS)
+        w.writeheader()
+        w.writerows(out_rows)
+    status["daily_rows"] = len(out_rows)
+    (OUT / "status.json").write_text(json.dumps(status, indent=1))
+
+
 def main():
     (OUT / "hourly").mkdir(parents=True, exist_ok=True)
+    sf = OUT / "status.json"
+    prev = json.loads(sf.read_text()) if sf.exists() else {}
+    same_range = prev.get("start") == START.isoformat() and prev.get("end") == END.isoformat()
     status = {"generated_at_utc": dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds"),
-              "start": START.isoformat(), "end": END.isoformat(), "fetched": {}, "errors": []}
+              "start": START.isoformat(), "end": END.isoformat(),
+              "fetched": prev.get("fetched", {}) if same_range else {}, "errors": [], "calls": 0}
     out_rows = []
-    calls = 0
+    if same_range and (OUT / "daily_forecasts.csv").exists():          # resume: keep earlier results
+        with (OUT / "daily_forecasts.csv").open() as fh:
+            out_rows = [r for r in csv.DictReader(fh) if f"{r['city']}|{r['model']}" in status["fetched"]]
+    deadline = time.time() + float(os.environ.get("BACKFILL_MAX_MIN", "45")) * 60
     for city, c in ALL.items():
         for name, ids in MODELS.items():
+            key = f"{city}|{name}"
+            if key in status["fetched"]:
+                continue
+            if time.time() > deadline:
+                status["errors"].append("stopped early (time limit); run again to resume")
+                save(status, out_rows)
+                print("time limit reached; partial results saved")
+                return
             got = None
             for mid in ids:
                 try:
-                    d = get_json(url_for(city, mid)); calls += 1
-                    rows = parse(d)
+                    status["calls"] += 1
+                    rows = parse(get_json(url_for(city, mid)))
                     n1 = sum(1 for _, v in rows if v[1] is not None)
                     if n1 < 24:                         # model id not served / no day-ahead history
                         status["errors"].append(f"{city} {name} {mid}: only {n1} lead-1 hours")
@@ -109,7 +142,6 @@ def main():
                     got = (mid, rows)
                     break
                 except Exception as e:
-                    calls += 1
                     status["errors"].append(f"{city} {name} {mid}: {str(e)[:160]}")
                 finally:
                     time.sleep(1.0)                     # be polite: ~1 call per second
@@ -126,15 +158,10 @@ def main():
             for (day, k), (hi, lo, n) in sorted(dd.items()):
                 out_rows.append(dict(city=city, series=c["series"], date=day.isoformat(), model=name, model_id=mid,
                                      lead_days=k, fcst_high=round(hi, 2), fcst_low=round(lo, 2), hours=n))
-            status["fetched"][f"{city}|{name}"] = {"model_id": mid, "days": len({d for d, _ in dd})}
-    with (OUT / "daily_forecasts.csv").open("w", newline="") as fh:
-        w = csv.DictWriter(fh, fieldnames=["city", "series", "date", "model", "model_id", "lead_days",
-                                           "fcst_high", "fcst_low", "hours"])
-        w.writeheader()
-        w.writerows(out_rows)
-    status["calls"] = calls
-    status["daily_rows"] = len(out_rows)
-    (OUT / "status.json").write_text(json.dumps(status, indent=1))
+            status["fetched"][key] = {"model_id": mid, "days": len({d for d, _ in dd})}
+            save(status, out_rows)
+            print(f"{key}: {mid}, {len({d for d, _ in dd})} days", flush=True)
+    save(status, out_rows)
     print(json.dumps({k: status[k] for k in ("start", "end", "calls", "daily_rows")}, indent=1),
           f"\n{len(status['fetched'])} city/model series, {len(status['errors'])} errors")
 
