@@ -1,0 +1,51 @@
+name: Backfill past forecasts
+
+# One-time (rerunnable) download of past forecasts from Open-Meteo's Previous Runs API,
+# for backtesting quoting around our own forecast. Runs when this file or the script is
+# pushed, or by hand from the Actions tab (optionally with a start/end date).
+on:
+  push:
+    branches: [main]
+    paths: ["backfill_forecasts.py", ".github/workflows/backfill.yml"]
+  workflow_dispatch:
+    inputs:
+      start:
+        description: "first date (YYYY-MM-DD)"
+        default: "2026-09-01"
+      end:
+        description: "last date (YYYY-MM-DD); blank = yesterday"
+        default: ""
+
+permissions:
+  contents: write
+
+concurrency:
+  group: backfill
+  cancel-in-progress: false
+
+jobs:
+  backfill:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Backfill
+        env:
+          BACKFILL_START: ${{ github.event.inputs.start || '2026-09-01' }}
+          BACKFILL_END: ${{ github.event.inputs.end }}
+        run: |
+          [ -z "$BACKFILL_END" ] && unset BACKFILL_END
+          python backfill_forecasts.py
+      - name: Commit results
+        if: always()
+        run: |
+          git config user.name "forecast-bot"
+          git config user.email "forecast-bot@users.noreply.github.com"
+          git add data/backfill
+          git diff --cached --quiet && exit 0
+          git commit -q -m "Backfill past forecasts $(date -u +%Y-%m-%dT%H:%MZ)"
+          for i in 1 2 3; do git pull --rebase --quiet && git push --quiet && exit 0; sleep 5; done
+          exit 1
