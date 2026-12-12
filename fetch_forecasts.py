@@ -32,21 +32,25 @@ UTC = dt.timezone.utc
 
 # lst = UTC offset of local STANDARD time. NWS climate days (what Kalshi settles on)
 # run midnight to midnight local standard time, even during daylight saving time.
+# Seattle (KXHIGHTSEA) was dropped on Dec 12, 2026; Miami and Phoenix were added for Dec 13.
 CITIES = {
     "Boston":  {"station": "KBOS", "lat": 42.3606, "lon": -71.0097,  "lst": -5, "series": "KXHIGHTBOS"},
     "LA":      {"station": "KLAX", "lat": 33.9382, "lon": -118.3866, "lst": -8, "series": "KXHIGHLAX"},
-    "Seattle": {"station": "KSEA", "lat": 47.4447, "lon": -122.3144, "lst": -8, "series": "KXHIGHTSEA"},
     # NYC settles on Central Park (KNYC), not an airport.
     "NYC":     {"station": "KNYC", "lat": 40.7790, "lon": -73.9692,  "lst": -5, "series": "KXHIGHNY"},
     # Chicago settles on Midway (KMDW), not O'Hare.
     "Chicago": {"station": "KMDW", "lat": 41.7861, "lon": -87.7522,  "lst": -6, "series": "KXHIGHCHI"},
+    # Miami International Airport.
+    "Miami":   {"station": "KMIA", "lat": 25.7932, "lon": -80.2906,  "lst": -5, "series": "KXHIGHMIA"},
+    # Phoenix Sky Harbor. Arizona keeps standard time all year (UTC-7).
+    "Phoenix": {"station": "KPHX", "lat": 33.4342, "lon": -112.0116, "lst": -7, "series": "KXHIGHTPHX"},
 }
 
 # Daily LOW temperature markets (added Dec 7, 2026). Same climate day as the highs
-# (midnight to midnight local standard time); settle on CLINYC / CLITTN / CLIATL.
+# (midnight to midnight local standard time); settle on CLINYC / CLIATL.
+# Trenton low (KXLOWTTTN) was dropped on Dec 12, 2026.
 LOWS = {
     "NYC low":     {"station": "KNYC", "lat": 40.7790, "lon": -73.9692, "lst": -5, "series": "KXLOWTNYC"},
-    "Trenton low": {"station": "KTTN", "lat": 40.2767, "lon": -74.8135, "lst": -5, "series": "KXLOWTTTN"},
     "Atlanta low": {"station": "KATL", "lat": 33.6367, "lon": -84.4281, "lst": -5, "series": "KXLOWTATL"},
 }
 ALL = {**CITIES, **LOWS}

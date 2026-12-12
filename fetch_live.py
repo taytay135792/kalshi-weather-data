@@ -27,7 +27,7 @@ CITIES = ff.CITIES
 ALL = ff.ALL  # highs and the daily-low markets
 # IEM network for each station (IEM ids drop the leading K)
 IEM_NET = {"KBOS": "MA_ASOS", "KLAX": "CA_ASOS", "KSEA": "WA_ASOS", "KNYC": "NY_ASOS", "KMDW": "IL_ASOS",
-           "KTTN": "NJ_ASOS", "KATL": "GA_ASOS"}
+           "KTTN": "NJ_ASOS", "KATL": "GA_ASOS", "KMIA": "FL_ASOS", "KPHX": "AZ_ASOS"}
 # GFS first, so a model that turns out to be a copy of GFS is the one dropped.
 CURVE_MODELS = {"gfs": ["ncep_gfs_seamless", "gfs_seamless"], "nbm": ["ncep_nbm_conus"],
                 "hrrr": ["ncep_hrrr_conus", "gfs_hrrr"], "rrfs": ff.OPEN_METEO_MODELS["rrfs"]}
