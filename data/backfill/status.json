@@ -1,0 +1,394 @@
+{
+ "generated_at_utc": "2026-12-12T17:15:09+00:00",
+ "start": "2026-09-01",
+ "end": "2026-12-11",
+ "fetched": {
+  "Boston|best_match": {
+   "model_id": "best_match",
+   "days": 102
+  },
+  "Boston|gfs": {
+   "model_id": "ncep_gfs_seamless",
+   "days": 102
+  },
+  "Boston|hrrr": {
+   "model_id": "ncep_hrrr_conus",
+   "days": 102
+  },
+  "Boston|rrfs": {
+   "model_id": "ncep_rrfs_conus",
+   "days": 74
+  },
+  "Boston|nbm_om": {
+   "model_id": "ncep_nbm_conus",
+   "days": 102
+  },
+  "Boston|ecmwf": {
+   "model_id": "ecmwf_ifs025",
+   "days": 102
+  },
+  "Boston|ecmwf_aifs": {
+   "model_id": "ecmwf_aifs025_single",
+   "days": 102
+  },
+  "Boston|icon": {
+   "model_id": "icon_seamless",
+   "days": 102
+  },
+  "Boston|gem": {
+   "model_id": "gem_seamless",
+   "days": 102
+  },
+  "Boston|ukmo": {
+   "model_id": "ukmo_seamless",
+   "days": 102
+  },
+  "Boston|jma": {
+   "model_id": "jma_seamless",
+   "days": 102
+  },
+  "Boston|meteofrance": {
+   "model_id": "meteofrance_seamless",
+   "days": 102
+  },
+  "LA|best_match": {
+   "model_id": "best_match",
+   "days": 102
+  },
+  "LA|gfs": {
+   "model_id": "ncep_gfs_seamless",
+   "days": 102
+  },
+  "LA|hrrr": {
+   "model_id": "ncep_hrrr_conus",
+   "days": 102
+  },
+  "LA|rrfs": {
+   "model_id": "ncep_rrfs_conus",
+   "days": 75
+  },
+  "LA|nbm_om": {
+   "model_id": "ncep_nbm_conus",
+   "days": 102
+  },
+  "LA|ecmwf": {
+   "model_id": "ecmwf_ifs025",
+   "days": 102
+  },
+  "LA|ecmwf_aifs": {
+   "model_id": "ecmwf_aifs025_single",
+   "days": 102
+  },
+  "LA|icon": {
+   "model_id": "icon_seamless",
+   "days": 102
+  },
+  "LA|gem": {
+   "model_id": "gem_seamless",
+   "days": 102
+  },
+  "LA|ukmo": {
+   "model_id": "ukmo_seamless",
+   "days": 102
+  },
+  "LA|jma": {
+   "model_id": "jma_seamless",
+   "days": 102
+  },
+  "LA|meteofrance": {
+   "model_id": "meteofrance_seamless",
+   "days": 102
+  },
+  "NYC|best_match": {
+   "model_id": "best_match",
+   "days": 102
+  },
+  "NYC|gfs": {
+   "model_id": "ncep_gfs_seamless",
+   "days": 102
+  },
+  "NYC|hrrr": {
+   "model_id": "ncep_hrrr_conus",
+   "days": 102
+  },
+  "NYC|rrfs": {
+   "model_id": "ncep_rrfs_conus",
+   "days": 74
+  },
+  "NYC|nbm_om": {
+   "model_id": "ncep_nbm_conus",
+   "days": 102
+  },
+  "NYC|ecmwf": {
+   "model_id": "ecmwf_ifs025",
+   "days": 102
+  },
+  "NYC|ecmwf_aifs": {
+   "model_id": "ecmwf_aifs025_single",
+   "days": 102
+  },
+  "NYC|icon": {
+   "model_id": "icon_seamless",
+   "days": 102
+  },
+  "NYC|gem": {
+   "model_id": "gem_seamless",
+   "days": 102
+  },
+  "NYC|ukmo": {
+   "model_id": "ukmo_seamless",
+   "days": 102
+  },
+  "NYC|jma": {
+   "model_id": "jma_seamless",
+   "days": 102
+  },
+  "NYC|meteofrance": {
+   "model_id": "meteofrance_seamless",
+   "days": 102
+  },
+  "Chicago|best_match": {
+   "model_id": "best_match",
+   "days": 102
+  },
+  "Chicago|gfs": {
+   "model_id": "ncep_gfs_seamless",
+   "days": 102
+  },
+  "Chicago|hrrr": {
+   "model_id": "ncep_hrrr_conus",
+   "days": 102
+  },
+  "Chicago|rrfs": {
+   "model_id": "ncep_rrfs_conus",
+   "days": 74
+  },
+  "Chicago|nbm_om": {
+   "model_id": "ncep_nbm_conus",
+   "days": 102
+  },
+  "Chicago|ecmwf": {
+   "model_id": "ecmwf_ifs025",
+   "days": 102
+  },
+  "Chicago|ecmwf_aifs": {
+   "model_id": "ecmwf_aifs025_single",
+   "days": 102
+  },
+  "Chicago|icon": {
+   "model_id": "icon_seamless",
+   "days": 102
+  },
+  "Chicago|gem": {
+   "model_id": "gem_seamless",
+   "days": 102
+  },
+  "Chicago|ukmo": {
+   "model_id": "ukmo_seamless",
+   "days": 102
+  },
+  "Chicago|jma": {
+   "model_id": "jma_seamless",
+   "days": 102
+  },
+  "Chicago|meteofrance": {
+   "model_id": "meteofrance_seamless",
+   "days": 102
+  },
+  "Miami|best_match": {
+   "model_id": "best_match",
+   "days": 102
+  },
+  "Miami|gfs": {
+   "model_id": "ncep_gfs_seamless",
+   "days": 102
+  },
+  "Miami|hrrr": {
+   "model_id": "ncep_hrrr_conus",
+   "days": 102
+  },
+  "Miami|rrfs": {
+   "model_id": "ncep_rrfs_conus",
+   "days": 74
+  },
+  "Miami|nbm_om": {
+   "model_id": "ncep_nbm_conus",
+   "days": 102
+  },
+  "Miami|ecmwf": {
+   "model_id": "ecmwf_ifs025",
+   "days": 102
+  },
+  "Miami|ecmwf_aifs": {
+   "model_id": "ecmwf_aifs025_single",
+   "days": 102
+  },
+  "Miami|icon": {
+   "model_id": "icon_seamless",
+   "days": 102
+  },
+  "Miami|gem": {
+   "model_id": "gem_seamless",
+   "days": 102
+  },
+  "Miami|ukmo": {
+   "model_id": "ukmo_seamless",
+   "days": 102
+  },
+  "Miami|jma": {
+   "model_id": "jma_seamless",
+   "days": 102
+  },
+  "Miami|meteofrance": {
+   "model_id": "meteofrance_seamless",
+   "days": 102
+  },
+  "Phoenix|best_match": {
+   "model_id": "best_match",
+   "days": 102
+  },
+  "Phoenix|gfs": {
+   "model_id": "ncep_gfs_seamless",
+   "days": 102
+  },
+  "Phoenix|hrrr": {
+   "model_id": "ncep_hrrr_conus",
+   "days": 102
+  },
+  "Phoenix|rrfs": {
+   "model_id": "ncep_rrfs_conus",
+   "days": 75
+  },
+  "Phoenix|nbm_om": {
+   "model_id": "ncep_nbm_conus",
+   "days": 102
+  },
+  "Phoenix|ecmwf": {
+   "model_id": "ecmwf_ifs025",
+   "days": 102
+  },
+  "Phoenix|ecmwf_aifs": {
+   "model_id": "ecmwf_aifs025_single",
+   "days": 102
+  },
+  "Phoenix|icon": {
+   "model_id": "icon_seamless",
+   "days": 102
+  },
+  "Phoenix|gem": {
+   "model_id": "gem_seamless",
+   "days": 102
+  },
+  "Phoenix|ukmo": {
+   "model_id": "ukmo_seamless",
+   "days": 102
+  },
+  "Phoenix|jma": {
+   "model_id": "jma_seamless",
+   "days": 102
+  },
+  "Phoenix|meteofrance": {
+   "model_id": "meteofrance_seamless",
+   "days": 102
+  },
+  "NYC low|best_match": {
+   "model_id": "best_match",
+   "days": 102
+  },
+  "NYC low|gfs": {
+   "model_id": "ncep_gfs_seamless",
+   "days": 102
+  },
+  "NYC low|hrrr": {
+   "model_id": "ncep_hrrr_conus",
+   "days": 102
+  },
+  "NYC low|rrfs": {
+   "model_id": "ncep_rrfs_conus",
+   "days": 74
+  },
+  "NYC low|nbm_om": {
+   "model_id": "ncep_nbm_conus",
+   "days": 102
+  },
+  "NYC low|ecmwf": {
+   "model_id": "ecmwf_ifs025",
+   "days": 102
+  },
+  "NYC low|ecmwf_aifs": {
+   "model_id": "ecmwf_aifs025_single",
+   "days": 102
+  },
+  "NYC low|icon": {
+   "model_id": "icon_seamless",
+   "days": 102
+  },
+  "NYC low|gem": {
+   "model_id": "gem_seamless",
+   "days": 102
+  },
+  "NYC low|ukmo": {
+   "model_id": "ukmo_seamless",
+   "days": 102
+  },
+  "NYC low|jma": {
+   "model_id": "jma_seamless",
+   "days": 102
+  },
+  "NYC low|meteofrance": {
+   "model_id": "meteofrance_seamless",
+   "days": 102
+  },
+  "Atlanta low|best_match": {
+   "model_id": "best_match",
+   "days": 102
+  },
+  "Atlanta low|gfs": {
+   "model_id": "ncep_gfs_seamless",
+   "days": 102
+  },
+  "Atlanta low|hrrr": {
+   "model_id": "ncep_hrrr_conus",
+   "days": 102
+  },
+  "Atlanta low|rrfs": {
+   "model_id": "ncep_rrfs_conus",
+   "days": 74
+  },
+  "Atlanta low|nbm_om": {
+   "model_id": "ncep_nbm_conus",
+   "days": 102
+  },
+  "Atlanta low|ecmwf": {
+   "model_id": "ecmwf_ifs025",
+   "days": 102
+  },
+  "Atlanta low|ecmwf_aifs": {
+   "model_id": "ecmwf_aifs025_single",
+   "days": 102
+  },
+  "Atlanta low|icon": {
+   "model_id": "icon_seamless",
+   "days": 102
+  },
+  "Atlanta low|gem": {
+   "model_id": "gem_seamless",
+   "days": 102
+  },
+  "Atlanta low|ukmo": {
+   "model_id": "ukmo_seamless",
+   "days": 102
+  },
+  "Atlanta low|jma": {
+   "model_id": "jma_seamless",
+   "days": 102
+  },
+  "Atlanta low|meteofrance": {
+   "model_id": "meteofrance_seamless",
+   "days": 102
+  }
+ },
+ "errors": [],
+ "calls": 96,
+ "daily_rows": 18308
+}
