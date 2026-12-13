@@ -1,5 +1,5 @@
 {
- "generated_at_utc": "2026-12-13T20:44:06+00:00",
+ "generated_at_utc": "2026-12-13T20:54:06+00:00",
  "mode": "obs",
  "note": "Weather only. Observations since the start of each city's climate day (local standard time), latest hourly model curves and LAMP.",
  "cities": {
@@ -1291,8 +1291,8 @@
     "current_utc": "2026-12-13T19:51:00+00:00",
     "iem_max_f": 55.0,
     "iem_min_f": 41.0,
-    "iem_local_valid": "2026-12-13T14:51:00",
-    "iem_tmpf": 55.0,
+    "iem_local_valid": "2026-12-13T15:51:00",
+    "iem_tmpf": 54.0,
     "iem_same_day": true,
     "high_so_far_f": 55.0,
     "low_so_far_f": 41.0
@@ -3546,15 +3546,11 @@
    },
    "lamp": {
     "source": "IEM mos.json model=LAV",
-    "runtime": "2026-12-13 19:00",
+    "runtime": "2026-12-13 20:00",
     "points": [
      [
-      1797192000,
-      58.0
-     ],
-     [
       1797195600,
-      60.0
+      59.0
      ],
      [
       1797199200,
@@ -3578,7 +3574,7 @@
      ],
      [
       1797217200,
-      53.0
+      52.0
      ],
      [
       1797220800,
@@ -3590,12 +3586,12 @@
      ],
      [
       1797228000,
-      47.0
+      46.0
      ]
     ],
-    "hours": 11,
+    "hours": 10,
     "max_f": 61.0,
-    "min_f": 47.0,
+    "min_f": 46.0,
     "covers_full_day": true
    }
   },
@@ -3675,8 +3671,8 @@
     "current_utc": "2026-12-13T19:51:00+00:00",
     "iem_max_f": 55.0,
     "iem_min_f": 41.0,
-    "iem_local_valid": "2026-12-13T14:51:00",
-    "iem_tmpf": 55.0,
+    "iem_local_valid": "2026-12-13T15:51:00",
+    "iem_tmpf": 54.0,
     "iem_same_day": true,
     "high_so_far_f": 55.0,
     "low_so_far_f": 41.0
