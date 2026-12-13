@@ -1,5 +1,5 @@
 {
- "generated_at_utc": "2026-12-13T00:24:22+00:00",
+ "generated_at_utc": "2026-12-13T00:34:22+00:00",
  "mode": "obs",
  "note": "Weather only. Observations since the start of each city's climate day (local standard time), latest hourly model curves and LAMP.",
  "cities": {
@@ -293,14 +293,22 @@
      [
       1797120000,
       44.6
+     ],
+     [
+      1797120300,
+      42.8
+     ],
+     [
+      1797120600,
+      42.8
      ]
     ],
     "nws_max_f": 48.2,
     "six_hour_max_f": 48.9,
     "nws_min_f": 37.4,
     "six_hour_min_f": 37.0,
-    "current_f": 44.6,
-    "current_utc": "2026-12-13T00:00:00+00:00",
+    "current_f": 42.8,
+    "current_utc": "2026-12-13T00:10:00+00:00",
     "iem_max_f": 49.0,
     "iem_min_f": 37.0,
     "iem_local_valid": "2026-12-12T18:54:00",
@@ -889,6 +897,10 @@
       66.2
      ],
      [
+      1797119580,
+      66.9
+     ],
+     [
       1797119700,
       66.2
      ],
@@ -899,14 +911,22 @@
      [
       1797120300,
       66.2
+     ],
+     [
+      1797120600,
+      66.2
+     ],
+     [
+      1797120900,
+      66.2
      ]
     ],
     "nws_max_f": 68.0,
-    "six_hour_max_f": 64.0,
+    "six_hour_max_f": 68.0,
     "nws_min_f": 53.6,
     "six_hour_min_f": 51.1,
     "current_f": 66.2,
-    "current_utc": "2026-12-13T00:05:00+00:00",
+    "current_utc": "2026-12-13T00:15:00+00:00",
     "iem_max_f": 68.0,
     "iem_min_f": 51.0,
     "iem_local_valid": "2026-12-12T15:53:00",
@@ -2705,6 +2725,14 @@
      [
       1797120000,
       73.4
+     ],
+     [
+      1797120300,
+      73.4
+     ],
+     [
+      1797120600,
+      73.4
      ]
     ],
     "nws_max_f": 78.8,
@@ -2712,7 +2740,7 @@
     "nws_min_f": 57.2,
     "six_hour_min_f": 57.0,
     "current_f": 73.4,
-    "current_utc": "2026-12-13T00:00:00+00:00",
+    "current_utc": "2026-12-13T00:10:00+00:00",
     "iem_max_f": 79.0,
     "iem_min_f": 57.0,
     "iem_local_valid": "2026-12-12T18:53:00",
@@ -3273,6 +3301,10 @@
       66.2
      ],
      [
+      1797119460,
+      64.9
+     ],
+     [
       1797119700,
       64.4
      ],
@@ -3286,7 +3318,7 @@
      ]
     ],
     "nws_max_f": 66.2,
-    "six_hour_max_f": 60.1,
+    "six_hour_max_f": 66.9,
     "nws_min_f": 46.9,
     "six_hour_min_f": 46.9,
     "current_f": 64.4,
