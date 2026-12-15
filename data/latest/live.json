@@ -1,5 +1,5 @@
 {
- "generated_at_utc": "2026-12-15T13:10:38+00:00",
+ "generated_at_utc": "2026-12-15T13:20:37+00:00",
  "mode": "obs",
  "note": "Weather only. Observations since the start of each city's climate day (local standard time), latest hourly model curves and LAMP.",
  "cities": {
@@ -199,8 +199,8 @@
     "current_utc": "2026-12-15T12:35:00+00:00",
     "iem_max_f": 64.0,
     "iem_min_f": 59.0,
-    "iem_local_valid": "2026-12-15T07:09:00",
-    "iem_tmpf": 61.0,
+    "iem_local_valid": "2026-12-15T07:54:00",
+    "iem_tmpf": 62.0,
     "iem_same_day": true,
     "high_so_far_f": 64.4,
     "low_so_far_f": 59.0
@@ -1113,6 +1113,10 @@
      [
       1797337860,
       63.0
+     ],
+     [
+      1797339060,
+      63.0
      ]
     ],
     "nws_max_f": 64.0,
@@ -1120,7 +1124,7 @@
     "nws_min_f": 63.0,
     "six_hour_min_f": 63.0,
     "current_f": 63.0,
-    "current_utc": "2026-12-15T12:31:00+00:00",
+    "current_utc": "2026-12-15T12:51:00+00:00",
     "iem_max_f": 65.0,
     "iem_min_f": 63.0,
     "iem_local_valid": "2026-12-15T07:51:00",
@@ -1635,14 +1639,22 @@
      [
       1797338100,
       28.4
+     ],
+     [
+      1797339180,
+      28.0
+     ],
+     [
+      1797339600,
+      28.4
      ]
     ],
     "nws_max_f": 32.0,
     "six_hour_max_f": 32.0,
-    "nws_min_f": 28.4,
+    "nws_min_f": 28.0,
     "six_hour_min_f": 28.0,
     "current_f": 28.4,
-    "current_utc": "2026-12-15T12:35:00+00:00",
+    "current_utc": "2026-12-15T13:00:00+00:00",
     "iem_max_f": 32.0,
     "iem_min_f": 28.0,
     "iem_local_valid": "2026-12-15T06:53:00",
@@ -2181,21 +2193,57 @@
      [
       1797336000,
       78.8
+     ],
+     [
+      1797337500,
+      71.6
+     ],
+     [
+      1797337800,
+      71.6
+     ],
+     [
+      1797338100,
+      71.6
+     ],
+     [
+      1797338400,
+      71.6
+     ],
+     [
+      1797338700,
+      71.6
+     ],
+     [
+      1797339000,
+      71.6
+     ],
+     [
+      1797339180,
+      72.0
+     ],
+     [
+      1797339300,
+      71.6
+     ],
+     [
+      1797339600,
+      71.6
      ]
     ],
     "nws_max_f": 79.0,
     "six_hour_max_f": 79.0,
-    "nws_min_f": 77.0,
+    "nws_min_f": 71.6,
     "six_hour_min_f": 77.0,
-    "current_f": 78.8,
-    "current_utc": "2026-12-15T12:00:00+00:00",
+    "current_f": 71.6,
+    "current_utc": "2026-12-15T13:00:00+00:00",
     "iem_max_f": 80.0,
     "iem_min_f": 72.0,
     "iem_local_valid": "2026-12-15T07:53:00",
     "iem_tmpf": 72.0,
     "iem_same_day": true,
     "high_so_far_f": 80.0,
-    "low_so_far_f": 72.0
+    "low_so_far_f": 71.6
    },
    "curves": {
     "gfs": {
@@ -2687,6 +2735,14 @@
      [
       1797338100,
       44.6
+     ],
+     [
+      1797339060,
+      45.0
+     ],
+     [
+      1797339600,
+      44.6
      ]
     ],
     "nws_max_f": 48.9,
@@ -2694,7 +2750,7 @@
     "nws_min_f": 44.6,
     "six_hour_min_f": null,
     "current_f": 44.6,
-    "current_utc": "2026-12-15T12:35:00+00:00",
+    "current_utc": "2026-12-15T13:00:00+00:00",
     "iem_max_f": 49.0,
     "iem_min_f": 45.0,
     "iem_local_valid": "2026-12-15T05:51:00",
@@ -3141,6 +3197,10 @@
      [
       1797337860,
       63.0
+     ],
+     [
+      1797339060,
+      63.0
      ]
     ],
     "nws_max_f": 64.0,
@@ -3148,7 +3208,7 @@
     "nws_min_f": 63.0,
     "six_hour_min_f": 63.0,
     "current_f": 63.0,
-    "current_utc": "2026-12-15T12:31:00+00:00",
+    "current_utc": "2026-12-15T12:51:00+00:00",
     "iem_max_f": 65.0,
     "iem_min_f": 63.0,
     "iem_local_valid": "2026-12-15T07:51:00",
@@ -3715,6 +3775,18 @@
      [
       1797338100,
       42.8
+     ],
+     [
+      1797339000,
+      42.8
+     ],
+     [
+      1797339120,
+      43.0
+     ],
+     [
+      1797339600,
+      42.8
      ]
     ],
     "nws_max_f": 60.8,
@@ -3722,7 +3794,7 @@
     "nws_min_f": 42.8,
     "six_hour_min_f": 45.0,
     "current_f": 42.8,
-    "current_utc": "2026-12-15T12:35:00+00:00",
+    "current_utc": "2026-12-15T13:00:00+00:00",
     "iem_max_f": 60.0,
     "iem_min_f": 43.0,
     "iem_local_valid": "2026-12-15T07:52:00",
