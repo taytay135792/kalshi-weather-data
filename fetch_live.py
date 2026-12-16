@@ -105,13 +105,24 @@ def fetch_obs(city, now, errors):
             out["iem_same_day"] = lv == day.isoformat()
     except Exception as e:
         errors.append(f"{city} IEM currents: {e}")
-    cands = [out.get("nws_max_f"), out.get("six_hour_max_f"),
-             out.get("iem_max_f") if out.get("iem_same_day") else None]
-    cands = [x for x in cands if isinstance(x, (int, float))]
+    # IEM's running max/min has been wrong on its own (Dec 15: Miami max 83 when NWS obs, the 6-hour max
+    # and the official high were all 79; NYC min 56 while NWS said 61). Only trust it when it is within
+    # IEM_TOL_F of the NWS readings; if NWS has no readings, IEM is used as before.
+    IEM_TOL_F = 1.0
+    num = lambda x: isinstance(x, (int, float))
+    nws_hi = [x for x in (out.get("nws_max_f"), out.get("six_hour_max_f")) if num(x)]
+    nws_lo = [x for x in (out.get("nws_min_f"), out.get("six_hour_min_f")) if num(x)]
+    iem_hi = out.get("iem_max_f") if out.get("iem_same_day") and num(out.get("iem_max_f")) else None
+    iem_lo = out.get("iem_min_f") if out.get("iem_same_day") and num(out.get("iem_min_f")) else None
+    if iem_hi is not None and nws_hi and iem_hi > max(nws_hi) + IEM_TOL_F:
+        out["iem_max_rejected"] = True
+        iem_hi = None
+    if iem_lo is not None and nws_lo and iem_lo < min(nws_lo) - IEM_TOL_F:
+        out["iem_min_rejected"] = True
+        iem_lo = None
+    cands = nws_hi + ([iem_hi] if iem_hi is not None else [])
     out["high_so_far_f"] = max(cands) if cands else None
-    lows = [out.get("nws_min_f"), out.get("six_hour_min_f"),
-            out.get("iem_min_f") if out.get("iem_same_day") else None]
-    lows = [x for x in lows if isinstance(x, (int, float))]
+    lows = nws_lo + ([iem_lo] if iem_lo is not None else [])
     out["low_so_far_f"] = min(lows) if lows else None
     return out
 
