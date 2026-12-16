@@ -1,5 +1,5 @@
 {
- "generated_at_utc": "2026-12-16T00:42:38+00:00",
+ "generated_at_utc": "2026-12-16T00:52:37+00:00",
  "mode": "obs",
  "note": "Weather only. Observations since the start of each city's climate day (local standard time), latest hourly model curves and LAMP.",
  "cities": {
@@ -688,12 +688,8 @@
    },
    "lamp": {
     "source": "IEM mos.json model=LAV",
-    "runtime": "2026-12-15 23:00",
+    "runtime": "2026-12-16 00:00",
     "points": [
-     [
-      1797379200,
-      58.0
-     ],
      [
       1797382800,
       58.0
@@ -711,7 +707,7 @@
       58.0
      ]
     ],
-    "hours": 5,
+    "hours": 4,
     "max_f": 58.0,
     "min_f": 58.0,
     "covers_full_day": true
@@ -1302,19 +1298,15 @@
    },
    "lamp": {
     "source": "IEM mos.json model=LAV",
-    "runtime": "2026-12-15 23:00",
+    "runtime": "2026-12-16 00:00",
     "points": [
-     [
-      1797379200,
-      70.0
-     ],
      [
       1797382800,
       68.0
      ],
      [
       1797386400,
-      67.0
+      66.0
      ],
      [
       1797390000,
@@ -1322,7 +1314,7 @@
      ],
      [
       1797393600,
-      65.0
+      64.0
      ],
      [
       1797397200,
@@ -1337,8 +1329,8 @@
       63.0
      ]
     ],
-    "hours": 8,
-    "max_f": 70.0,
+    "hours": 7,
+    "max_f": 68.0,
     "min_f": 63.0,
     "covers_full_day": true
    }
@@ -1503,8 +1495,8 @@
     "current_utc": "2026-12-15T23:51:00+00:00",
     "iem_max_f": 65.0,
     "iem_min_f": 55.0,
-    "iem_local_valid": "2026-12-15T18:51:00",
-    "iem_tmpf": 55.0,
+    "iem_local_valid": "2026-12-15T19:51:00",
+    "iem_tmpf": 56.0,
     "iem_same_day": true,
     "high_so_far_f": 65.0,
     "low_so_far_f": 55.0
@@ -3858,19 +3850,15 @@
    },
    "lamp": {
     "source": "IEM mos.json model=LAV",
-    "runtime": "2026-12-15 23:00",
+    "runtime": "2026-12-16 00:00",
     "points": [
      [
-      1797379200,
-      65.0
-     ],
-     [
       1797382800,
-      63.0
+      62.0
      ],
      [
       1797386400,
-      60.0
+      59.0
      ],
      [
       1797390000,
@@ -3889,8 +3877,8 @@
       51.0
      ]
     ],
-    "hours": 7,
-    "max_f": 65.0,
+    "hours": 6,
+    "max_f": 62.0,
     "min_f": 51.0,
     "covers_full_day": true
    }
@@ -4055,8 +4043,8 @@
     "current_utc": "2026-12-15T23:51:00+00:00",
     "iem_max_f": 65.0,
     "iem_min_f": 55.0,
-    "iem_local_valid": "2026-12-15T18:51:00",
-    "iem_tmpf": 55.0,
+    "iem_local_valid": "2026-12-15T19:51:00",
+    "iem_tmpf": 56.0,
     "iem_same_day": true,
     "high_so_far_f": 65.0,
     "low_so_far_f": 55.0
