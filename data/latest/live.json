@@ -1,5 +1,5 @@
 {
- "generated_at_utc": "2026-12-16T19:47:18+00:00",
+ "generated_at_utc": "2026-12-16T19:57:17+00:00",
  "mode": "obs",
  "note": "Weather only. Observations since the start of each city's climate day (local standard time), latest hourly model curves and LAMP.",
  "cities": {
@@ -314,10 +314,11 @@
     "current_f": 48.2,
     "current_utc": "2026-12-16T19:10:00+00:00",
     "iem_max_f": 60.0,
-    "iem_min_f": 49.0,
-    "iem_local_valid": "2026-12-16T14:29:00",
-    "iem_tmpf": 49.0,
+    "iem_min_f": 46.0,
+    "iem_local_valid": "2026-12-16T14:54:00",
+    "iem_tmpf": 46.0,
     "iem_same_day": true,
+    "iem_min_rejected": true,
     "high_so_far_f": 60.8,
     "low_so_far_f": 48.2
    },
@@ -1343,7 +1344,7 @@
     "current_utc": "2026-12-16T18:51:00+00:00",
     "iem_max_f": 57.0,
     "iem_min_f": 37.0,
-    "iem_local_valid": "2026-12-16T13:51:00",
+    "iem_local_valid": "2026-12-16T14:51:00",
     "iem_tmpf": 40.0,
     "iem_same_day": true,
     "high_so_far_f": 57.0,
@@ -1977,7 +1978,7 @@
     "current_utc": "2026-12-16T19:20:00+00:00",
     "iem_max_f": 31.0,
     "iem_min_f": 18.0,
-    "iem_local_valid": "2026-12-16T12:53:00",
+    "iem_local_valid": "2026-12-16T13:53:00",
     "iem_tmpf": 31.0,
     "iem_same_day": true,
     "high_so_far_f": 31.0,
@@ -2635,8 +2636,8 @@
     "current_utc": "2026-12-16T19:20:00+00:00",
     "iem_max_f": 68.0,
     "iem_min_f": 61.0,
-    "iem_local_valid": "2026-12-16T13:53:00",
-    "iem_tmpf": 67.0,
+    "iem_local_valid": "2026-12-16T14:53:00",
+    "iem_tmpf": 68.0,
     "iem_same_day": true,
     "high_so_far_f": 68.0,
     "low_so_far_f": 60.8
@@ -3263,11 +3264,12 @@
     "six_hour_min_f": 45.0,
     "current_f": 62.6,
     "current_utc": "2026-12-16T19:30:00+00:00",
-    "iem_max_f": 60.0,
+    "iem_max_f": 64.0,
     "iem_min_f": 45.0,
-    "iem_local_valid": "2026-12-16T11:51:00",
-    "iem_tmpf": 60.0,
+    "iem_local_valid": "2026-12-16T12:51:00",
+    "iem_tmpf": 64.0,
     "iem_same_day": true,
+    "iem_max_rejected": true,
     "high_so_far_f": 62.6,
     "low_so_far_f": 44.6
    },
@@ -3739,7 +3741,7 @@
     "current_utc": "2026-12-16T18:51:00+00:00",
     "iem_max_f": 57.0,
     "iem_min_f": 37.0,
-    "iem_local_valid": "2026-12-16T13:51:00",
+    "iem_local_valid": "2026-12-16T14:51:00",
     "iem_tmpf": 40.0,
     "iem_same_day": true,
     "high_so_far_f": 57.0,
@@ -4373,7 +4375,7 @@
     "current_utc": "2026-12-16T19:20:00+00:00",
     "iem_max_f": 48.0,
     "iem_min_f": 30.0,
-    "iem_local_valid": "2026-12-16T13:52:00",
+    "iem_local_valid": "2026-12-16T14:52:00",
     "iem_tmpf": 48.0,
     "iem_same_day": true,
     "high_so_far_f": 48.2,
@@ -4582,6 +4584,107 @@
       ]
      ]
     },
+    "hrrr": {
+     "model_id": "ncep_hrrr_conus",
+     "points": [
+      [
+       1797397200,
+       32.4
+      ],
+      [
+       1797400800,
+       32.0
+      ],
+      [
+       1797404400,
+       32.0
+      ],
+      [
+       1797408000,
+       31.9
+      ],
+      [
+       1797411600,
+       32.0
+      ],
+      [
+       1797415200,
+       31.7
+      ],
+      [
+       1797418800,
+       31.3
+      ],
+      [
+       1797422400,
+       30.8
+      ],
+      [
+       1797426000,
+       30.0
+      ],
+      [
+       1797429600,
+       32.7
+      ],
+      [
+       1797433200,
+       36.3
+      ],
+      [
+       1797436800,
+       39.8
+      ],
+      [
+       1797440400,
+       42.1
+      ],
+      [
+       1797444000,
+       44.5
+      ],
+      [
+       1797447600,
+       45.3
+      ],
+      [
+       1797451200,
+       46.2
+      ],
+      [
+       1797454800,
+       46.1
+      ],
+      [
+       1797458400,
+       44.5
+      ],
+      [
+       1797462000,
+       40.9
+      ],
+      [
+       1797465600,
+       39.1
+      ],
+      [
+       1797469200,
+       37.4
+      ],
+      [
+       1797472800,
+       36.0
+      ],
+      [
+       1797476400,
+       35.2
+      ],
+      [
+       1797480000,
+       34.4
+      ]
+     ]
+    },
     "rrfs": {
      "model_id": "ncep_rrfs_conus",
      "points": [
@@ -4739,7 +4842,6 @@
   "Chicago curve hrrr dropped: identical to gfs (the data source is substituting one model for another)",
   "Miami curve hrrr dropped: identical to gfs (the data source is substituting one model for another)",
   "Phoenix curve hrrr dropped: identical to gfs (the data source is substituting one model for another)",
-  "NYC low curve hrrr dropped: identical to gfs (the data source is substituting one model for another)",
-  "Atlanta low curve hrrr dropped: identical to gfs (the data source is substituting one model for another)"
+  "NYC low curve hrrr dropped: identical to gfs (the data source is substituting one model for another)"
  ]
 }
