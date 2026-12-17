@@ -1,5 +1,5 @@
 {
- "generated_at_utc": "2026-12-17T01:28:24+00:00",
+ "generated_at_utc": "2026-12-17T01:38:25+00:00",
  "mode": "obs",
  "note": "Weather only. Observations since the start of each city's climate day (local standard time), latest hourly model curves and LAMP.",
  "cities": {
@@ -1521,14 +1521,18 @@
      [
       1797465060,
       39.0
+     ],
+     [
+      1797468660,
+      39.9
      ]
     ],
     "nws_max_f": 57.0,
     "six_hour_max_f": 55.0,
     "nws_min_f": 37.9,
     "six_hour_min_f": 37.0,
-    "current_f": 39.0,
-    "current_utc": "2026-12-16T23:51:00+00:00",
+    "current_f": 39.9,
+    "current_utc": "2026-12-17T00:51:00+00:00",
     "iem_max_f": 57.0,
     "iem_min_f": 37.0,
     "iem_local_valid": "2026-12-16T19:51:00",
@@ -1844,27 +1848,23 @@
    },
    "lamp": {
     "source": "IEM mos.json model=LAV",
-    "runtime": "2026-12-17 00:00",
+    "runtime": "2026-12-17 01:00",
     "points": [
      [
-      1797469200,
-      38.0
-     ],
-     [
       1797472800,
-      38.0
+      39.0
      ],
      [
       1797476400,
-      37.0
+      38.0
      ],
      [
       1797480000,
       37.0
      ]
     ],
-    "hours": 4,
-    "max_f": 38.0,
+    "hours": 3,
+    "max_f": 39.0,
     "min_f": 37.0,
     "covers_full_day": true
    }
@@ -4098,14 +4098,18 @@
      [
       1797465060,
       39.0
+     ],
+     [
+      1797468660,
+      39.9
      ]
     ],
     "nws_max_f": 57.0,
     "six_hour_max_f": 55.0,
     "nws_min_f": 37.9,
     "six_hour_min_f": 37.0,
-    "current_f": 39.0,
-    "current_utc": "2026-12-16T23:51:00+00:00",
+    "current_f": 39.9,
+    "current_utc": "2026-12-17T00:51:00+00:00",
     "iem_max_f": 57.0,
     "iem_min_f": 37.0,
     "iem_local_valid": "2026-12-16T19:51:00",
@@ -4421,27 +4425,23 @@
    },
    "lamp": {
     "source": "IEM mos.json model=LAV",
-    "runtime": "2026-12-17 00:00",
+    "runtime": "2026-12-17 01:00",
     "points": [
      [
-      1797469200,
-      38.0
-     ],
-     [
       1797472800,
-      38.0
+      39.0
      ],
      [
       1797476400,
-      37.0
+      38.0
      ],
      [
       1797480000,
       37.0
      ]
     ],
-    "hours": 4,
-    "max_f": 38.0,
+    "hours": 3,
+    "max_f": 39.0,
     "min_f": 37.0,
     "covers_full_day": true
    }
