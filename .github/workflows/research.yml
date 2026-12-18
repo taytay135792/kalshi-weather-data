@@ -1,0 +1,45 @@
+name: Research data download
+
+# One-time (resumable) download for recalibrating the forecast blend and testing NBM probabilities:
+# day-ahead model forecasts since 2024 (Open-Meteo Previous Runs API), official daily highs/lows
+# (NWS climate reports via the Iowa Environmental Mesonet), and archived NBM / GFS MOS station bulletins.
+# Starts when this file or research_fetch.py is pushed, or by hand from the Actions tab.
+# Takes about 3-4 hours; if it stops at the time limit, run it again and it picks up where it left off.
+on:
+  push:
+    branches: [main]
+    paths: ["research_fetch.py", ".github/workflows/research.yml"]
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: research
+  cancel-in-progress: false
+
+jobs:
+  research:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Download
+        env:
+          RESEARCH_START: "2024-01-01"
+          RESEARCH_END: "2026-12-17"
+          MAX_MIN: "320"
+        run: python research_fetch.py
+      - name: Commit results
+        if: always()
+        run: |
+          git config user.name "forecast-bot"
+          git config user.email "forecast-bot@users.noreply.github.com"
+          git add data/research
+          git diff --cached --quiet && exit 0
+          git commit -q -m "Research data $(date -u +%Y-%m-%dT%H:%MZ)"
+          for i in 1 2 3 4 5; do git pull --rebase --quiet && git push --quiet && exit 0; sleep 10; done
+          exit 1
