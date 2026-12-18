@@ -1,0 +1,53 @@
+name: Kalshi history download
+
+# Downloads public Kalshi market history (results, the 10:45 PM PT bid/ask, and every trade) for the
+# daily temperature markets, for backtesting the paper strategies. Read-only, never signs in.
+# Commits every 25 city-days, so nothing is lost if a run stops. Restarts itself every 6 hours
+# until everything is downloaded (then those runs finish in seconds).
+on:
+  push:
+    branches: [main]
+    paths: ["kalshi_history.py", ".github/workflows/kalshi_history.yml"]
+  schedule:
+    - cron: "17 */6 * * *"
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: kalshi-history
+  cancel-in-progress: false
+
+jobs:
+  download:
+    runs-on: ubuntu-latest
+    timeout-minutes: 345
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Download in batches, committing as it goes
+        env:
+          KH_START: "2026-06-01"
+          KH_END: "2026-12-16"
+          KH_MAX_MIN: "320"
+        run: |
+          git config user.name "forecast-bot"
+          git config user.email "forecast-bot@users.noreply.github.com"
+          if [ -f data/kalshi_hist/status.json ] && grep -q '"complete": true' data/kalshi_hist/status.json; then
+            echo "already complete"; exit 0
+          fi
+          commit() {
+            git add data/kalshi_hist
+            git diff --cached --quiet && return 0
+            git commit -q -m "Kalshi history $(date -u +%Y-%m-%dT%H:%MZ)"
+            for i in 1 2 3 4 5; do git pull --rebase --quiet && git push --quiet && return 0; sleep 10; done
+          }
+          END=$((SECONDS + 330*60))
+          while [ $SECONDS -lt $END ]; do
+            set +e; python kalshi_history.py; RC=$?; set -e
+            commit
+            [ $RC -eq 3 ] || break          # 3 = batch done or time limit: commit and continue
+          done
