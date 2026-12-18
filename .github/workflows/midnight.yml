@@ -1,0 +1,82 @@
+name: Midnight forecast refresh
+
+# Collects a fresh forecast after the 00 UTC model runs are published (ECMWF's usually appears
+# between about 07:00 and 07:40 UTC, i.e. 11 PM-midnight PT), so the paper strategy
+# "±3¢ refreshed at midnight" can re-price its quotes before the overnight trading hours.
+# Two collections: about 07:45 and 08:30 UTC. Writes
+#   data/latest/forecast_midnight.json                    newest collection
+#   data/midnight/<target date>/forecast_<HHMM>Z.json     every collection
+#   data/midnight/<target date>/meta_<HHMM>Z.json         which model runs Open-Meteo had at the time
+# Does NOT touch data/latest/forecast.json or kalshi.json (the nightly job owns those).
+# GitHub often starts scheduled runs 1-2 hours late, so the job is scheduled early and waits;
+# the second schedule is a backup and skips collections that were already done.
+on:
+  schedule:
+    - cron: "40 5 * * *"
+    - cron: "50 6 * * *"
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: midnight-forecast
+  cancel-in-progress: false
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 240
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Collect after the 00 UTC runs
+        run: |
+          git config user.name "forecast-bot"
+          git config user.email "forecast-bot@users.noreply.github.com"
+          mins() { echo $(( 10#$(date -u +%H) * 60 + 10#$(date -u +%M) )); }
+          # window: 07:45 (465) to 09:30 (570) UTC
+          m=$(mins)
+          if [ $m -ge 570 ] && [ $m -lt 1200 ]; then echo "outside the window, nothing to do"; exit 0; fi
+          if [ $m -ge 1200 ]; then sleep $(( (1440 + 465 - m) * 60 )); elif [ $m -lt 465 ]; then sleep $(( (465 - m) * 60 )); fi
+          for SLOT in 465 510; do
+            m=$(mins)
+            [ $m -ge 570 ] && break
+            [ $m -lt $SLOT ] && sleep $(( (SLOT - m) * 60 ))
+            git pull --rebase --quiet || true
+            # skip if a collection already happened in the last 30 minutes (backup run)
+            if [ -f data/latest/forecast_midnight.json ] && python - <<'EOF'
+          import json, datetime as dt, sys
+          g = json.load(open("data/latest/forecast_midnight.json"))["generated_at_utc"]
+          age = (dt.datetime.now(dt.timezone.utc) - dt.datetime.fromisoformat(g)).total_seconds()
+          sys.exit(0 if age < 1800 else 1)
+          EOF
+            then echo "collected recently, skipping slot $SLOT"; continue; fi
+            rm -rf /tmp/mn
+            timeout 1500 python fetch_forecasts.py --out /tmp/mn || echo "run had errors; keeping whatever it wrote"
+            [ -f /tmp/mn/latest/forecast.json ] || continue
+            DAY=$(python -c "import json;print(json.load(open('/tmp/mn/latest/forecast.json'))['target_date'])")
+            STAMP=$(date -u +%H%M)
+            mkdir -p "data/midnight/$DAY" data/latest
+            cp /tmp/mn/latest/forecast.json "data/midnight/$DAY/forecast_${STAMP}Z.json"
+            cp /tmp/mn/latest/forecast.json data/latest/forecast_midnight.json
+            # which model runs were available (best effort; Open-Meteo per-model metadata)
+            python - "data/midnight/$DAY/meta_${STAMP}Z.json" <<'EOF'
+          import json, sys, urllib.request
+          out = {}
+          for m in ["ecmwf_ifs025", "ecmwf_aifs025_single", "ncep_gfs013", "ncep_hrrr_conus", "ncep_nbm_conus", "dwd_icon"]:
+              try:
+                  with urllib.request.urlopen(f"https://api.open-meteo.com/data/{m}/static/meta.json", timeout=20) as r:
+                      out[m] = json.load(r)
+              except Exception as e:
+                  out[m] = {"error": str(e)}
+          json.dump(out, open(sys.argv[1], "w"), indent=1)
+          EOF
+            git add data/midnight data/latest/forecast_midnight.json
+            if ! git diff --cached --quiet; then
+              git commit -q -m "Midnight forecast $(date -u +%Y-%m-%dT%H:%MZ)"
+              for i in 1 2 3; do git pull --rebase --quiet && git push --quiet && break; sleep 5; done
+            fi
+          done
