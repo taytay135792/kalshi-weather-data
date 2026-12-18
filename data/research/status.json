@@ -1,0 +1,2831 @@
+{
+ "start": "2024-01-01",
+ "end": "2026-12-17",
+ "done": {
+  "cli|Boston|2024": 366,
+  "cli|Boston|2025": 363,
+  "cli|Boston|2026": 351,
+  "cli|LA|2024": 366,
+  "cli|LA|2025": 363,
+  "cli|LA|2026": 351,
+  "cli|NYC|2024": 366,
+  "cli|NYC|2025": 363,
+  "cli|NYC|2026": 351,
+  "cli|Chicago|2024": 366,
+  "cli|Chicago|2025": 365,
+  "cli|Chicago|2026": 351,
+  "cli|Miami|2024": 366,
+  "cli|Miami|2025": 363,
+  "cli|Miami|2026": 351,
+  "cli|Phoenix|2024": 366,
+  "cli|Phoenix|2025": 365,
+  "cli|Phoenix|2026": 351,
+  "cli|NYC low|2024": 366,
+  "cli|NYC low|2025": 363,
+  "cli|NYC low|2026": 351,
+  "cli|Atlanta low|2024": 366,
+  "cli|Atlanta low|2025": 362,
+  "cli|Atlanta low|2026": 351,
+  "NBS|Boston|2024-01": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "NBS|Boston|2024-02": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "NBS|Boston|2024-03": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "NBS|Boston|2024-04": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "NBS|Boston|2024-05": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "NBS|Boston|2024-06": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "NBS|Boston|2024-07": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "NBS|Boston|2024-08": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "NBS|Boston|2024-09": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "NBS|Boston|2024-10": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "NBS|Boston|2024-11": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "NBS|Boston|2024-12": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "NBS|Boston|2025-01": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "NBS|Boston|2025-02": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "NBS|Boston|2025-03": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "NBS|Boston|2025-04": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "NBS|Boston|2025-05": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "NBS|Boston|2025-06": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "NBS|Boston|2025-07": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "NBS|Boston|2025-08": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "NBS|Boston|2025-09": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "NBS|Boston|2025-10": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "NBS|Boston|2025-11": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "NBS|Boston|2025-12": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "NBS|Boston|2026-01": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "NBS|Boston|2026-02": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "NBS|Boston|2026-03": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "NBS|Boston|2026-04": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "NBS|Boston|2026-05": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "NBS|Boston|2026-06": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "NBS|Boston|2026-07": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "NBS|Boston|2026-08": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "NBS|Boston|2026-09": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "NBS|Boston|2026-10": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "NBS|Boston|2026-11": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "NBS|Boston|2026-12": {
+   "bulletins": 34,
+   "rows": 0
+  },
+  "NBS|LA|2024-01": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "NBS|LA|2024-02": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "NBS|LA|2024-03": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "NBS|LA|2024-04": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "NBS|LA|2024-05": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "NBS|LA|2024-06": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "NBS|LA|2024-07": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "NBS|LA|2024-08": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "NBS|LA|2024-09": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "NBS|LA|2024-10": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "NBS|LA|2024-11": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "NBS|LA|2024-12": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "NBS|LA|2025-01": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "NBS|LA|2025-02": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "NBS|LA|2025-03": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "NBS|LA|2025-04": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "NBS|LA|2025-05": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "NBS|LA|2025-06": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "NBS|LA|2025-07": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "NBS|LA|2025-08": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "NBS|LA|2025-09": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "NBS|LA|2025-10": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "NBS|LA|2025-11": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "NBS|LA|2025-12": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "NBS|LA|2026-01": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "NBS|LA|2026-02": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "NBS|LA|2026-03": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "NBS|LA|2026-04": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "NBS|LA|2026-05": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "NBS|LA|2026-06": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "NBS|LA|2026-07": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "NBS|LA|2026-08": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "NBS|LA|2026-09": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "NBS|LA|2026-10": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "NBS|LA|2026-11": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "NBS|LA|2026-12": {
+   "bulletins": 34,
+   "rows": 0
+  },
+  "NBS|NYC|2024-01": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "NBS|NYC|2024-02": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "NBS|NYC|2024-03": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "NBS|NYC|2024-04": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "NBS|NYC|2024-05": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "NBS|NYC|2024-06": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "NBS|NYC|2024-07": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "NBS|NYC|2024-08": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "NBS|NYC|2024-09": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "NBS|NYC|2024-10": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "NBS|NYC|2024-11": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "NBS|NYC|2024-12": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "NBS|NYC|2025-01": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "NBS|NYC|2025-02": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "NBS|NYC|2025-03": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "NBS|NYC|2025-04": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "NBS|NYC|2025-05": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "NBS|NYC|2025-06": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "NBS|NYC|2025-07": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "NBS|NYC|2025-08": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "NBS|NYC|2025-09": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "NBS|NYC|2025-10": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "NBS|NYC|2025-11": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "NBS|NYC|2025-12": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "NBS|NYC|2026-01": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "NBS|NYC|2026-02": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "NBS|NYC|2026-03": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "NBS|NYC|2026-04": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "NBS|NYC|2026-05": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "NBS|NYC|2026-06": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "NBS|NYC|2026-07": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "NBS|NYC|2026-08": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "NBS|NYC|2026-09": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "NBS|NYC|2026-10": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "NBS|NYC|2026-11": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "NBS|NYC|2026-12": {
+   "bulletins": 34,
+   "rows": 0
+  },
+  "NBS|Chicago|2024-01": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "NBS|Chicago|2024-02": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "NBS|Chicago|2024-03": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "NBS|Chicago|2024-04": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "NBS|Chicago|2024-05": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "NBS|Chicago|2024-06": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "NBS|Chicago|2024-07": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "NBS|Chicago|2024-08": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "NBS|Chicago|2024-09": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "NBS|Chicago|2024-10": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "NBS|Chicago|2024-11": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "NBS|Chicago|2024-12": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "NBS|Chicago|2025-01": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "NBS|Chicago|2025-02": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "NBS|Chicago|2025-03": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "NBS|Chicago|2025-04": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "NBS|Chicago|2025-05": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "NBS|Chicago|2025-06": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "NBS|Chicago|2025-07": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "NBS|Chicago|2025-08": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "NBS|Chicago|2025-09": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "NBS|Chicago|2025-10": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "NBS|Chicago|2025-11": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "NBS|Chicago|2025-12": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "NBS|Chicago|2026-01": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "NBS|Chicago|2026-02": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "NBS|Chicago|2026-03": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "NBS|Chicago|2026-04": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "NBS|Chicago|2026-05": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "NBS|Chicago|2026-06": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "NBS|Chicago|2026-07": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "NBS|Chicago|2026-08": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "NBS|Chicago|2026-09": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "NBS|Chicago|2026-10": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "NBS|Chicago|2026-11": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "NBS|Chicago|2026-12": {
+   "bulletins": 34,
+   "rows": 0
+  },
+  "NBS|Miami|2024-01": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "NBS|Miami|2024-02": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "NBS|Miami|2024-03": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "NBS|Miami|2024-04": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "NBS|Miami|2024-05": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "NBS|Miami|2024-06": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "NBS|Miami|2024-07": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "NBS|Miami|2024-08": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "NBS|Miami|2024-09": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "NBS|Miami|2024-10": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "NBS|Miami|2024-11": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "NBS|Miami|2024-12": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "NBS|Miami|2025-01": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "NBS|Miami|2025-02": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "NBS|Miami|2025-03": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "NBS|Miami|2025-04": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "NBS|Miami|2025-05": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "NBS|Miami|2025-06": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "NBS|Miami|2025-07": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "NBS|Miami|2025-08": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "NBS|Miami|2025-09": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "NBS|Miami|2025-10": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "NBS|Miami|2025-11": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "NBS|Miami|2025-12": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "NBS|Miami|2026-01": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "NBS|Miami|2026-02": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "NBS|Miami|2026-03": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "NBS|Miami|2026-04": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "NBS|Miami|2026-05": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "NBS|Miami|2026-06": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "NBS|Miami|2026-07": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "NBS|Miami|2026-08": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "NBS|Miami|2026-09": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "NBS|Miami|2026-10": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "NBS|Miami|2026-11": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "NBS|Miami|2026-12": {
+   "bulletins": 34,
+   "rows": 0
+  },
+  "NBS|Phoenix|2024-01": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "NBS|Phoenix|2024-02": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "NBS|Phoenix|2024-03": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "NBS|Phoenix|2024-04": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "NBS|Phoenix|2024-05": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "NBS|Phoenix|2024-06": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "NBS|Phoenix|2024-07": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "NBS|Phoenix|2024-08": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "NBS|Phoenix|2024-09": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "NBS|Phoenix|2024-10": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "NBS|Phoenix|2024-11": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "NBS|Phoenix|2024-12": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "NBS|Phoenix|2025-01": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "NBS|Phoenix|2025-02": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "NBS|Phoenix|2025-03": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "NBS|Phoenix|2025-04": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "NBS|Phoenix|2025-05": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "NBS|Phoenix|2025-06": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "NBS|Phoenix|2025-07": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "NBS|Phoenix|2025-08": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "NBS|Phoenix|2025-09": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "NBS|Phoenix|2025-10": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "NBS|Phoenix|2025-11": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "NBS|Phoenix|2025-12": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "NBS|Phoenix|2026-01": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "NBS|Phoenix|2026-02": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "NBS|Phoenix|2026-03": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "NBS|Phoenix|2026-04": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "NBS|Phoenix|2026-05": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "NBS|Phoenix|2026-06": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "NBS|Phoenix|2026-07": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "NBS|Phoenix|2026-08": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "NBS|Phoenix|2026-09": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "NBS|Phoenix|2026-10": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "NBS|Phoenix|2026-11": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "NBS|Phoenix|2026-12": {
+   "bulletins": 34,
+   "rows": 0
+  },
+  "NBS|NYC low|2024-01": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "NBS|NYC low|2024-02": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "NBS|NYC low|2024-03": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "NBS|NYC low|2024-04": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "NBS|NYC low|2024-05": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "NBS|NYC low|2024-06": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "NBS|NYC low|2024-07": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "NBS|NYC low|2024-08": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "NBS|NYC low|2024-09": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "NBS|NYC low|2024-10": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "NBS|NYC low|2024-11": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "NBS|NYC low|2024-12": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "NBS|NYC low|2025-01": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "NBS|NYC low|2025-02": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "NBS|NYC low|2025-03": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "NBS|NYC low|2025-04": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "NBS|NYC low|2025-05": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "NBS|NYC low|2025-06": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "NBS|NYC low|2025-07": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "NBS|NYC low|2025-08": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "NBS|NYC low|2025-09": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "NBS|NYC low|2025-10": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "NBS|NYC low|2025-11": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "NBS|NYC low|2025-12": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "NBS|NYC low|2026-01": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "NBS|NYC low|2026-02": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "NBS|NYC low|2026-03": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "NBS|NYC low|2026-04": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "NBS|NYC low|2026-05": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "NBS|NYC low|2026-06": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "NBS|NYC low|2026-07": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "NBS|NYC low|2026-08": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "NBS|NYC low|2026-09": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "NBS|NYC low|2026-10": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "NBS|NYC low|2026-11": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "NBS|NYC low|2026-12": {
+   "bulletins": 34,
+   "rows": 0
+  },
+  "NBS|Atlanta low|2024-01": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "NBS|Atlanta low|2024-02": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "NBS|Atlanta low|2024-03": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "NBS|Atlanta low|2024-04": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "NBS|Atlanta low|2024-05": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "NBS|Atlanta low|2024-06": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "NBS|Atlanta low|2024-07": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "NBS|Atlanta low|2024-08": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "NBS|Atlanta low|2024-09": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "NBS|Atlanta low|2024-10": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "NBS|Atlanta low|2024-11": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "NBS|Atlanta low|2024-12": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "NBS|Atlanta low|2025-01": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "NBS|Atlanta low|2025-02": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "NBS|Atlanta low|2025-03": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "NBS|Atlanta low|2025-04": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "NBS|Atlanta low|2025-05": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "NBS|Atlanta low|2025-06": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "NBS|Atlanta low|2025-07": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "NBS|Atlanta low|2025-08": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "NBS|Atlanta low|2025-09": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "NBS|Atlanta low|2025-10": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "NBS|Atlanta low|2025-11": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "NBS|Atlanta low|2025-12": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "NBS|Atlanta low|2026-01": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "NBS|Atlanta low|2026-02": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "NBS|Atlanta low|2026-03": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "NBS|Atlanta low|2026-04": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "NBS|Atlanta low|2026-05": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "NBS|Atlanta low|2026-06": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "NBS|Atlanta low|2026-07": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "NBS|Atlanta low|2026-08": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "NBS|Atlanta low|2026-09": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "NBS|Atlanta low|2026-10": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "NBS|Atlanta low|2026-11": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "NBS|Atlanta low|2026-12": {
+   "bulletins": 34,
+   "rows": 0
+  },
+  "MAV|Boston|2024-01": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "MAV|Boston|2024-02": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "MAV|Boston|2024-03": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "MAV|Boston|2024-04": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "MAV|Boston|2024-05": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "MAV|Boston|2024-06": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "MAV|Boston|2024-07": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "MAV|Boston|2024-08": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "MAV|Boston|2024-09": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "MAV|Boston|2024-10": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "MAV|Boston|2024-11": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "MAV|Boston|2024-12": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "MAV|Boston|2025-01": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "MAV|Boston|2025-02": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "MAV|Boston|2025-03": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "MAV|Boston|2025-04": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "MAV|Boston|2025-05": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "MAV|Boston|2025-06": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "MAV|Boston|2025-07": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "MAV|Boston|2025-08": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "MAV|Boston|2025-09": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "MAV|Boston|2025-10": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "MAV|Boston|2025-11": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "MAV|Boston|2025-12": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "MAV|Boston|2026-01": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "MAV|Boston|2026-02": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "MAV|Boston|2026-03": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "MAV|Boston|2026-04": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "MAV|Boston|2026-05": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "MAV|Boston|2026-06": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "MAV|Boston|2026-07": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "MAV|Boston|2026-08": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "MAV|Boston|2026-09": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "MAV|Boston|2026-10": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "MAV|Boston|2026-11": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "MAV|Boston|2026-12": {
+   "bulletins": 34,
+   "rows": 7
+  },
+  "MAV|LA|2024-01": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "MAV|LA|2024-02": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "MAV|LA|2024-03": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "MAV|LA|2024-04": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "MAV|LA|2024-05": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "MAV|LA|2024-06": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "MAV|LA|2024-07": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "MAV|LA|2024-08": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "MAV|LA|2024-09": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "MAV|LA|2024-10": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "MAV|LA|2024-11": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "MAV|LA|2024-12": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "MAV|LA|2025-01": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "MAV|LA|2025-02": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "MAV|LA|2025-03": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "MAV|LA|2025-04": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "MAV|LA|2025-05": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "MAV|LA|2025-06": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "MAV|LA|2025-07": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "MAV|LA|2025-08": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "MAV|LA|2025-09": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "MAV|LA|2025-10": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "MAV|LA|2025-11": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "MAV|LA|2025-12": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "MAV|LA|2026-01": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "MAV|LA|2026-02": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "MAV|LA|2026-03": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "MAV|LA|2026-04": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "MAV|LA|2026-05": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "MAV|LA|2026-06": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "MAV|LA|2026-07": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "MAV|LA|2026-08": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "MAV|LA|2026-09": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "MAV|LA|2026-10": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "MAV|LA|2026-11": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "MAV|LA|2026-12": {
+   "bulletins": 34,
+   "rows": 7
+  },
+  "MAV|NYC|2024-01": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "MAV|NYC|2024-02": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "MAV|NYC|2024-03": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "MAV|NYC|2024-04": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "MAV|NYC|2024-05": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "MAV|NYC|2024-06": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "MAV|NYC|2024-07": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "MAV|NYC|2024-08": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "MAV|NYC|2024-09": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "MAV|NYC|2024-10": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "MAV|NYC|2024-11": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "MAV|NYC|2024-12": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "MAV|NYC|2025-01": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "MAV|NYC|2025-02": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "MAV|NYC|2025-03": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "MAV|NYC|2025-04": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "MAV|NYC|2025-05": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "MAV|NYC|2025-06": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "MAV|NYC|2025-07": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "MAV|NYC|2025-08": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "MAV|NYC|2025-09": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "MAV|NYC|2025-10": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "MAV|NYC|2025-11": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "MAV|NYC|2025-12": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "MAV|NYC|2026-01": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "MAV|NYC|2026-02": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "MAV|NYC|2026-03": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "MAV|NYC|2026-04": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "MAV|NYC|2026-05": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "MAV|NYC|2026-06": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "MAV|NYC|2026-07": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "MAV|NYC|2026-08": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "MAV|NYC|2026-09": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "MAV|NYC|2026-10": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "MAV|NYC|2026-11": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "MAV|NYC|2026-12": {
+   "bulletins": 34,
+   "rows": 7
+  },
+  "MAV|Chicago|2024-01": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "MAV|Chicago|2024-02": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "MAV|Chicago|2024-03": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "MAV|Chicago|2024-04": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "MAV|Chicago|2024-05": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "MAV|Chicago|2024-06": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "MAV|Chicago|2024-07": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "MAV|Chicago|2024-08": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "MAV|Chicago|2024-09": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "MAV|Chicago|2024-10": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "MAV|Chicago|2024-11": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "MAV|Chicago|2024-12": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "MAV|Chicago|2025-01": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "MAV|Chicago|2025-02": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "MAV|Chicago|2025-03": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "MAV|Chicago|2025-04": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "MAV|Chicago|2025-05": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "MAV|Chicago|2025-06": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "MAV|Chicago|2025-07": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "MAV|Chicago|2025-08": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "MAV|Chicago|2025-09": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "MAV|Chicago|2025-10": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "MAV|Chicago|2025-11": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "MAV|Chicago|2025-12": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "MAV|Chicago|2026-01": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "MAV|Chicago|2026-02": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "MAV|Chicago|2026-03": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "MAV|Chicago|2026-04": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "MAV|Chicago|2026-05": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "MAV|Chicago|2026-06": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "MAV|Chicago|2026-07": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "MAV|Chicago|2026-08": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "MAV|Chicago|2026-09": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "MAV|Chicago|2026-10": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "MAV|Chicago|2026-11": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "MAV|Chicago|2026-12": {
+   "bulletins": 34,
+   "rows": 7
+  },
+  "MAV|Miami|2024-01": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "MAV|Miami|2024-02": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "MAV|Miami|2024-03": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "MAV|Miami|2024-04": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "MAV|Miami|2024-05": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "MAV|Miami|2024-06": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "MAV|Miami|2024-07": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "MAV|Miami|2024-08": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "MAV|Miami|2024-09": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "MAV|Miami|2024-10": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "MAV|Miami|2024-11": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "MAV|Miami|2024-12": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "MAV|Miami|2025-01": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "MAV|Miami|2025-02": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "MAV|Miami|2025-03": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "MAV|Miami|2025-04": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "MAV|Miami|2025-05": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "MAV|Miami|2025-06": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "MAV|Miami|2025-07": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "MAV|Miami|2025-08": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "MAV|Miami|2025-09": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "MAV|Miami|2025-10": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "MAV|Miami|2025-11": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "MAV|Miami|2025-12": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "MAV|Miami|2026-01": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "MAV|Miami|2026-02": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "MAV|Miami|2026-03": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "MAV|Miami|2026-04": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "MAV|Miami|2026-05": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "MAV|Miami|2026-06": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "MAV|Miami|2026-07": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "MAV|Miami|2026-08": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "MAV|Miami|2026-09": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "MAV|Miami|2026-10": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "MAV|Miami|2026-11": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "MAV|Miami|2026-12": {
+   "bulletins": 34,
+   "rows": 7
+  },
+  "MAV|Phoenix|2024-01": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "MAV|Phoenix|2024-02": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "MAV|Phoenix|2024-03": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "MAV|Phoenix|2024-04": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "MAV|Phoenix|2024-05": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "MAV|Phoenix|2024-06": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "MAV|Phoenix|2024-07": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "MAV|Phoenix|2024-08": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "MAV|Phoenix|2024-09": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "MAV|Phoenix|2024-10": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "MAV|Phoenix|2024-11": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "MAV|Phoenix|2024-12": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "MAV|Phoenix|2025-01": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "MAV|Phoenix|2025-02": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "MAV|Phoenix|2025-03": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "MAV|Phoenix|2025-04": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "MAV|Phoenix|2025-05": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "MAV|Phoenix|2025-06": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "MAV|Phoenix|2025-07": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "MAV|Phoenix|2025-08": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "MAV|Phoenix|2025-09": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "MAV|Phoenix|2025-10": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "MAV|Phoenix|2025-11": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "MAV|Phoenix|2025-12": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "MAV|Phoenix|2026-01": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "MAV|Phoenix|2026-02": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "MAV|Phoenix|2026-03": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "MAV|Phoenix|2026-04": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "MAV|Phoenix|2026-05": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "MAV|Phoenix|2026-06": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "MAV|Phoenix|2026-07": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "MAV|Phoenix|2026-08": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "MAV|Phoenix|2026-09": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "MAV|Phoenix|2026-10": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "MAV|Phoenix|2026-11": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "MAV|Phoenix|2026-12": {
+   "bulletins": 34,
+   "rows": 7
+  },
+  "MAV|NYC low|2024-01": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "MAV|NYC low|2024-02": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "MAV|NYC low|2024-03": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "MAV|NYC low|2024-04": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "MAV|NYC low|2024-05": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "MAV|NYC low|2024-06": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "MAV|NYC low|2024-07": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "MAV|NYC low|2024-08": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "MAV|NYC low|2024-09": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "MAV|NYC low|2024-10": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "MAV|NYC low|2024-11": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "MAV|NYC low|2024-12": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "MAV|NYC low|2025-01": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "MAV|NYC low|2025-02": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "MAV|NYC low|2025-03": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "MAV|NYC low|2025-04": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "MAV|NYC low|2025-05": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "MAV|NYC low|2025-06": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "MAV|NYC low|2025-07": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "MAV|NYC low|2025-08": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "MAV|NYC low|2025-09": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "MAV|NYC low|2025-10": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "MAV|NYC low|2025-11": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "MAV|NYC low|2025-12": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "MAV|NYC low|2026-01": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "MAV|NYC low|2026-02": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "MAV|NYC low|2026-03": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "MAV|NYC low|2026-04": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "MAV|NYC low|2026-05": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "MAV|NYC low|2026-06": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "MAV|NYC low|2026-07": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "MAV|NYC low|2026-08": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "MAV|NYC low|2026-09": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "MAV|NYC low|2026-10": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "MAV|NYC low|2026-11": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "MAV|NYC low|2026-12": {
+   "bulletins": 34,
+   "rows": 7
+  },
+  "MAV|Atlanta low|2024-01": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "MAV|Atlanta low|2024-02": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "MAV|Atlanta low|2024-03": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "MAV|Atlanta low|2024-04": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "MAV|Atlanta low|2024-05": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "MAV|Atlanta low|2024-06": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "MAV|Atlanta low|2024-07": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "MAV|Atlanta low|2024-08": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "MAV|Atlanta low|2024-09": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "MAV|Atlanta low|2024-10": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "MAV|Atlanta low|2024-11": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "MAV|Atlanta low|2024-12": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "MAV|Atlanta low|2025-01": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "MAV|Atlanta low|2025-02": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "MAV|Atlanta low|2025-03": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "MAV|Atlanta low|2025-04": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "MAV|Atlanta low|2025-05": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "MAV|Atlanta low|2025-06": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "MAV|Atlanta low|2025-07": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "MAV|Atlanta low|2025-08": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "MAV|Atlanta low|2025-09": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "MAV|Atlanta low|2025-10": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "MAV|Atlanta low|2025-11": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "MAV|Atlanta low|2025-12": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "MAV|Atlanta low|2026-01": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "MAV|Atlanta low|2026-02": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "MAV|Atlanta low|2026-03": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "MAV|Atlanta low|2026-04": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "MAV|Atlanta low|2026-05": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "MAV|Atlanta low|2026-06": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "MAV|Atlanta low|2026-07": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "MAV|Atlanta low|2026-08": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "MAV|Atlanta low|2026-09": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "MAV|Atlanta low|2026-10": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "MAV|Atlanta low|2026-11": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "MAV|Atlanta low|2026-12": {
+   "bulletins": 34,
+   "rows": 7
+  },
+  "NBP|Boston|2024-01": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "NBP|Boston|2024-02": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "NBP|Boston|2024-03": {
+   "bulletins": 0,
+   "rows": 0
+  },
+  "NBP|skipped": "IEM returned no NBP bulletins in the first 3 months tried",
+  "om|Boston|best_match": {
+   "model_id": "best_match",
+   "days": 1063,
+   "first": "2024-01-20"
+  },
+  "om|Boston|gfs": {
+   "model_id": "ncep_gfs_seamless",
+   "days": 1063,
+   "first": "2024-01-20"
+  },
+  "om|Boston|hrrr": {
+   "model_id": "ncep_hrrr_conus",
+   "days": 1061,
+   "first": "2024-01-20"
+  },
+  "om|Boston|rrfs": {
+   "model_id": "ncep_rrfs_conus",
+   "days": 78,
+   "first": "2026-09-27"
+  },
+  "om|Boston|nbm_om": {
+   "model_id": "ncep_nbm_conus",
+   "days": 800,
+   "first": "2024-10-09"
+  },
+  "om|Boston|ecmwf": {
+   "model_id": "ecmwf_ifs025",
+   "days": 1048,
+   "first": "2024-02-04"
+  },
+  "om|Boston|ecmwf_aifs": {
+   "model_id": "ecmwf_aifs025_single",
+   "days": 668,
+   "first": "2025-02-18"
+  },
+  "om|Boston|icon": {
+   "model_id": "icon_seamless",
+   "days": 1060,
+   "first": "2024-01-20"
+  },
+  "om|Boston|gem": {
+   "model_id": "gem_seamless",
+   "days": 1063,
+   "first": "2024-01-20"
+  },
+  "om|Boston|ukmo": {
+   "model_id": "ukmo_seamless",
+   "days": 666,
+   "first": "2024-08-08"
+  },
+  "om|Boston|jma": {
+   "model_id": "jma_seamless",
+   "days": 1082,
+   "first": "2024-01-01"
+  },
+  "om|Boston|meteofrance": {
+   "model_id": "meteofrance_seamless",
+   "days": 1059,
+   "first": "2024-01-20"
+  },
+  "om|LA|best_match": {
+   "model_id": "best_match",
+   "days": 1064,
+   "first": "2024-01-19"
+  },
+  "om|LA|gfs": {
+   "model_id": "ncep_gfs_seamless",
+   "days": 1064,
+   "first": "2024-01-19"
+  },
+  "om|LA|hrrr": {
+   "model_id": "ncep_hrrr_conus",
+   "days": 1062,
+   "first": "2024-01-20"
+  },
+  "om|LA|rrfs": {
+   "model_id": "ncep_rrfs_conus",
+   "days": 78,
+   "first": "2026-09-27"
+  },
+  "om|LA|nbm_om": {
+   "model_id": "ncep_nbm_conus",
+   "days": 800,
+   "first": "2024-10-09"
+  },
+  "om|LA|ecmwf": {
+   "model_id": "ecmwf_ifs025",
+   "days": 1048,
+   "first": "2024-02-04"
+  },
+  "om|LA|ecmwf_aifs": {
+   "model_id": "ecmwf_aifs025_single",
+   "days": 668,
+   "first": "2025-02-18"
+  },
+  "om|LA|icon": {
+   "model_id": "icon_seamless",
+   "days": 1060,
+   "first": "2024-01-19"
+  },
+  "om|LA|gem": {
+   "model_id": "gem_seamless",
+   "days": 1060,
+   "first": "2024-01-19"
+  },
+  "om|LA|ukmo": {
+   "model_id": "ukmo_seamless",
+   "days": 667,
+   "first": "2024-08-08"
+  },
+  "om|LA|jma": {
+   "model_id": "jma_seamless",
+   "days": 1082,
+   "first": "2024-01-01"
+  },
+  "om|LA|meteofrance": {
+   "model_id": "meteofrance_seamless",
+   "days": 1059,
+   "first": "2024-01-19"
+  },
+  "om|NYC|best_match": {
+   "model_id": "best_match",
+   "days": 1063,
+   "first": "2024-01-20"
+  },
+  "om|NYC|gfs": {
+   "model_id": "ncep_gfs_seamless",
+   "days": 1063,
+   "first": "2024-01-20"
+  },
+  "om|NYC|hrrr": {
+   "model_id": "ncep_hrrr_conus",
+   "days": 1061,
+   "first": "2024-01-20"
+  },
+  "om|NYC|rrfs": {
+   "model_id": "ncep_rrfs_conus",
+   "days": 78,
+   "first": "2026-09-27"
+  },
+  "om|NYC|nbm_om": {
+   "model_id": "ncep_nbm_conus",
+   "days": 800,
+   "first": "2024-10-09"
+  },
+  "om|NYC|ecmwf": {
+   "model_id": "ecmwf_ifs025",
+   "days": 1048,
+   "first": "2024-02-04"
+  },
+  "om|NYC|ecmwf_aifs": {
+   "model_id": "ecmwf_aifs025_single",
+   "days": 668,
+   "first": "2025-02-18"
+  },
+  "om|NYC|icon": {
+   "model_id": "icon_seamless",
+   "days": 1060,
+   "first": "2024-01-20"
+  },
+  "om|NYC|gem": {
+   "model_id": "gem_seamless",
+   "days": 1063,
+   "first": "2024-01-20"
+  },
+  "om|NYC|ukmo": {
+   "model_id": "ukmo_seamless",
+   "days": 666,
+   "first": "2024-08-08"
+  },
+  "om|NYC|jma": {
+   "model_id": "jma_seamless",
+   "days": 1082,
+   "first": "2024-01-01"
+  },
+  "om|NYC|meteofrance": {
+   "model_id": "meteofrance_seamless",
+   "days": 1059,
+   "first": "2024-01-20"
+  },
+  "om|Chicago|best_match": {
+   "model_id": "best_match",
+   "days": 1063,
+   "first": "2024-01-20"
+  },
+  "om|Chicago|gfs": {
+   "model_id": "ncep_gfs_seamless",
+   "days": 1063,
+   "first": "2024-01-20"
+  },
+  "om|Chicago|hrrr": {
+   "model_id": "ncep_hrrr_conus",
+   "days": 1061,
+   "first": "2024-01-20"
+  },
+  "om|Chicago|rrfs": {
+   "model_id": "ncep_rrfs_conus",
+   "days": 78,
+   "first": "2026-09-27"
+  },
+  "om|Chicago|nbm_om": {
+   "model_id": "ncep_nbm_conus",
+   "days": 800,
+   "first": "2024-10-09"
+  },
+  "om|Chicago|ecmwf": {
+   "model_id": "ecmwf_ifs025",
+   "days": 1048,
+   "first": "2024-02-04"
+  },
+  "om|Chicago|ecmwf_aifs": {
+   "model_id": "ecmwf_aifs025_single",
+   "days": 668,
+   "first": "2025-02-18"
+  },
+  "om|Chicago|icon": {
+   "model_id": "icon_seamless",
+   "days": 1059,
+   "first": "2024-01-20"
+  },
+  "om|Chicago|gem": {
+   "model_id": "gem_seamless",
+   "days": 1063,
+   "first": "2024-01-20"
+  },
+  "om|Chicago|ukmo": {
+   "model_id": "ukmo_seamless",
+   "days": 667,
+   "first": "2024-08-08"
+  },
+  "om|Chicago|jma": {
+   "model_id": "jma_seamless",
+   "days": 1082,
+   "first": "2024-01-01"
+  },
+  "om|Chicago|meteofrance": {
+   "model_id": "meteofrance_seamless",
+   "days": 1058,
+   "first": "2024-01-20"
+  },
+  "om|Miami|best_match": {
+   "model_id": "best_match",
+   "days": 1063,
+   "first": "2024-01-20"
+  },
+  "om|Miami|gfs": {
+   "model_id": "ncep_gfs_seamless",
+   "days": 1063,
+   "first": "2024-01-20"
+  },
+  "om|Miami|hrrr": {
+   "model_id": "ncep_hrrr_conus",
+   "days": 1061,
+   "first": "2024-01-20"
+  },
+  "om|Miami|rrfs": {
+   "model_id": "ncep_rrfs_conus",
+   "days": 78,
+   "first": "2026-09-27"
+  },
+  "om|Miami|nbm_om": {
+   "model_id": "ncep_nbm_conus",
+   "days": 800,
+   "first": "2024-10-09"
+  },
+  "om|Miami|ecmwf": {
+   "model_id": "ecmwf_ifs025",
+   "days": 1048,
+   "first": "2024-02-04"
+  },
+  "om|Miami|ecmwf_aifs": {
+   "model_id": "ecmwf_aifs025_single",
+   "days": 668,
+   "first": "2025-02-18"
+  },
+  "om|Miami|icon": {
+   "model_id": "icon_seamless",
+   "days": 1060,
+   "first": "2024-01-20"
+  },
+  "om|Miami|gem": {
+   "model_id": "gem_seamless",
+   "days": 1059,
+   "first": "2024-01-20"
+  },
+  "om|Miami|ukmo": {
+   "model_id": "ukmo_seamless",
+   "days": 666,
+   "first": "2024-08-08"
+  },
+  "om|Miami|jma": {
+   "model_id": "jma_seamless",
+   "days": 1082,
+   "first": "2024-01-01"
+  },
+  "om|Miami|meteofrance": {
+   "model_id": "meteofrance_seamless",
+   "days": 1059,
+   "first": "2024-01-20"
+  },
+  "om|Phoenix|best_match": {
+   "model_id": "best_match",
+   "days": 1063,
+   "first": "2024-01-20"
+  },
+  "om|Phoenix|gfs": {
+   "model_id": "ncep_gfs_seamless",
+   "days": 1063,
+   "first": "2024-01-20"
+  },
+  "om|Phoenix|hrrr": {
+   "model_id": "ncep_hrrr_conus",
+   "days": 1061,
+   "first": "2024-01-20"
+  },
+  "om|Phoenix|rrfs": {
+   "model_id": "ncep_rrfs_conus",
+   "days": 78,
+   "first": "2026-09-27"
+  },
+  "om|Phoenix|nbm_om": {
+   "model_id": "ncep_nbm_conus",
+   "days": 800,
+   "first": "2024-10-09"
+  },
+  "om|Phoenix|ecmwf": {
+   "model_id": "ecmwf_ifs025",
+   "days": 1048,
+   "first": "2024-02-04"
+  },
+  "om|Phoenix|ecmwf_aifs": {
+   "model_id": "ecmwf_aifs025_single",
+   "days": 668,
+   "first": "2025-02-18"
+  },
+  "om|Phoenix|icon": {
+   "model_id": "icon_seamless",
+   "days": 1059,
+   "first": "2024-01-20"
+  },
+  "om|Phoenix|gem": {
+   "model_id": "gem_seamless",
+   "days": 1059,
+   "first": "2024-01-20"
+  },
+  "om|Phoenix|ukmo": {
+   "model_id": "ukmo_seamless",
+   "days": 667,
+   "first": "2024-08-08"
+  },
+  "om|Phoenix|jma": {
+   "model_id": "jma_seamless",
+   "days": 1082,
+   "first": "2024-01-01"
+  },
+  "om|Phoenix|meteofrance": {
+   "model_id": "meteofrance_seamless",
+   "days": 1058,
+   "first": "2024-01-20"
+  },
+  "om|NYC low|best_match": {
+   "model_id": "best_match",
+   "days": 1063,
+   "first": "2024-01-20"
+  },
+  "om|NYC low|gfs": {
+   "model_id": "ncep_gfs_seamless",
+   "days": 1063,
+   "first": "2024-01-20"
+  },
+  "om|NYC low|hrrr": {
+   "model_id": "ncep_hrrr_conus",
+   "days": 1061,
+   "first": "2024-01-20"
+  },
+  "om|NYC low|rrfs": {
+   "model_id": "ncep_rrfs_conus",
+   "days": 78,
+   "first": "2026-09-27"
+  },
+  "om|NYC low|nbm_om": {
+   "model_id": "ncep_nbm_conus",
+   "days": 800,
+   "first": "2024-10-09"
+  },
+  "om|NYC low|ecmwf": {
+   "model_id": "ecmwf_ifs025",
+   "days": 1048,
+   "first": "2024-02-04"
+  },
+  "om|NYC low|ecmwf_aifs": {
+   "model_id": "ecmwf_aifs025_single",
+   "days": 668,
+   "first": "2025-02-18"
+  },
+  "om|NYC low|icon": {
+   "model_id": "icon_seamless",
+   "days": 1060,
+   "first": "2024-01-20"
+  },
+  "om|NYC low|gem": {
+   "model_id": "gem_seamless",
+   "days": 1063,
+   "first": "2024-01-20"
+  },
+  "om|NYC low|ukmo": {
+   "model_id": "ukmo_seamless",
+   "days": 666,
+   "first": "2024-08-08"
+  },
+  "om|NYC low|jma": {
+   "model_id": "jma_seamless",
+   "days": 1082,
+   "first": "2024-01-01"
+  },
+  "om|NYC low|meteofrance": {
+   "model_id": "meteofrance_seamless",
+   "days": 1059,
+   "first": "2024-01-20"
+  },
+  "om|Atlanta low|best_match": {
+   "model_id": "best_match",
+   "days": 1063,
+   "first": "2024-01-20"
+  },
+  "om|Atlanta low|gfs": {
+   "model_id": "ncep_gfs_seamless",
+   "days": 1063,
+   "first": "2024-01-20"
+  },
+  "om|Atlanta low|hrrr": {
+   "model_id": "ncep_hrrr_conus",
+   "days": 1061,
+   "first": "2024-01-20"
+  },
+  "om|Atlanta low|rrfs": {
+   "model_id": "ncep_rrfs_conus",
+   "days": 78,
+   "first": "2026-09-27"
+  },
+  "om|Atlanta low|nbm_om": {
+   "model_id": "ncep_nbm_conus",
+   "days": 800,
+   "first": "2024-10-09"
+  },
+  "om|Atlanta low|ecmwf": {
+   "model_id": "ecmwf_ifs025",
+   "days": 1048,
+   "first": "2024-02-04"
+  },
+  "om|Atlanta low|ecmwf_aifs": {
+   "model_id": "ecmwf_aifs025_single",
+   "days": 668,
+   "first": "2025-02-18"
+  },
+  "om|Atlanta low|icon": {
+   "model_id": "icon_seamless",
+   "days": 1060,
+   "first": "2024-01-20"
+  },
+  "om|Atlanta low|gem": {
+   "model_id": "gem_seamless",
+   "days": 1059,
+   "first": "2024-01-20"
+  },
+  "om|Atlanta low|ukmo": {
+   "model_id": "ukmo_seamless",
+   "days": 666,
+   "first": "2024-08-08"
+  },
+  "om|Atlanta low|jma": {
+   "model_id": "jma_seamless",
+   "days": 1082,
+   "first": "2024-01-01"
+  },
+  "om|Atlanta low|meteofrance": {
+   "model_id": "meteofrance_seamless",
+   "days": 1059,
+   "first": "2024-01-20"
+  }
+ },
+ "errors": [],
+ "saved_at_utc": "2026-12-18T18:45:38+00:00",
+ "nbp_archived": false,
+ "complete": true
+}
