@@ -1,5 +1,5 @@
 {
- "generated_at_utc": "2026-12-19T12:20:18+00:00",
+ "generated_at_utc": "2026-12-19T12:30:19+00:00",
  "mode": "obs",
  "note": "Weather only. Observations since the start of each city's climate day (local standard time), latest hourly model curves and LAMP.",
  "cities": {
@@ -659,6 +659,10 @@
      [
       1797681000,
       55.4
+     ],
+     [
+      1797681180,
+      55.0
      ],
      [
       1797681600,
@@ -2687,6 +2691,10 @@
      [
       1797681000,
       48.2
+     ],
+     [
+      1797681060,
+      48.9
      ],
      [
       1797681600,
