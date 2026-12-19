@@ -1,5 +1,5 @@
 {
- "generated_at_utc": "2026-12-19T23:42:17+00:00",
+ "generated_at_utc": "2026-12-19T23:52:17+00:00",
  "mode": "obs",
  "note": "Weather only. Observations since the start of each city's climate day (local standard time), latest hourly model curves and LAMP.",
  "cities": {
@@ -2471,19 +2471,15 @@
    },
    "lamp": {
     "source": "IEM mos.json model=LAV",
-    "runtime": "2026-12-19 22:00",
+    "runtime": "2026-12-19 23:00",
     "points": [
      [
-      1797721200,
-      38.0
-     ],
-     [
       1797724800,
-      38.0
+      37.0
      ],
      [
       1797728400,
-      38.0
+      37.0
      ],
      [
       1797732000,
@@ -2491,7 +2487,7 @@
      ],
      [
       1797735600,
-      38.0
+      37.0
      ],
      [
       1797739200,
@@ -2502,7 +2498,7 @@
       36.0
      ]
     ],
-    "hours": 7,
+    "hours": 6,
     "max_f": 38.0,
     "min_f": 36.0,
     "covers_full_day": true
@@ -3229,12 +3225,8 @@
    },
    "lamp": {
     "source": "IEM mos.json model=LAV",
-    "runtime": "2026-12-19 22:00",
+    "runtime": "2026-12-19 23:00",
     "points": [
-     [
-      1797721200,
-      65.0
-     ],
      [
       1797724800,
       64.0
@@ -3256,8 +3248,8 @@
       60.0
      ]
     ],
-    "hours": 6,
-    "max_f": 65.0,
+    "hours": 5,
+    "max_f": 64.0,
     "min_f": 60.0,
     "covers_full_day": true
    }
@@ -3863,15 +3855,11 @@
    },
    "lamp": {
     "source": "IEM mos.json model=LAV",
-    "runtime": "2026-12-19 22:00",
+    "runtime": "2026-12-19 23:00",
     "points": [
      [
-      1797721200,
-      72.0
-     ],
-     [
       1797724800,
-      71.0
+      72.0
      ],
      [
       1797728400,
@@ -3879,7 +3867,7 @@
      ],
      [
       1797732000,
-      66.0
+      65.0
      ],
      [
       1797735600,
@@ -3898,7 +3886,7 @@
       56.0
      ]
     ],
-    "hours": 8,
+    "hours": 7,
     "max_f": 72.0,
     "min_f": 56.0,
     "covers_full_day": true
