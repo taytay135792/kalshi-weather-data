@@ -1,0 +1,1025 @@
+{
+ "target_date": "2026-12-20",
+ "generated_at_utc": "2026-12-20T05:10:49+00:00",
+ "markets": {
+  "Boston": {
+   "event_ticker": "KXHIGHTBOS-26DEC20",
+   "markets": [
+    {
+     "ticker": "KXHIGHTBOS-26DEC20-T36",
+     "range": "35\u00b0 or below",
+     "strike_type": "less",
+     "low_edge": -200,
+     "high_edge": 35.5,
+     "yes_bid": 0,
+     "yes_ask": 1,
+     "last": 1,
+     "volume": "47.05",
+     "status": "active",
+     "result": "",
+     "expiration_value": ""
+    },
+    {
+     "ticker": "KXHIGHTBOS-26DEC20-B36.5",
+     "range": "36\u00b0 to 37\u00b0",
+     "strike_type": "between",
+     "low_edge": 35.5,
+     "high_edge": 37.5,
+     "yes_bid": 2,
+     "yes_ask": 3,
+     "last": 2,
+     "volume": "177.94",
+     "status": "active",
+     "result": "",
+     "expiration_value": ""
+    },
+    {
+     "ticker": "KXHIGHTBOS-26DEC20-B38.5",
+     "range": "38\u00b0 to 39\u00b0",
+     "strike_type": "between",
+     "low_edge": 37.5,
+     "high_edge": 39.5,
+     "yes_bid": 71,
+     "yes_ask": 72,
+     "last": 73,
+     "volume": "272.40",
+     "status": "active",
+     "result": "",
+     "expiration_value": ""
+    },
+    {
+     "ticker": "KXHIGHTBOS-26DEC20-B40.5",
+     "range": "40\u00b0 to 41\u00b0",
+     "strike_type": "between",
+     "low_edge": 39.5,
+     "high_edge": 41.5,
+     "yes_bid": 24,
+     "yes_ask": 27,
+     "last": 30,
+     "volume": "449.92",
+     "status": "active",
+     "result": "",
+     "expiration_value": ""
+    },
+    {
+     "ticker": "KXHIGHTBOS-26DEC20-B42.5",
+     "range": "42\u00b0 to 43\u00b0",
+     "strike_type": "between",
+     "low_edge": 41.5,
+     "high_edge": 43.5,
+     "yes_bid": 2,
+     "yes_ask": 3,
+     "last": 2,
+     "volume": "103.60",
+     "status": "active",
+     "result": "",
+     "expiration_value": ""
+    },
+    {
+     "ticker": "KXHIGHTBOS-26DEC20-T43",
+     "range": "44\u00b0 or above",
+     "strike_type": "greater",
+     "low_edge": 43.5,
+     "high_edge": 200,
+     "yes_bid": 0,
+     "yes_ask": 1,
+     "last": 1,
+     "volume": "68.60",
+     "status": "active",
+     "result": "",
+     "expiration_value": ""
+    }
+   ]
+  },
+  "LA": {
+   "event_ticker": "KXHIGHLAX-26DEC20",
+   "markets": [
+    {
+     "ticker": "KXHIGHLAX-26DEC20-T70",
+     "range": "69\u00b0 or below",
+     "strike_type": "less",
+     "low_edge": -200,
+     "high_edge": 69.5,
+     "yes_bid": 23,
+     "yes_ask": 25,
+     "last": 24,
+     "volume": "3205.00",
+     "status": "active",
+     "result": "",
+     "expiration_value": ""
+    },
+    {
+     "ticker": "KXHIGHLAX-26DEC20-B70.5",
+     "range": "70\u00b0 to 71\u00b0",
+     "strike_type": "between",
+     "low_edge": 69.5,
+     "high_edge": 71.5,
+     "yes_bid": 59,
+     "yes_ask": 60,
+     "last": 59,
+     "volume": "2355.65",
+     "status": "active",
+     "result": "",
+     "expiration_value": ""
+    },
+    {
+     "ticker": "KXHIGHLAX-26DEC20-B72.5",
+     "range": "72\u00b0 to 73\u00b0",
+     "strike_type": "between",
+     "low_edge": 71.5,
+     "high_edge": 73.5,
+     "yes_bid": 12,
+     "yes_ask": 13,
+     "last": 15,
+     "volume": "1639.25",
+     "status": "active",
+     "result": "",
+     "expiration_value": ""
+    },
+    {
+     "ticker": "KXHIGHLAX-26DEC20-B74.5",
+     "range": "74\u00b0 to 75\u00b0",
+     "strike_type": "between",
+     "low_edge": 73.5,
+     "high_edge": 75.5,
+     "yes_bid": 1,
+     "yes_ask": 2,
+     "last": 1,
+     "volume": "1951.49",
+     "status": "active",
+     "result": "",
+     "expiration_value": ""
+    },
+    {
+     "ticker": "KXHIGHLAX-26DEC20-B76.5",
+     "range": "76\u00b0 to 77\u00b0",
+     "strike_type": "between",
+     "low_edge": 75.5,
+     "high_edge": 77.5,
+     "yes_bid": 0,
+     "yes_ask": 1,
+     "last": 1,
+     "volume": "917.10",
+     "status": "active",
+     "result": "",
+     "expiration_value": ""
+    },
+    {
+     "ticker": "KXHIGHLAX-26DEC20-T77",
+     "range": "78\u00b0 or above",
+     "strike_type": "greater",
+     "low_edge": 77.5,
+     "high_edge": 200,
+     "yes_bid": 0,
+     "yes_ask": 1,
+     "last": 1,
+     "volume": "1091.70",
+     "status": "active",
+     "result": "",
+     "expiration_value": ""
+    }
+   ]
+  },
+  "NYC": {
+   "event_ticker": "KXHIGHNY-26DEC20",
+   "markets": [
+    {
+     "ticker": "KXHIGHNY-26DEC20-T41",
+     "range": "40\u00b0 or below",
+     "strike_type": "less",
+     "low_edge": -200,
+     "high_edge": 40.5,
+     "yes_bid": 0,
+     "yes_ask": 1,
+     "last": 1,
+     "volume": "1368.08",
+     "status": "active",
+     "result": "",
+     "expiration_value": ""
+    },
+    {
+     "ticker": "KXHIGHNY-26DEC20-B41.5",
+     "range": "41\u00b0 to 42\u00b0",
+     "strike_type": "between",
+     "low_edge": 40.5,
+     "high_edge": 42.5,
+     "yes_bid": 3,
+     "yes_ask": 4,
+     "last": 5,
+     "volume": "1658.03",
+     "status": "active",
+     "result": "",
+     "expiration_value": ""
+    },
+    {
+     "ticker": "KXHIGHNY-26DEC20-B43.5",
+     "range": "43\u00b0 to 44\u00b0",
+     "strike_type": "between",
+     "low_edge": 42.5,
+     "high_edge": 44.5,
+     "yes_bid": 73,
+     "yes_ask": 74,
+     "last": 72,
+     "volume": "3035.62",
+     "status": "active",
+     "result": "",
+     "expiration_value": ""
+    },
+    {
+     "ticker": "KXHIGHNY-26DEC20-B45.5",
+     "range": "45\u00b0 to 46\u00b0",
+     "strike_type": "between",
+     "low_edge": 44.5,
+     "high_edge": 46.5,
+     "yes_bid": 21,
+     "yes_ask": 22,
+     "last": 22,
+     "volume": "1523.50",
+     "status": "active",
+     "result": "",
+     "expiration_value": ""
+    },
+    {
+     "ticker": "KXHIGHNY-26DEC20-B47.5",
+     "range": "47\u00b0 to 48\u00b0",
+     "strike_type": "between",
+     "low_edge": 46.5,
+     "high_edge": 48.5,
+     "yes_bid": 1,
+     "yes_ask": 2,
+     "last": 2,
+     "volume": "1796.22",
+     "status": "active",
+     "result": "",
+     "expiration_value": ""
+    },
+    {
+     "ticker": "KXHIGHNY-26DEC20-T48",
+     "range": "49\u00b0 or above",
+     "strike_type": "greater",
+     "low_edge": 48.5,
+     "high_edge": 200,
+     "yes_bid": 0,
+     "yes_ask": 1,
+     "last": 1,
+     "volume": "364.03",
+     "status": "active",
+     "result": "",
+     "expiration_value": ""
+    }
+   ]
+  },
+  "Chicago": {
+   "event_ticker": "KXHIGHCHI-26DEC20",
+   "markets": [
+    {
+     "ticker": "KXHIGHCHI-26DEC20-T45",
+     "range": "44\u00b0 or below",
+     "strike_type": "less",
+     "low_edge": -200,
+     "high_edge": 44.5,
+     "yes_bid": 3,
+     "yes_ask": 4,
+     "last": 3,
+     "volume": "1220.58",
+     "status": "active",
+     "result": "",
+     "expiration_value": ""
+    },
+    {
+     "ticker": "KXHIGHCHI-26DEC20-B45.5",
+     "range": "45\u00b0 to 46\u00b0",
+     "strike_type": "between",
+     "low_edge": 44.5,
+     "high_edge": 46.5,
+     "yes_bid": 38,
+     "yes_ask": 39,
+     "last": 37,
+     "volume": "178.01",
+     "status": "active",
+     "result": "",
+     "expiration_value": ""
+    },
+    {
+     "ticker": "KXHIGHCHI-26DEC20-B47.5",
+     "range": "47\u00b0 to 48\u00b0",
+     "strike_type": "between",
+     "low_edge": 46.5,
+     "high_edge": 48.5,
+     "yes_bid": 47,
+     "yes_ask": 48,
+     "last": 48,
+     "volume": "881.41",
+     "status": "active",
+     "result": "",
+     "expiration_value": ""
+    },
+    {
+     "ticker": "KXHIGHCHI-26DEC20-B49.5",
+     "range": "49\u00b0 to 50\u00b0",
+     "strike_type": "between",
+     "low_edge": 48.5,
+     "high_edge": 50.5,
+     "yes_bid": 10,
+     "yes_ask": 11,
+     "last": 12,
+     "volume": "1124.32",
+     "status": "active",
+     "result": "",
+     "expiration_value": ""
+    },
+    {
+     "ticker": "KXHIGHCHI-26DEC20-B51.5",
+     "range": "51\u00b0 to 52\u00b0",
+     "strike_type": "between",
+     "low_edge": 50.5,
+     "high_edge": 52.5,
+     "yes_bid": 0,
+     "yes_ask": 1,
+     "last": 1,
+     "volume": "557.90",
+     "status": "active",
+     "result": "",
+     "expiration_value": ""
+    },
+    {
+     "ticker": "KXHIGHCHI-26DEC20-T52",
+     "range": "53\u00b0 or above",
+     "strike_type": "greater",
+     "low_edge": 52.5,
+     "high_edge": 200,
+     "yes_bid": 0,
+     "yes_ask": 1,
+     "last": 1,
+     "volume": "62.00",
+     "status": "active",
+     "result": "",
+     "expiration_value": ""
+    }
+   ]
+  },
+  "Miami": {
+   "event_ticker": "KXHIGHMIA-26DEC20",
+   "markets": [
+    {
+     "ticker": "KXHIGHMIA-26DEC20-T70",
+     "range": "69\u00b0 or below",
+     "strike_type": "less",
+     "low_edge": -200,
+     "high_edge": 69.5,
+     "yes_bid": 0,
+     "yes_ask": 1,
+     "last": 2,
+     "volume": "1181.90",
+     "status": "active",
+     "result": "",
+     "expiration_value": ""
+    },
+    {
+     "ticker": "KXHIGHMIA-26DEC20-B70.5",
+     "range": "70\u00b0 to 71\u00b0",
+     "strike_type": "between",
+     "low_edge": 69.5,
+     "high_edge": 71.5,
+     "yes_bid": 2,
+     "yes_ask": 3,
+     "last": 3,
+     "volume": "1636.90",
+     "status": "active",
+     "result": "",
+     "expiration_value": ""
+    },
+    {
+     "ticker": "KXHIGHMIA-26DEC20-B72.5",
+     "range": "72\u00b0 to 73\u00b0",
+     "strike_type": "between",
+     "low_edge": 71.5,
+     "high_edge": 73.5,
+     "yes_bid": 41,
+     "yes_ask": 43,
+     "last": 41,
+     "volume": "929.20",
+     "status": "active",
+     "result": "",
+     "expiration_value": ""
+    },
+    {
+     "ticker": "KXHIGHMIA-26DEC20-B74.5",
+     "range": "74\u00b0 to 75\u00b0",
+     "strike_type": "between",
+     "low_edge": 73.5,
+     "high_edge": 75.5,
+     "yes_bid": 45,
+     "yes_ask": 47,
+     "last": 47,
+     "volume": "1901.55",
+     "status": "active",
+     "result": "",
+     "expiration_value": ""
+    },
+    {
+     "ticker": "KXHIGHMIA-26DEC20-B76.5",
+     "range": "76\u00b0 to 77\u00b0",
+     "strike_type": "between",
+     "low_edge": 75.5,
+     "high_edge": 77.5,
+     "yes_bid": 5,
+     "yes_ask": 6,
+     "last": 7,
+     "volume": "1803.98",
+     "status": "active",
+     "result": "",
+     "expiration_value": ""
+    },
+    {
+     "ticker": "KXHIGHMIA-26DEC20-T77",
+     "range": "78\u00b0 or above",
+     "strike_type": "greater",
+     "low_edge": 77.5,
+     "high_edge": 200,
+     "yes_bid": 0,
+     "yes_ask": 1,
+     "last": 1,
+     "volume": "705.00",
+     "status": "active",
+     "result": "",
+     "expiration_value": ""
+    }
+   ]
+  },
+  "Phoenix": {
+   "event_ticker": "KXHIGHTPHX-26DEC20",
+   "markets": [
+    {
+     "ticker": "KXHIGHTPHX-26DEC20-T73",
+     "range": "72\u00b0 or below",
+     "strike_type": "less",
+     "low_edge": -200,
+     "high_edge": 72.5,
+     "yes_bid": 3,
+     "yes_ask": 4,
+     "last": 5,
+     "volume": "610.81",
+     "status": "active",
+     "result": "",
+     "expiration_value": ""
+    },
+    {
+     "ticker": "KXHIGHTPHX-26DEC20-B73.5",
+     "range": "73\u00b0 to 74\u00b0",
+     "strike_type": "between",
+     "low_edge": 72.5,
+     "high_edge": 74.5,
+     "yes_bid": 65,
+     "yes_ask": 66,
+     "last": 65,
+     "volume": "264.62",
+     "status": "active",
+     "result": "",
+     "expiration_value": ""
+    },
+    {
+     "ticker": "KXHIGHTPHX-26DEC20-B75.5",
+     "range": "75\u00b0 to 76\u00b0",
+     "strike_type": "between",
+     "low_edge": 74.5,
+     "high_edge": 76.5,
+     "yes_bid": 30,
+     "yes_ask": 32,
+     "last": 35,
+     "volume": "78.60",
+     "status": "active",
+     "result": "",
+     "expiration_value": ""
+    },
+    {
+     "ticker": "KXHIGHTPHX-26DEC20-B77.5",
+     "range": "77\u00b0 to 78\u00b0",
+     "strike_type": "between",
+     "low_edge": 76.5,
+     "high_edge": 78.5,
+     "yes_bid": 1,
+     "yes_ask": 2,
+     "last": 1,
+     "volume": "79.00",
+     "status": "active",
+     "result": "",
+     "expiration_value": ""
+    },
+    {
+     "ticker": "KXHIGHTPHX-26DEC20-B79.5",
+     "range": "79\u00b0 to 80\u00b0",
+     "strike_type": "between",
+     "low_edge": 78.5,
+     "high_edge": 80.5,
+     "yes_bid": 0,
+     "yes_ask": 1,
+     "last": 1,
+     "volume": "72.00",
+     "status": "active",
+     "result": "",
+     "expiration_value": ""
+    },
+    {
+     "ticker": "KXHIGHTPHX-26DEC20-T80",
+     "range": "81\u00b0 or above",
+     "strike_type": "greater",
+     "low_edge": 80.5,
+     "high_edge": 200,
+     "yes_bid": 0,
+     "yes_ask": 1,
+     "last": 1,
+     "volume": "2.00",
+     "status": "active",
+     "result": "",
+     "expiration_value": ""
+    }
+   ]
+  },
+  "NYC low": {
+   "event_ticker": "KXLOWTNYC-26DEC20",
+   "markets": [
+    {
+     "ticker": "KXLOWTNYC-26DEC20-T25",
+     "range": "24\u00b0 or below",
+     "strike_type": "less",
+     "low_edge": -200,
+     "high_edge": 24.5,
+     "yes_bid": 0,
+     "yes_ask": 1,
+     "last": 1,
+     "volume": "12.00",
+     "status": "active",
+     "result": "",
+     "expiration_value": ""
+    },
+    {
+     "ticker": "KXLOWTNYC-26DEC20-B25.5",
+     "range": "25\u00b0 to 26\u00b0",
+     "strike_type": "between",
+     "low_edge": 24.5,
+     "high_edge": 26.5,
+     "yes_bid": 0,
+     "yes_ask": 1,
+     "last": 1,
+     "volume": "72.00",
+     "status": "active",
+     "result": "",
+     "expiration_value": ""
+    },
+    {
+     "ticker": "KXLOWTNYC-26DEC20-B27.5",
+     "range": "27\u00b0 to 28\u00b0",
+     "strike_type": "between",
+     "low_edge": 26.5,
+     "high_edge": 28.5,
+     "yes_bid": 2,
+     "yes_ask": 5,
+     "last": 2,
+     "volume": "173.86",
+     "status": "active",
+     "result": "",
+     "expiration_value": ""
+    },
+    {
+     "ticker": "KXLOWTNYC-26DEC20-B29.5",
+     "range": "29\u00b0 to 30\u00b0",
+     "strike_type": "between",
+     "low_edge": 28.5,
+     "high_edge": 30.5,
+     "yes_bid": 16,
+     "yes_ask": 24,
+     "last": 25,
+     "volume": "293.49",
+     "status": "active",
+     "result": "",
+     "expiration_value": ""
+    },
+    {
+     "ticker": "KXLOWTNYC-26DEC20-B31.5",
+     "range": "31\u00b0 to 32\u00b0",
+     "strike_type": "between",
+     "low_edge": 30.5,
+     "high_edge": 32.5,
+     "yes_bid": 48,
+     "yes_ask": 59,
+     "last": 59,
+     "volume": "167.24",
+     "status": "active",
+     "result": "",
+     "expiration_value": ""
+    },
+    {
+     "ticker": "KXLOWTNYC-26DEC20-T32",
+     "range": "33\u00b0 or above",
+     "strike_type": "greater",
+     "low_edge": 32.5,
+     "high_edge": 200,
+     "yes_bid": 18,
+     "yes_ask": 25,
+     "last": 28,
+     "volume": "204.64",
+     "status": "active",
+     "result": "",
+     "expiration_value": ""
+    }
+   ]
+  },
+  "Atlanta low": {
+   "event_ticker": "KXLOWTATL-26DEC20",
+   "markets": [
+    {
+     "ticker": "KXLOWTATL-26DEC20-T25",
+     "range": "24\u00b0 or below",
+     "strike_type": "less",
+     "low_edge": -200,
+     "high_edge": 24.5,
+     "yes_bid": 0,
+     "yes_ask": 1,
+     "last": 1,
+     "volume": "51.80",
+     "status": "active",
+     "result": "",
+     "expiration_value": ""
+    },
+    {
+     "ticker": "KXLOWTATL-26DEC20-B25.5",
+     "range": "25\u00b0 to 26\u00b0",
+     "strike_type": "between",
+     "low_edge": 24.5,
+     "high_edge": 26.5,
+     "yes_bid": 1,
+     "yes_ask": 2,
+     "last": 2,
+     "volume": "199.79",
+     "status": "active",
+     "result": "",
+     "expiration_value": ""
+    },
+    {
+     "ticker": "KXLOWTATL-26DEC20-B27.5",
+     "range": "27\u00b0 to 28\u00b0",
+     "strike_type": "between",
+     "low_edge": 26.5,
+     "high_edge": 28.5,
+     "yes_bid": 9,
+     "yes_ask": 13,
+     "last": 14,
+     "volume": "153.99",
+     "status": "active",
+     "result": "",
+     "expiration_value": ""
+    },
+    {
+     "ticker": "KXLOWTATL-26DEC20-B29.5",
+     "range": "29\u00b0 to 30\u00b0",
+     "strike_type": "between",
+     "low_edge": 28.5,
+     "high_edge": 30.5,
+     "yes_bid": 36,
+     "yes_ask": 53,
+     "last": 51,
+     "volume": "133.24",
+     "status": "active",
+     "result": "",
+     "expiration_value": ""
+    },
+    {
+     "ticker": "KXLOWTATL-26DEC20-B31.5",
+     "range": "31\u00b0 to 32\u00b0",
+     "strike_type": "between",
+     "low_edge": 30.5,
+     "high_edge": 32.5,
+     "yes_bid": 29,
+     "yes_ask": 45,
+     "last": 65,
+     "volume": "311.77",
+     "status": "active",
+     "result": "",
+     "expiration_value": ""
+    },
+    {
+     "ticker": "KXLOWTATL-26DEC20-T32",
+     "range": "33\u00b0 or above",
+     "strike_type": "greater",
+     "low_edge": 32.5,
+     "high_edge": 200,
+     "yes_bid": 1,
+     "yes_ask": 2,
+     "last": 1,
+     "volume": "36.05",
+     "status": "active",
+     "result": "",
+     "expiration_value": ""
+    }
+   ]
+  }
+ },
+ "recent_results": {
+  "Boston": [
+   {
+    "date": "2026-12-19",
+    "event_ticker": "KXHIGHTBOS-26DEC19",
+    "settled": false,
+    "winning_range": null,
+    "low_edge": null,
+    "high_edge": null,
+    "official_high_f": null
+   },
+   {
+    "date": "2026-12-18",
+    "event_ticker": "KXHIGHTBOS-26DEC18",
+    "settled": true,
+    "winning_range": "44\u00b0 to 45\u00b0",
+    "low_edge": 43.5,
+    "high_edge": 45.5,
+    "official_high_f": "44.00"
+   },
+   {
+    "date": "2026-12-17",
+    "event_ticker": "KXHIGHTBOS-26DEC17",
+    "settled": true,
+    "winning_range": "42\u00b0 to 43\u00b0",
+    "low_edge": 41.5,
+    "high_edge": 43.5,
+    "official_high_f": "43.00"
+   },
+   {
+    "date": "2026-12-16",
+    "event_ticker": "KXHIGHTBOS-26DEC16",
+    "settled": true,
+    "winning_range": "60\u00b0 to 61\u00b0",
+    "low_edge": 59.5,
+    "high_edge": 61.5,
+    "official_high_f": "60.00"
+   }
+  ],
+  "LA": [
+   {
+    "date": "2026-12-19",
+    "event_ticker": "KXHIGHLAX-26DEC19",
+    "settled": false,
+    "winning_range": null,
+    "low_edge": null,
+    "high_edge": null,
+    "official_high_f": null
+   },
+   {
+    "date": "2026-12-18",
+    "event_ticker": "KXHIGHLAX-26DEC18",
+    "settled": true,
+    "winning_range": "75\u00b0 to 76\u00b0",
+    "low_edge": 74.5,
+    "high_edge": 76.5,
+    "official_high_f": "76.00"
+   },
+   {
+    "date": "2026-12-17",
+    "event_ticker": "KXHIGHLAX-26DEC17",
+    "settled": true,
+    "winning_range": "76\u00b0 to 77\u00b0",
+    "low_edge": 75.5,
+    "high_edge": 77.5,
+    "official_high_f": "76.00"
+   },
+   {
+    "date": "2026-12-16",
+    "event_ticker": "KXHIGHLAX-26DEC16",
+    "settled": true,
+    "winning_range": "75\u00b0 to 76\u00b0",
+    "low_edge": 74.5,
+    "high_edge": 76.5,
+    "official_high_f": "76.00"
+   }
+  ],
+  "NYC": [
+   {
+    "date": "2026-12-19",
+    "event_ticker": "KXHIGHNY-26DEC19",
+    "settled": false,
+    "winning_range": null,
+    "low_edge": null,
+    "high_edge": null,
+    "official_high_f": null
+   },
+   {
+    "date": "2026-12-18",
+    "event_ticker": "KXHIGHNY-26DEC18",
+    "settled": true,
+    "winning_range": "46\u00b0 to 47\u00b0",
+    "low_edge": 45.5,
+    "high_edge": 47.5,
+    "official_high_f": "47.00"
+   },
+   {
+    "date": "2026-12-17",
+    "event_ticker": "KXHIGHNY-26DEC17",
+    "settled": true,
+    "winning_range": "43\u00b0 to 44\u00b0",
+    "low_edge": 42.5,
+    "high_edge": 44.5,
+    "official_high_f": "44.00"
+   },
+   {
+    "date": "2026-12-16",
+    "event_ticker": "KXHIGHNY-26DEC16",
+    "settled": true,
+    "winning_range": "57\u00b0 to 58\u00b0",
+    "low_edge": 56.5,
+    "high_edge": 58.5,
+    "official_high_f": "57.00"
+   }
+  ],
+  "Chicago": [
+   {
+    "date": "2026-12-19",
+    "event_ticker": "KXHIGHCHI-26DEC19",
+    "settled": false,
+    "winning_range": null,
+    "low_edge": null,
+    "high_edge": null,
+    "official_high_f": null
+   },
+   {
+    "date": "2026-12-18",
+    "event_ticker": "KXHIGHCHI-26DEC18",
+    "settled": true,
+    "winning_range": "34\u00b0 to 35\u00b0",
+    "low_edge": 33.5,
+    "high_edge": 35.5,
+    "official_high_f": "35.00"
+   },
+   {
+    "date": "2026-12-17",
+    "event_ticker": "KXHIGHCHI-26DEC17",
+    "settled": true,
+    "winning_range": "34\u00b0 to 35\u00b0",
+    "low_edge": 33.5,
+    "high_edge": 35.5,
+    "official_high_f": "34.00"
+   },
+   {
+    "date": "2026-12-16",
+    "event_ticker": "KXHIGHCHI-26DEC16",
+    "settled": true,
+    "winning_range": "31\u00b0 to 32\u00b0",
+    "low_edge": 30.5,
+    "high_edge": 32.5,
+    "official_high_f": "32.00"
+   }
+  ],
+  "Miami": [
+   {
+    "date": "2026-12-19",
+    "event_ticker": "KXHIGHMIA-26DEC19",
+    "settled": false,
+    "winning_range": null,
+    "low_edge": null,
+    "high_edge": null,
+    "official_high_f": null
+   },
+   {
+    "date": "2026-12-18",
+    "event_ticker": "KXHIGHMIA-26DEC18",
+    "settled": true,
+    "winning_range": "74\u00b0 or below",
+    "low_edge": -200,
+    "high_edge": 74.5,
+    "official_high_f": "74.00"
+   },
+   {
+    "date": "2026-12-17",
+    "event_ticker": "KXHIGHMIA-26DEC17",
+    "settled": true,
+    "winning_range": "74\u00b0 to 75\u00b0",
+    "low_edge": 73.5,
+    "high_edge": 75.5,
+    "official_high_f": "74.00"
+   },
+   {
+    "date": "2026-12-16",
+    "event_ticker": "KXHIGHMIA-26DEC16",
+    "settled": true,
+    "winning_range": "73\u00b0 to 74\u00b0",
+    "low_edge": 72.5,
+    "high_edge": 74.5,
+    "official_high_f": "73.00"
+   }
+  ],
+  "Phoenix": [
+   {
+    "date": "2026-12-19",
+    "event_ticker": "KXHIGHTPHX-26DEC19",
+    "settled": false,
+    "winning_range": null,
+    "low_edge": null,
+    "high_edge": null,
+    "official_high_f": null
+   },
+   {
+    "date": "2026-12-18",
+    "event_ticker": "KXHIGHTPHX-26DEC18",
+    "settled": true,
+    "winning_range": "71\u00b0 to 72\u00b0",
+    "low_edge": 70.5,
+    "high_edge": 72.5,
+    "official_high_f": "71.00"
+   },
+   {
+    "date": "2026-12-17",
+    "event_ticker": "KXHIGHTPHX-26DEC17",
+    "settled": true,
+    "winning_range": "73\u00b0 to 74\u00b0",
+    "low_edge": 72.5,
+    "high_edge": 74.5,
+    "official_high_f": "73.00"
+   },
+   {
+    "date": "2026-12-16",
+    "event_ticker": "KXHIGHTPHX-26DEC16",
+    "settled": true,
+    "winning_range": "67\u00b0 to 68\u00b0",
+    "low_edge": 66.5,
+    "high_edge": 68.5,
+    "official_high_f": "68.00"
+   }
+  ],
+  "NYC low": [
+   {
+    "date": "2026-12-19",
+    "event_ticker": "KXLOWTNYC-26DEC19",
+    "settled": false,
+    "winning_range": null,
+    "low_edge": null,
+    "high_edge": null,
+    "official_high_f": null
+   },
+   {
+    "date": "2026-12-18",
+    "event_ticker": "KXLOWTNYC-26DEC18",
+    "settled": true,
+    "winning_range": "36\u00b0 to 37\u00b0",
+    "low_edge": 35.5,
+    "high_edge": 37.5,
+    "official_high_f": "36.00"
+   },
+   {
+    "date": "2026-12-17",
+    "event_ticker": "KXLOWTNYC-26DEC17",
+    "settled": true,
+    "winning_range": "35\u00b0 to 36\u00b0",
+    "low_edge": 34.5,
+    "high_edge": 36.5,
+    "official_high_f": "36.00"
+   },
+   {
+    "date": "2026-12-16",
+    "event_ticker": "KXLOWTNYC-26DEC16",
+    "settled": true,
+    "winning_range": "37\u00b0 to 38\u00b0",
+    "low_edge": 36.5,
+    "high_edge": 38.5,
+    "official_high_f": "37.00"
+   }
+  ],
+  "Atlanta low": [
+   {
+    "date": "2026-12-19",
+    "event_ticker": "KXLOWTATL-26DEC19",
+    "settled": false,
+    "winning_range": null,
+    "low_edge": null,
+    "high_edge": null,
+    "official_high_f": null
+   },
+   {
+    "date": "2026-12-18",
+    "event_ticker": "KXLOWTATL-26DEC18",
+    "settled": true,
+    "winning_range": "33\u00b0 to 34\u00b0",
+    "low_edge": 32.5,
+    "high_edge": 34.5,
+    "official_high_f": "33.00"
+   },
+   {
+    "date": "2026-12-17",
+    "event_ticker": "KXLOWTATL-26DEC17",
+    "settled": true,
+    "winning_range": "31\u00b0 to 32\u00b0",
+    "low_edge": 30.5,
+    "high_edge": 32.5,
+    "official_high_f": "31.00"
+   },
+   {
+    "date": "2026-12-16",
+    "event_ticker": "KXLOWTATL-26DEC16",
+    "settled": true,
+    "winning_range": "30\u00b0 to 31\u00b0",
+    "low_edge": 29.5,
+    "high_edge": 31.5,
+    "official_high_f": "30.00"
+   }
+  ]
+ },
+ "errors": []
+}
