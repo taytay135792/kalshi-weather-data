@@ -1,5 +1,5 @@
 {
- "generated_at_utc": "2026-12-20T17:43:31+00:00",
+ "generated_at_utc": "2026-12-20T17:53:30+00:00",
  "mode": "obs",
  "note": "Weather only. Observations since the start of each city's climate day (local standard time), latest hourly model curves and LAMP.",
  "cities": {
@@ -1130,23 +1130,19 @@
    },
    "lamp": {
     "source": "IEM mos.json model=LAV",
-    "runtime": "2026-12-20 16:00",
+    "runtime": "2026-12-20 17:00",
     "points": [
      [
-      1797786000,
-      62.0
-     ],
-     [
       1797789600,
-      65.0
+      63.0
      ],
      [
       1797793200,
-      68.0
+      67.0
      ],
      [
       1797796800,
-      67.0
+      69.0
      ],
      [
       1797800400,
@@ -1154,15 +1150,15 @@
      ],
      [
       1797804000,
-      66.0
+      67.0
      ],
      [
       1797807600,
-      65.0
+      66.0
      ],
      [
       1797811200,
-      65.0
+      64.0
      ],
      [
       1797814800,
@@ -1178,11 +1174,11 @@
      ],
      [
       1797825600,
-      62.0
+      63.0
      ],
      [
       1797829200,
-      63.0
+      62.0
      ],
      [
       1797832800,
@@ -1190,12 +1186,12 @@
      ],
      [
       1797836400,
-      61.0
+      62.0
      ]
     ],
-    "hours": 15,
-    "max_f": 68.0,
-    "min_f": 61.0,
+    "hours": 14,
+    "max_f": 69.0,
+    "min_f": 62.0,
     "covers_full_day": true
    }
   },
@@ -1245,11 +1241,12 @@
     "six_hour_min_f": 30.0,
     "current_f": 39.0,
     "current_utc": "2026-12-20T16:51:00+00:00",
-    "iem_max_f": 39.0,
+    "iem_max_f": 42.0,
     "iem_min_f": 30.0,
-    "iem_local_valid": "2026-12-20T11:51:00",
-    "iem_tmpf": 39.0,
+    "iem_local_valid": "2026-12-20T12:51:00",
+    "iem_tmpf": 41.0,
     "iem_same_day": true,
+    "iem_max_rejected": true,
     "high_so_far_f": 39.0,
     "low_so_far_f": 30.0
    },
@@ -3465,11 +3462,12 @@
     "six_hour_min_f": 30.0,
     "current_f": 39.0,
     "current_utc": "2026-12-20T16:51:00+00:00",
-    "iem_max_f": 39.0,
+    "iem_max_f": 42.0,
     "iem_min_f": 30.0,
-    "iem_local_valid": "2026-12-20T11:51:00",
-    "iem_tmpf": 39.0,
+    "iem_local_valid": "2026-12-20T12:51:00",
+    "iem_tmpf": 41.0,
     "iem_same_day": true,
+    "iem_max_rejected": true,
     "high_so_far_f": 39.0,
     "low_so_far_f": 30.0
    },
@@ -4378,15 +4376,11 @@
    },
    "lamp": {
     "source": "IEM mos.json model=LAV",
-    "runtime": "2026-12-20 16:00",
+    "runtime": "2026-12-20 17:00",
     "points": [
      [
-      1797786000,
-      49.0
-     ],
-     [
       1797789600,
-      52.0
+      53.0
      ],
      [
       1797793200,
@@ -4406,7 +4400,7 @@
      ],
      [
       1797807600,
-      51.0
+      52.0
      ],
      [
       1797811200,
@@ -4414,7 +4408,7 @@
      ],
      [
       1797814800,
-      47.0
+      48.0
      ],
      [
       1797818400,
@@ -4429,7 +4423,7 @@
       43.0
      ]
     ],
-    "hours": 12,
+    "hours": 11,
     "max_f": 56.0,
     "min_f": 43.0,
     "covers_full_day": true
