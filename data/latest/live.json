@@ -1,5 +1,5 @@
 {
- "generated_at_utc": "2026-12-21T23:47:09+00:00",
+ "generated_at_utc": "2026-12-21T23:57:10+00:00",
  "mode": "obs",
  "note": "Weather only. Observations since the start of each city's climate day (local standard time), latest hourly model curves and LAMP.",
  "cities": {
@@ -325,6 +325,11 @@
     "six_hour_min_f": 37.0,
     "current_f": 42.8,
     "current_utc": "2026-12-21T23:15:00+00:00",
+    "iem_max_f": 48.0,
+    "iem_min_f": 37.0,
+    "iem_local_valid": "2026-12-21T17:54:00",
+    "iem_tmpf": 42.0,
+    "iem_same_day": true,
     "high_so_far_f": 48.2,
     "low_so_far_f": 37.0
    },
@@ -634,7 +639,34 @@
     }
    },
    "lamp": {
-    "error": "GET failed after 4 tries: https://mesonet.agron.iastate.edu/api/1/mos.json?station=KBOS&model=LAV (IncompleteRead(38833 bytes read, 3 more expected))"
+    "source": "IEM mos.json model=LAV",
+    "runtime": "2026-12-21 23:00",
+    "points": [
+     [
+      1797897600,
+      41.0
+     ],
+     [
+      1797901200,
+      40.0
+     ],
+     [
+      1797904800,
+      40.0
+     ],
+     [
+      1797908400,
+      39.0
+     ],
+     [
+      1797912000,
+      38.0
+     ]
+    ],
+    "hours": 5,
+    "max_f": 41.0,
+    "min_f": 38.0,
+    "covers_full_day": true
    }
   },
   "LA": {
@@ -921,8 +953,8 @@
     "current_utc": "2026-12-21T23:05:00+00:00",
     "iem_max_f": 64.0,
     "iem_min_f": 57.0,
-    "iem_local_valid": "2026-12-21T14:53:00",
-    "iem_tmpf": 63.0,
+    "iem_local_valid": "2026-12-21T15:53:00",
+    "iem_tmpf": 62.0,
     "iem_same_day": true,
     "high_so_far_f": 64.4,
     "low_so_far_f": 57.0
@@ -2010,7 +2042,7 @@
     "current_utc": "2026-12-21T23:10:00+00:00",
     "iem_max_f": 45.0,
     "iem_min_f": 30.0,
-    "iem_local_valid": "2026-12-21T16:53:00",
+    "iem_local_valid": "2026-12-21T17:53:00",
     "iem_tmpf": 42.0,
     "iem_same_day": true,
     "high_so_far_f": 45.0,
@@ -2688,7 +2720,7 @@
     "current_utc": "2026-12-21T23:15:00+00:00",
     "iem_max_f": 79.0,
     "iem_min_f": 64.0,
-    "iem_local_valid": "2026-12-21T17:53:00",
+    "iem_local_valid": "2026-12-21T18:53:00",
     "iem_tmpf": 74.0,
     "iem_same_day": true,
     "high_so_far_f": 79.0,
@@ -4723,9 +4755,7 @@
   }
  },
  "errors": [
-  "Boston IEM currents: GET failed after 4 tries: https://mesonet.agron.iastate.edu/api/1/currents.json?station=BOS&network=MA_ASOS (<urlopen error [Errno 101] Network is unreachable>)",
   "Boston curve hrrr dropped: identical to gfs (the data source is substituting one model for another)",
-  "Boston LAMP: GET failed after 4 tries: https://mesonet.agron.iastate.edu/api/1/mos.json?station=KBOS&model=LAV (IncompleteRead(38833 bytes read, 3 more expected))",
   "LA curve hrrr dropped: identical to gfs (the data source is substituting one model for another)",
   "NYC curve hrrr dropped: identical to gfs (the data source is substituting one model for another)",
   "Chicago curve hrrr dropped: identical to gfs (the data source is substituting one model for another)",
