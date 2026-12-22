@@ -1,5 +1,5 @@
 {
- "generated_at_utc": "2026-12-22T19:34:27+00:00",
+ "generated_at_utc": "2026-12-22T19:48:14+00:00",
  "mode": "obs",
  "note": "Weather only. Observations since the start of each city's climate day (local standard time), latest hourly model curves and LAMP.",
  "cities": {
@@ -267,18 +267,35 @@
       42.8
      ],
      [
+      1797965640,
+      44.1
+     ],
+     [
       1797965700,
       44.6
+     ],
+     [
+      1797967500,
+      44.6
+     ],
+     [
+      1797967800,
+      42.8
      ]
     ],
     "nws_max_f": 44.6,
     "six_hour_max_f": 43.0,
     "nws_min_f": 35.6,
     "six_hour_min_f": 35.1,
-    "current_f": 44.6,
-    "current_utc": "2026-12-22T18:55:00+00:00",
+    "current_f": 42.8,
+    "current_utc": "2026-12-22T19:30:00+00:00",
+    "iem_max_f": 44.0,
+    "iem_min_f": 35.0,
+    "iem_local_valid": "2026-12-22T13:54:00",
+    "iem_tmpf": 44.0,
+    "iem_same_day": true,
     "high_so_far_f": 44.6,
-    "low_so_far_f": 35.1
+    "low_so_far_f": 35.0
    },
    "curves": {
     "gfs": {
@@ -587,15 +604,11 @@
    },
    "lamp": {
     "source": "IEM mos.json model=LAV",
-    "runtime": "2026-12-22 18:00",
+    "runtime": "2026-12-22 19:00",
     "points": [
      [
-      1797966000,
-      44.0
-     ],
-     [
       1797969600,
-      43.0
+      44.0
      ],
      [
       1797973200,
@@ -607,7 +620,7 @@
      ],
      [
       1797980400,
-      39.0
+      40.0
      ],
      [
       1797984000,
@@ -615,11 +628,11 @@
      ],
      [
       1797987600,
-      38.0
+      39.0
      ],
      [
       1797991200,
-      37.0
+      38.0
      ],
      [
       1797994800,
@@ -630,7 +643,7 @@
       37.0
      ]
     ],
-    "hours": 10,
+    "hours": 9,
     "max_f": 44.0,
     "min_f": 37.0,
     "covers_full_day": true
@@ -1675,12 +1688,8 @@
    },
    "lamp": {
     "source": "IEM mos.json model=LAV",
-    "runtime": "2026-12-22 18:00",
+    "runtime": "2026-12-22 19:00",
     "points": [
-     [
-      1797966000,
-      45.0
-     ],
      [
       1797969600,
       46.0
@@ -1711,14 +1720,14 @@
      ],
      [
       1797994800,
-      43.0
+      42.0
      ],
      [
       1797998400,
       42.0
      ]
     ],
-    "hours": 10,
+    "hours": 9,
     "max_f": 46.0,
     "min_f": 42.0,
     "covers_full_day": true
@@ -2401,19 +2410,15 @@
    },
    "lamp": {
     "source": "IEM mos.json model=LAV",
-    "runtime": "2026-12-22 18:00",
+    "runtime": "2026-12-22 19:00",
     "points": [
-     [
-      1797966000,
-      56.0
-     ],
      [
       1797969600,
       57.0
      ],
      [
       1797973200,
-      59.0
+      58.0
      ],
      [
       1797976800,
@@ -2441,15 +2446,15 @@
      ],
      [
       1797998400,
-      57.0
+      56.0
      ],
      [
       1798002000,
       56.0
      ]
     ],
-    "hours": 11,
-    "max_f": 59.0,
+    "hours": 10,
+    "max_f": 58.0,
     "min_f": 56.0,
     "covers_full_day": true
    }
@@ -3087,19 +3092,15 @@
    },
    "lamp": {
     "source": "IEM mos.json model=LAV",
-    "runtime": "2026-12-22 18:00",
+    "runtime": "2026-12-22 19:00",
     "points": [
      [
-      1797966000,
-      78.0
-     ],
-     [
       1797969600,
-      78.0
+      77.0
      ],
      [
       1797973200,
-      77.0
+      76.0
      ],
      [
       1797976800,
@@ -3119,7 +3120,7 @@
      ],
      [
       1797991200,
-      75.0
+      74.0
      ],
      [
       1797994800,
@@ -3127,11 +3128,11 @@
      ],
      [
       1797998400,
-      76.0
+      75.0
      ]
     ],
-    "hours": 10,
-    "max_f": 78.0,
+    "hours": 9,
+    "max_f": 77.0,
     "min_f": 74.0,
     "covers_full_day": true
    }
@@ -3773,19 +3774,15 @@
    },
    "lamp": {
     "source": "IEM mos.json model=LAV",
-    "runtime": "2026-12-22 18:00",
+    "runtime": "2026-12-22 19:00",
     "points": [
      [
-      1797966000,
-      57.0
-     ],
-     [
       1797969600,
-      59.0
+      58.0
      ],
      [
       1797973200,
-      60.0
+      59.0
      ],
      [
       1797976800,
@@ -3809,7 +3806,7 @@
      ],
      [
       1797994800,
-      53.0
+      54.0
      ],
      [
       1797998400,
@@ -3817,16 +3814,16 @@
      ],
      [
       1798002000,
-      49.0
+      50.0
      ],
      [
       1798005600,
-      48.0
+      49.0
      ]
     ],
-    "hours": 12,
-    "max_f": 60.0,
-    "min_f": 48.0,
+    "hours": 11,
+    "max_f": 59.0,
+    "min_f": 49.0,
     "covers_full_day": true
    }
   },
@@ -4948,7 +4945,6 @@
   }
  },
  "errors": [
-  "Boston IEM currents: GET failed after 4 tries: https://mesonet.agron.iastate.edu/api/1/currents.json?station=BOS&network=MA_ASOS (<urlopen error [Errno 101] Network is unreachable>)",
   "Boston curve hrrr dropped: identical to gfs (the data source is substituting one model for another)",
   "LA curve hrrr dropped: identical to gfs (the data source is substituting one model for another)",
   "NYC curve hrrr dropped: identical to gfs (the data source is substituting one model for another)",
