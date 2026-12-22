@@ -1,5 +1,5 @@
 {
- "generated_at_utc": "2026-12-22T14:12:12+00:00",
+ "generated_at_utc": "2026-12-22T14:22:13+00:00",
  "mode": "obs",
  "note": "Weather only. Observations since the start of each city's climate day (local standard time), latest hourly model curves and LAMP.",
  "cities": {
@@ -639,21 +639,29 @@
      [
       1797943980,
       52.0
+     ],
+     [
+      1797948000,
+      51.8
+     ],
+     [
+      1797948300,
+      51.8
      ]
     ],
     "nws_max_f": 55.4,
     "six_hour_max_f": null,
-    "nws_min_f": 52.0,
+    "nws_min_f": 51.8,
     "six_hour_min_f": null,
-    "current_f": 52.0,
-    "current_utc": "2026-12-22T12:53:00+00:00",
+    "current_f": 51.8,
+    "current_utc": "2026-12-22T14:05:00+00:00",
     "iem_max_f": 55.0,
     "iem_min_f": 52.0,
     "iem_local_valid": "2026-12-22T05:53:00",
     "iem_tmpf": 52.0,
     "iem_same_day": true,
     "high_so_far_f": 55.4,
-    "low_so_far_f": 52.0
+    "low_so_far_f": 51.8
    },
    "curves": {
     "gfs": {
@@ -1659,14 +1667,26 @@
      [
       1797945660,
       52.0
+     ],
+     [
+      1797946980,
+      null
+     ],
+     [
+      1797948000,
+      51.8
+     ],
+     [
+      1797948300,
+      51.8
      ]
     ],
     "nws_max_f": 52.0,
     "six_hour_max_f": 52.0,
     "nws_min_f": 44.6,
     "six_hour_min_f": 43.0,
-    "current_f": 52.0,
-    "current_utc": "2026-12-22T13:21:00+00:00",
+    "current_f": 51.8,
+    "current_utc": "2026-12-22T14:05:00+00:00",
     "iem_max_f": 52.0,
     "iem_min_f": 45.0,
     "iem_local_valid": "2026-12-22T07:53:00",
@@ -3744,14 +3764,22 @@
      [
       1797944400,
       39.2
+     ],
+     [
+      1797948000,
+      44.6
+     ],
+     [
+      1797948300,
+      44.6
      ]
     ],
     "nws_max_f": 44.6,
     "six_hour_max_f": 41.0,
     "nws_min_f": 37.0,
     "six_hour_min_f": 36.0,
-    "current_f": 39.2,
-    "current_utc": "2026-12-22T13:00:00+00:00",
+    "current_f": 44.6,
+    "current_utc": "2026-12-22T14:05:00+00:00",
     "iem_max_f": 43.0,
     "iem_min_f": 36.0,
     "iem_local_valid": "2026-12-22T08:52:00",
