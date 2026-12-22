@@ -1,5 +1,5 @@
 {
- "generated_at_utc": "2026-12-22T12:10:03+00:00",
+ "generated_at_utc": "2026-12-22T12:20:02+00:00",
  "mode": "obs",
  "note": "Weather only. Observations since the start of each city's climate day (local standard time), latest hourly model curves and LAMP.",
  "cities": {
@@ -2081,21 +2081,29 @@
      [
       1797939000,
       73.4
+     ],
+     [
+      1797940800,
+      71.6
+     ],
+     [
+      1797941100,
+      71.6
      ]
     ],
     "nws_max_f": 75.2,
     "six_hour_max_f": null,
-    "nws_min_f": 73.0,
+    "nws_min_f": 71.6,
     "six_hour_min_f": null,
-    "current_f": 73.4,
-    "current_utc": "2026-12-22T11:30:00+00:00",
+    "current_f": 71.6,
+    "current_utc": "2026-12-22T12:05:00+00:00",
     "iem_max_f": 75.0,
     "iem_min_f": 72.0,
     "iem_local_valid": "2026-12-22T06:53:00",
     "iem_tmpf": 72.0,
     "iem_same_day": true,
     "high_so_far_f": 75.2,
-    "low_so_far_f": 72.0
+    "low_so_far_f": 71.6
    },
    "curves": {
     "gfs": {
@@ -2587,6 +2595,18 @@
      [
       1797939600,
       51.8
+     ],
+     [
+      1797940260,
+      52.0
+     ],
+     [
+      1797940800,
+      51.8
+     ],
+     [
+      1797941100,
+      51.8
      ]
     ],
     "nws_max_f": 57.2,
@@ -2594,7 +2614,7 @@
     "nws_min_f": 51.8,
     "six_hour_min_f": null,
     "current_f": 51.8,
-    "current_utc": "2026-12-22T11:40:00+00:00",
+    "current_utc": "2026-12-22T12:05:00+00:00",
     "iem_max_f": 57.0,
     "iem_min_f": 52.0,
     "iem_local_valid": "2026-12-22T04:51:00",
@@ -3551,6 +3571,18 @@
      [
       1797938700,
       39.2
+     ],
+     [
+      1797940320,
+      39.0
+     ],
+     [
+      1797940800,
+      37.4
+     ],
+     [
+      1797941100,
+      39.2
      ]
     ],
     "nws_max_f": 44.6,
@@ -3558,7 +3590,7 @@
     "nws_min_f": 37.0,
     "six_hour_min_f": null,
     "current_f": 39.2,
-    "current_utc": "2026-12-22T11:25:00+00:00",
+    "current_utc": "2026-12-22T12:05:00+00:00",
     "iem_max_f": 41.0,
     "iem_min_f": 36.0,
     "iem_local_valid": "2026-12-22T06:52:00",
