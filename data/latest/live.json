@@ -1,5 +1,5 @@
 {
- "generated_at_utc": "2026-12-25T14:24:26+00:00",
+ "generated_at_utc": "2026-12-25T14:34:25+00:00",
  "mode": "obs",
  "note": "Weather only. Observations since the start of each city's climate day (local standard time), latest hourly model curves and LAMP.",
  "cities": {
@@ -126,10 +126,11 @@
     "current_f": 50.0,
     "current_utc": "2026-12-25T13:50:00+00:00",
     "iem_max_f": 61.0,
-    "iem_min_f": 50.0,
-    "iem_local_valid": "2026-12-25T08:54:00",
-    "iem_tmpf": 50.0,
+    "iem_min_f": 48.0,
+    "iem_local_valid": "2026-12-25T09:23:00",
+    "iem_tmpf": 48.0,
     "iem_same_day": true,
+    "iem_min_rejected": true,
     "high_so_far_f": 61.0,
     "low_so_far_f": 50.0
    },
@@ -2783,6 +2784,107 @@
       ]
      ]
     },
+    "hrrr": {
+     "model_id": "ncep_hrrr_conus",
+     "points": [
+      [
+       1798182000,
+       38.5
+      ],
+      [
+       1798185600,
+       36.3
+      ],
+      [
+       1798189200,
+       34.8
+      ],
+      [
+       1798192800,
+       34.2
+      ],
+      [
+       1798196400,
+       33.3
+      ],
+      [
+       1798200000,
+       33.0
+      ],
+      [
+       1798203600,
+       32.2
+      ],
+      [
+       1798207200,
+       31.4
+      ],
+      [
+       1798210800,
+       31.8
+      ],
+      [
+       1798214400,
+       37.4
+      ],
+      [
+       1798218000,
+       45.1
+      ],
+      [
+       1798221600,
+       51.2
+      ],
+      [
+       1798225200,
+       55.9
+      ],
+      [
+       1798228800,
+       59.7
+      ],
+      [
+       1798232400,
+       62.6
+      ],
+      [
+       1798236000,
+       64.1
+      ],
+      [
+       1798239600,
+       64.0
+      ],
+      [
+       1798243200,
+       60.0
+      ],
+      [
+       1798246800,
+       53.3
+      ],
+      [
+       1798250400,
+       49.0
+      ],
+      [
+       1798254000,
+       47.7
+      ],
+      [
+       1798257600,
+       46.3
+      ],
+      [
+       1798261200,
+       44.8
+      ],
+      [
+       1798264800,
+       42.8
+      ]
+     ]
+    },
     "rrfs": {
      "model_id": "ncep_rrfs_conus",
      "points": [
@@ -3116,11 +3218,11 @@
       ],
       [
        1798203600,
-       38.4
+       39.4
       ],
       [
        1798207200,
-       37.4
+       38.3
       ],
       [
        1798210800,
@@ -3128,55 +3230,55 @@
       ],
       [
        1798214400,
-       37.8
+       38.0
       ],
       [
        1798218000,
-       37.3
+       37.0
       ],
       [
        1798221600,
-       36.1
+       36.9
       ],
       [
        1798225200,
-       35.1
+       35.8
       ],
       [
        1798228800,
-       34.1
+       34.8
       ],
       [
        1798232400,
-       33.8
+       34.0
       ],
       [
        1798236000,
-       33.0
+       33.3
       ],
       [
        1798239600,
-       32.9
+       33.1
       ],
       [
        1798243200,
-       32.9
-      ],
-      [
-       1798246800,
        32.7
       ],
       [
+       1798246800,
+       32.8
+      ],
+      [
        1798250400,
-       32.1
+       32.3
       ],
       [
        1798254000,
-       31.8
+       32.0
       ],
       [
        1798257600,
-       31.6
+       31.7
       ]
      ]
     },
@@ -3614,67 +3716,67 @@
       ],
       [
        1798203600,
-       29.7
+       28.4
       ],
       [
        1798207200,
-       30.9
+       29.8
       ],
       [
        1798210800,
-       33.1
+       32.7
       ],
       [
        1798214400,
-       35.2
+       34.7
       ],
       [
        1798218000,
-       37.6
+       37.3
       ],
       [
        1798221600,
-       39.0
+       38.8
       ],
       [
        1798225200,
-       40.1
+       39.9
       ],
       [
        1798228800,
-       40.8
+       40.5
       ],
       [
        1798232400,
-       40.8
+       40.5
       ],
       [
        1798236000,
-       38.9
+       38.8
       ],
       [
        1798239600,
-       35.7
+       35.5
       ],
       [
        1798243200,
-       34.2
+       34.0
       ],
       [
        1798246800,
-       33.1
+       32.9
       ],
       [
        1798250400,
-       32.5
+       32.3
       ],
       [
        1798254000,
-       32.2
+       32.1
       ],
       [
        1798257600,
-       32.1
+       32.0
       ]
      ]
     },
@@ -3959,7 +4061,6 @@
   "NYC curve hrrr dropped: identical to gfs (the data source is substituting one model for another)",
   "Chicago curve hrrr dropped: identical to gfs (the data source is substituting one model for another)",
   "Miami curve hrrr dropped: identical to gfs (the data source is substituting one model for another)",
-  "Phoenix curve hrrr dropped: identical to gfs (the data source is substituting one model for another)",
   "NYC low curve hrrr dropped: identical to gfs (the data source is substituting one model for another)",
   "Atlanta low curve hrrr dropped: identical to gfs (the data source is substituting one model for another)"
  ]
