@@ -1,5 +1,5 @@
 {
- "generated_at_utc": "2026-12-25T12:00:59+00:00",
+ "generated_at_utc": "2026-12-25T12:11:00+00:00",
  "mode": "obs",
  "note": "Weather only. Observations since the start of each city's climate day (local standard time), latest hourly model curves and LAMP.",
  "cities": {
@@ -67,13 +67,21 @@
       57.2
      ],
      [
+      1798198320,
+      55.9
+     ],
+     [
+      1798198860,
+      55.0
+     ],
+     [
       1798199400,
       55.4
      ]
     ],
     "nws_max_f": 61.0,
     "six_hour_max_f": null,
-    "nws_min_f": 55.4,
+    "nws_min_f": 55.0,
     "six_hour_min_f": null,
     "current_f": 55.4,
     "current_utc": "2026-12-25T11:50:00+00:00",
@@ -82,9 +90,8 @@
     "iem_local_valid": "2026-12-25T06:54:00",
     "iem_tmpf": 54.0,
     "iem_same_day": true,
-    "iem_min_rejected": true,
     "high_so_far_f": 61.0,
-    "low_so_far_f": 55.4
+    "low_so_far_f": 54.0
    },
    "curves": {
     "gfs": {
@@ -528,6 +535,10 @@
      [
       1798196400,
       48.2
+     ],
+     [
+      1798199400,
+      48.2
      ]
     ],
     "nws_max_f": 53.6,
@@ -535,7 +546,7 @@
     "nws_min_f": 46.4,
     "six_hour_min_f": null,
     "current_f": 48.2,
-    "current_utc": "2026-12-25T11:00:00+00:00",
+    "current_utc": "2026-12-25T11:50:00+00:00",
     "iem_max_f": 52.0,
     "iem_min_f": 46.0,
     "iem_local_valid": "2026-12-25T03:53:00",
@@ -946,14 +957,98 @@
    "obs": {
     "climate_day": "2026-12-25",
     "climate_start_utc": "2026-12-25T05:00:00+00:00",
-    "obs": [],
+    "obs": [
+     [
+      1798175460,
+      54.0
+     ],
+     [
+      1798176480,
+      53.1
+     ],
+     [
+      1798177320,
+      52.0
+     ],
+     [
+      1798177860,
+      51.1
+     ],
+     [
+      1798179000,
+      51.1
+     ],
+     [
+      1798179720,
+      51.1
+     ],
+     [
+      1798180140,
+      51.1
+     ],
+     [
+      1798181460,
+      50.0
+     ],
+     [
+      1798182420,
+      50.0
+     ],
+     [
+      1798182840,
+      50.0
+     ],
+     [
+      1798184340,
+      48.9
+     ],
+     [
+      1798185060,
+      48.0
+     ],
+     [
+      1798188000,
+      46.0
+     ],
+     [
+      1798188660,
+      45.0
+     ],
+     [
+      1798189980,
+      45.0
+     ],
+     [
+      1798192020,
+      44.6
+     ],
+     [
+      1798192260,
+      44.1
+     ],
+     [
+      1798194540,
+      44.1
+     ],
+     [
+      1798196400,
+      42.1
+     ]
+    ],
+    "nws_max_f": 54.0,
+    "six_hour_max_f": null,
+    "nws_min_f": 42.1,
+    "six_hour_min_f": null,
+    "current_f": 42.1,
+    "current_utc": "2026-12-25T11:00:00+00:00",
     "iem_max_f": 54.0,
     "iem_min_f": 41.0,
     "iem_local_valid": "2026-12-25T06:51:00",
     "iem_tmpf": 41.0,
     "iem_same_day": true,
+    "iem_min_rejected": true,
     "high_so_far_f": 54.0,
-    "low_so_far_f": 41.0
+    "low_so_far_f": 42.1
    },
    "curves": {
     "gfs": {
@@ -1393,21 +1488,29 @@
      [
       1798196100,
       21.2
+     ],
+     [
+      1798199400,
+      21.2
+     ],
+     [
+      1798199700,
+      19.4
      ]
     ],
     "nws_max_f": 21.9,
     "six_hour_max_f": null,
-    "nws_min_f": 21.0,
+    "nws_min_f": 19.4,
     "six_hour_min_f": null,
-    "current_f": 21.2,
-    "current_utc": "2026-12-25T10:55:00+00:00",
+    "current_f": 19.4,
+    "current_utc": "2026-12-25T11:55:00+00:00",
     "iem_max_f": 22.0,
     "iem_min_f": 20.0,
     "iem_local_valid": "2026-12-25T05:53:00",
     "iem_tmpf": 20.0,
     "iem_same_day": true,
     "high_so_far_f": 22.0,
-    "low_so_far_f": 20.0
+    "low_so_far_f": 19.4
    },
    "curves": {
     "gfs": {
@@ -3299,6 +3402,14 @@
      [
       1798196100,
       26.6
+     ],
+     [
+      1798199400,
+      28.4
+     ],
+     [
+      1798199700,
+      26.6
      ]
     ],
     "nws_max_f": 32.0,
@@ -3306,7 +3417,7 @@
     "nws_min_f": 26.6,
     "six_hour_min_f": null,
     "current_f": 26.6,
-    "current_utc": "2026-12-25T10:55:00+00:00",
+    "current_utc": "2026-12-25T11:55:00+00:00",
     "iem_max_f": 32.0,
     "iem_min_f": 27.0,
     "iem_local_valid": "2026-12-25T06:52:00",
@@ -3703,7 +3814,6 @@
  "errors": [
   "Boston curve hrrr dropped: identical to gfs (the data source is substituting one model for another)",
   "LA curve hrrr dropped: identical to gfs (the data source is substituting one model for another)",
-  "NYC NWS obs: GET failed after 4 tries: https://api.weather.gov/stations/KNYC/observations?start=2026-12-25T05%3A00%3A00Z&end=2026-12-25T12%3A00%3A59Z (HTTP Error 503: Service Unavailable)",
   "NYC curve hrrr dropped: identical to gfs (the data source is substituting one model for another)",
   "Chicago curve hrrr dropped: identical to gfs (the data source is substituting one model for another)",
   "Miami curve hrrr dropped: identical to gfs (the data source is substituting one model for another)",
