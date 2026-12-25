@@ -1,6 +1,6 @@
 {
  "target_date": "2026-12-25",
- "generated_at_utc": "2026-12-25T07:45:10+00:00",
+ "generated_at_utc": "2026-12-25T08:30:42+00:00",
  "note": "Weather only. Daily highs and lows are for the NWS climate day (midnight to midnight local standard time). Entries named '<city> low' are daily LOW markets.",
  "cities": {
   "Boston": {
@@ -43,7 +43,7 @@
     },
     "ukmo": {
      "model_id": "ukmo_seamless",
-     "max_f": 63.0,
+     "max_f": 62.9,
      "hours": 24
     },
     "jma": {
@@ -255,16 +255,16 @@
     }
    },
    "nbm": {
-    "source": "https://nomads.ncep.noaa.gov/pub/data/nccf/com/blend/prod/blend.20261225/06/text/blend_nbstx.t06z",
-    "run_utc": "2026-12-25T06:00:00+00:00",
-    "age_hours": 1.8,
-    "max_f": 51.0,
+    "source": "https://nomads.ncep.noaa.gov/pub/data/nccf/com/blend/prod/blend.20261225/07/text/blend_nbstx.t07z",
+    "run_utc": "2026-12-25T07:00:00+00:00",
+    "age_hours": 1.5,
+    "max_f": 52.0,
     "sd_f": 5.0
    },
    "gfs_mos": {
     "source": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=MAVBOS&limit=1&fmt=text",
     "run_utc": "2026-12-25T00:00:00+00:00",
-    "age_hours": 7.8,
+    "age_hours": 8.5,
     "max_f": 48.0,
     "sd_f": null
    },
@@ -277,7 +277,7 @@
     "period_name": "Christmas Day",
     "short_forecast": "Rain",
     "forecast_updated": "2026-12-25T05:44:58+00:00",
-    "hourly_max_f": 62
+    "hourly_max_f": 61
    },
    "summary": {
     "models_mean_f": 62.5,
@@ -286,7 +286,7 @@
     "ensemble_mean_f": 62.3,
     "ensemble_sd_f": 2.1,
     "ensemble_members": 143,
-    "nbm_max_f": 51.0,
+    "nbm_max_f": 52.0,
     "nbm_sd_f": 5.0,
     "gfs_mos_max_f": 48.0,
     "nam_mos_max_f": null,
@@ -298,7 +298,7 @@
    "models": {
     "gfs": {
      "model_id": "ncep_gfs_seamless",
-     "max_f": 63.5,
+     "max_f": 63.7,
      "hours": 24
     },
     "rrfs": {
@@ -333,7 +333,7 @@
     },
     "ukmo": {
      "model_id": "ukmo_seamless",
-     "max_f": 62.3,
+     "max_f": 63.5,
      "hours": 24
     },
     "jma": {
@@ -545,16 +545,16 @@
     }
    },
    "nbm": {
-    "source": "https://nomads.ncep.noaa.gov/pub/data/nccf/com/blend/prod/blend.20261225/06/text/blend_nbstx.t06z",
-    "run_utc": "2026-12-25T06:00:00+00:00",
-    "age_hours": 1.8,
-    "max_f": 66.0,
+    "source": "https://nomads.ncep.noaa.gov/pub/data/nccf/com/blend/prod/blend.20261225/07/text/blend_nbstx.t07z",
+    "run_utc": "2026-12-25T07:00:00+00:00",
+    "age_hours": 1.5,
+    "max_f": 68.0,
     "sd_f": 1.0
    },
    "gfs_mos": {
     "source": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=MAVLAX&limit=1&fmt=text",
     "run_utc": "2026-12-25T00:00:00+00:00",
-    "age_hours": 7.8,
+    "age_hours": 8.5,
     "max_f": 66.0,
     "sd_f": null
    },
@@ -570,13 +570,13 @@
     "hourly_max_f": 67
    },
    "summary": {
-    "models_mean_f": 63.7,
-    "models_sd_f": 0.8,
+    "models_mean_f": 63.8,
+    "models_sd_f": 0.6,
     "models_count": 10,
     "ensemble_mean_f": 63.5,
     "ensemble_sd_f": 0.9,
     "ensemble_members": 143,
-    "nbm_max_f": 66.0,
+    "nbm_max_f": 68.0,
     "nbm_sd_f": 1.0,
     "gfs_mos_max_f": 66.0,
     "nam_mos_max_f": null,
@@ -623,7 +623,7 @@
     },
     "ukmo": {
      "model_id": "ukmo_seamless",
-     "max_f": 57.7,
+     "max_f": 58.1,
      "hours": 24
     },
     "jma": {
@@ -835,15 +835,18 @@
     }
    },
    "nbm": {
-    "source": "https://nomads.ncep.noaa.gov/pub/data/nccf/com/blend/prod/blend.20261225/06/text/blend_nbstx.t06z",
-    "run_utc": "2026-12-25T06:00:00+00:00",
-    "age_hours": 1.8,
+    "source": "https://nomads.ncep.noaa.gov/pub/data/nccf/com/blend/prod/blend.20261225/07/text/blend_nbstx.t07z",
+    "run_utc": "2026-12-25T07:00:00+00:00",
+    "age_hours": 1.5,
     "max_f": 41.0,
     "sd_f": 2.0
    },
    "gfs_mos": {
     "source": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=MAVNYC&limit=1&fmt=text",
-    "error": "KNYC block not found"
+    "run_utc": "2026-12-25T00:00:00+00:00",
+    "age_hours": 8.5,
+    "max_f": 44.0,
+    "sd_f": null
    },
    "nam_mos": {
     "source": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=METNYC&limit=1&fmt=text",
@@ -854,7 +857,7 @@
     "period_name": "Christmas Day",
     "short_forecast": "Light Rain then Partly Sunny",
     "forecast_updated": "2026-12-25T07:07:26+00:00",
-    "hourly_max_f": 52
+    "hourly_max_f": 49
    },
    "summary": {
     "models_mean_f": 56.0,
@@ -865,7 +868,7 @@
     "ensemble_members": 143,
     "nbm_max_f": 41.0,
     "nbm_sd_f": 2.0,
-    "gfs_mos_max_f": null,
+    "gfs_mos_max_f": 44.0,
     "nam_mos_max_f": null,
     "nws_high_f": 41
    }
@@ -875,7 +878,7 @@
    "models": {
     "gfs": {
      "model_id": "ncep_gfs_seamless",
-     "max_f": 34.0,
+     "max_f": 34.6,
      "hours": 24
     },
     "rrfs": {
@@ -1122,16 +1125,16 @@
     }
    },
    "nbm": {
-    "source": "https://nomads.ncep.noaa.gov/pub/data/nccf/com/blend/prod/blend.20261225/06/text/blend_nbstx.t06z",
-    "run_utc": "2026-12-25T06:00:00+00:00",
-    "age_hours": 1.9,
+    "source": "https://nomads.ncep.noaa.gov/pub/data/nccf/com/blend/prod/blend.20261225/07/text/blend_nbstx.t07z",
+    "run_utc": "2026-12-25T07:00:00+00:00",
+    "age_hours": 1.6,
     "max_f": 37.0,
     "sd_f": 2.0
    },
    "gfs_mos": {
     "source": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=MAVMDW&limit=1&fmt=text",
     "run_utc": "2026-12-25T00:00:00+00:00",
-    "age_hours": 7.9,
+    "age_hours": 8.6,
     "max_f": 37.0,
     "sd_f": null
    },
@@ -1143,7 +1146,7 @@
     "daytime_high_f": 37,
     "period_name": "Christmas Day",
     "short_forecast": "Sunny",
-    "forecast_updated": "2026-12-25T06:21:06+00:00",
+    "forecast_updated": "2026-12-25T07:36:07+00:00",
     "hourly_max_f": 36
    },
    "summary": {
@@ -1412,16 +1415,16 @@
     }
    },
    "nbm": {
-    "source": "https://nomads.ncep.noaa.gov/pub/data/nccf/com/blend/prod/blend.20261225/06/text/blend_nbstx.t06z",
-    "run_utc": "2026-12-25T06:00:00+00:00",
-    "age_hours": 1.9,
+    "source": "https://nomads.ncep.noaa.gov/pub/data/nccf/com/blend/prod/blend.20261225/07/text/blend_nbstx.t07z",
+    "run_utc": "2026-12-25T07:00:00+00:00",
+    "age_hours": 1.6,
     "max_f": 63.0,
-    "sd_f": 2.0
+    "sd_f": 3.0
    },
    "gfs_mos": {
     "source": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=MAVMIA&limit=1&fmt=text",
     "run_utc": "2026-12-25T00:00:00+00:00",
-    "age_hours": 7.9,
+    "age_hours": 8.6,
     "max_f": 64.0,
     "sd_f": null
    },
@@ -1433,7 +1436,7 @@
     "daytime_high_f": 63,
     "period_name": "Christmas Day",
     "short_forecast": "Partly Sunny",
-    "forecast_updated": "2026-12-25T06:31:35+00:00",
+    "forecast_updated": "2026-12-25T07:51:28+00:00",
     "hourly_max_f": 63
    },
    "summary": {
@@ -1444,7 +1447,7 @@
     "ensemble_sd_f": 3.3,
     "ensemble_members": 143,
     "nbm_max_f": 63.0,
-    "nbm_sd_f": 2.0,
+    "nbm_sd_f": 3.0,
     "gfs_mos_max_f": 64.0,
     "nam_mos_max_f": null,
     "nws_high_f": 63
@@ -1455,7 +1458,7 @@
    "models": {
     "gfs": {
      "model_id": "ncep_gfs_seamless",
-     "max_f": 64.9,
+     "max_f": 65.2,
      "hours": 24
     },
     "rrfs": {
@@ -1702,16 +1705,16 @@
     }
    },
    "nbm": {
-    "source": "https://nomads.ncep.noaa.gov/pub/data/nccf/com/blend/prod/blend.20261225/06/text/blend_nbstx.t06z",
-    "run_utc": "2026-12-25T06:00:00+00:00",
-    "age_hours": 1.9,
-    "max_f": 64.0,
+    "source": "https://nomads.ncep.noaa.gov/pub/data/nccf/com/blend/prod/blend.20261225/07/text/blend_nbstx.t07z",
+    "run_utc": "2026-12-25T07:00:00+00:00",
+    "age_hours": 1.6,
+    "max_f": 65.0,
     "sd_f": 3.0
    },
    "gfs_mos": {
     "source": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=MAVPHX&limit=1&fmt=text",
     "run_utc": "2026-12-25T00:00:00+00:00",
-    "age_hours": 7.9,
+    "age_hours": 8.6,
     "max_f": 64.0,
     "sd_f": null
    },
@@ -1727,13 +1730,13 @@
     "hourly_max_f": 64
    },
    "summary": {
-    "models_mean_f": 61.5,
-    "models_sd_f": 1.9,
+    "models_mean_f": 61.6,
+    "models_sd_f": 2.0,
     "models_count": 10,
     "ensemble_mean_f": 59.8,
     "ensemble_sd_f": 2.4,
     "ensemble_members": 143,
-    "nbm_max_f": 64.0,
+    "nbm_max_f": 65.0,
     "nbm_sd_f": 3.0,
     "gfs_mos_max_f": 64.0,
     "nam_mos_max_f": null,
@@ -1746,7 +1749,7 @@
    "models": {
     "gfs": {
      "model_id": "ncep_gfs_seamless",
-     "min_f": 32.0,
+     "min_f": 31.5,
      "hours": 24
     },
     "rrfs": {
@@ -1993,16 +1996,16 @@
     }
    },
    "nbm": {
-    "source": "https://nomads.ncep.noaa.gov/pub/data/nccf/com/blend/prod/blend.20261225/06/text/blend_nbstx.t06z",
-    "run_utc": "2026-12-25T06:00:00+00:00",
-    "age_hours": 1.9,
+    "source": "https://nomads.ncep.noaa.gov/pub/data/nccf/com/blend/prod/blend.20261225/07/text/blend_nbstx.t07z",
+    "run_utc": "2026-12-25T07:00:00+00:00",
+    "age_hours": 1.6,
     "min_f": null,
     "sd_f": null
    },
    "gfs_mos": {
     "source": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=MAVNYC&limit=1&fmt=text",
     "run_utc": "2026-12-25T00:00:00+00:00",
-    "age_hours": 7.9,
+    "age_hours": 8.6,
     "min_f": null,
     "sd_f": null
    },
@@ -2012,8 +2015,8 @@
    },
    "summary": {
     "kind": "low",
-    "models_mean_f": 33.5,
-    "models_sd_f": 1.4,
+    "models_mean_f": 33.4,
+    "models_sd_f": 1.5,
     "models_count": 10,
     "ensemble_mean_f": 32.8,
     "ensemble_sd_f": 2.6,
@@ -2030,7 +2033,7 @@
    "models": {
     "gfs": {
      "model_id": "ncep_gfs_seamless",
-     "min_f": 30.6,
+     "min_f": 30.9,
      "hours": 24
     },
     "rrfs": {
@@ -2277,9 +2280,9 @@
     }
    },
    "nbm": {
-    "source": "https://nomads.ncep.noaa.gov/pub/data/nccf/com/blend/prod/blend.20261225/06/text/blend_nbstx.t06z",
-    "run_utc": "2026-12-25T06:00:00+00:00",
-    "age_hours": 1.9,
+    "source": "https://nomads.ncep.noaa.gov/pub/data/nccf/com/blend/prod/blend.20261225/07/text/blend_nbstx.t07z",
+    "run_utc": "2026-12-25T07:00:00+00:00",
+    "age_hours": 1.6,
     "min_f": null,
     "sd_f": null
    },
@@ -2294,7 +2297,7 @@
    "summary": {
     "kind": "low",
     "models_mean_f": 28.7,
-    "models_sd_f": 2.3,
+    "models_sd_f": 2.4,
     "models_count": 10,
     "ensemble_mean_f": 27.1,
     "ensemble_sd_f": 2.4,
@@ -2310,8 +2313,6 @@
   "Boston model hrrr dropped: identical to gfs (the data source is substituting one model for another)",
   "LA model hrrr dropped: identical to gfs (the data source is substituting one model for another)",
   "NYC model hrrr dropped: identical to gfs (the data source is substituting one model for another)",
-  "IEM MAVNYC: GET failed after 4 tries: https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=MAVNYC&limit=1&fmt=text (HTTP Error 503: Service Unavailable)",
-  "IEM METNYC: GET failed after 4 tries: https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=METNYC&limit=1&fmt=text (The read operation timed out)",
   "Chicago model hrrr dropped: identical to gfs (the data source is substituting one model for another)",
   "Miami model hrrr dropped: identical to gfs (the data source is substituting one model for another)",
   "Phoenix model hrrr dropped: identical to gfs (the data source is substituting one model for another)",
