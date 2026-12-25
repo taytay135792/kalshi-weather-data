@@ -1,5 +1,5 @@
 {
- "generated_at_utc": "2026-12-25T16:54:25+00:00",
+ "generated_at_utc": "2026-12-25T17:04:25+00:00",
  "mode": "obs",
  "note": "Weather only. Observations since the start of each city's climate day (local standard time), latest hourly model curves and LAMP.",
  "cities": {
@@ -185,6 +185,14 @@
      [
       1798215300,
       42.8
+     ],
+     [
+      1798216320,
+      43.0
+     ],
+     [
+      1798216800,
+      42.8
      ]
     ],
     "nws_max_f": 61.0,
@@ -192,11 +200,11 @@
     "nws_min_f": 42.8,
     "six_hour_min_f": 54.0,
     "current_f": 42.8,
-    "current_utc": "2026-12-25T16:15:00+00:00",
+    "current_utc": "2026-12-25T16:40:00+00:00",
     "iem_max_f": 61.0,
     "iem_min_f": 43.0,
-    "iem_local_valid": "2026-12-25T11:32:00",
-    "iem_tmpf": 43.0,
+    "iem_local_valid": "2026-12-25T11:54:00",
+    "iem_tmpf": 44.0,
     "iem_same_day": true,
     "high_so_far_f": 61.0,
     "low_so_far_f": 42.8
@@ -679,18 +687,30 @@
      [
       1798215300,
       50.0
+     ],
+     [
+      1798216200,
+      51.8
+     ],
+     [
+      1798216500,
+      51.8
+     ],
+     [
+      1798216800,
+      51.8
      ]
     ],
     "nws_max_f": 53.6,
     "six_hour_max_f": null,
     "nws_min_f": 45.0,
     "six_hour_min_f": null,
-    "current_f": 50.0,
-    "current_utc": "2026-12-25T16:15:00+00:00",
-    "iem_max_f": 52.0,
+    "current_f": 51.8,
+    "current_utc": "2026-12-25T16:40:00+00:00",
+    "iem_max_f": 53.0,
     "iem_min_f": 45.0,
-    "iem_local_valid": "2026-12-25T07:53:00",
-    "iem_tmpf": 48.0,
+    "iem_local_valid": "2026-12-25T08:53:00",
+    "iem_tmpf": 53.0,
     "iem_same_day": true,
     "high_so_far_f": 53.6,
     "low_so_far_f": 45.0
@@ -1685,6 +1705,10 @@
       25.0
      ],
      [
+      1798214100,
+      24.8
+     ],
+     [
       1798214700,
       26.6
      ],
@@ -1695,6 +1719,26 @@
      [
       1798215300,
       26.6
+     ],
+     [
+      1798215600,
+      26.6
+     ],
+     [
+      1798215900,
+      26.6
+     ],
+     [
+      1798216200,
+      26.6
+     ],
+     [
+      1798216500,
+      26.6
+     ],
+     [
+      1798216800,
+      26.6
      ]
     ],
     "nws_max_f": 26.6,
@@ -1702,12 +1746,13 @@
     "nws_min_f": 19.4,
     "six_hour_min_f": 19.9,
     "current_f": 26.6,
-    "current_utc": "2026-12-25T16:15:00+00:00",
-    "iem_max_f": 25.0,
+    "current_utc": "2026-12-25T16:40:00+00:00",
+    "iem_max_f": 28.0,
     "iem_min_f": 20.0,
-    "iem_local_valid": "2026-12-25T09:53:00",
-    "iem_tmpf": 25.0,
+    "iem_local_valid": "2026-12-25T10:53:00",
+    "iem_tmpf": 28.0,
     "iem_same_day": true,
+    "iem_max_rejected": true,
     "high_so_far_f": 26.6,
     "low_so_far_f": 19.4
    },
@@ -2221,6 +2266,10 @@
      [
       1798215300,
       60.8
+     ],
+     [
+      1798216800,
+      60.8
      ]
     ],
     "nws_max_f": 62.6,
@@ -2228,11 +2277,11 @@
     "nws_min_f": 57.0,
     "six_hour_min_f": 57.0,
     "current_f": 60.8,
-    "current_utc": "2026-12-25T16:15:00+00:00",
+    "current_utc": "2026-12-25T16:40:00+00:00",
     "iem_max_f": 64.0,
     "iem_min_f": 57.0,
-    "iem_local_valid": "2026-12-25T10:53:00",
-    "iem_tmpf": 61.0,
+    "iem_local_valid": "2026-12-25T11:53:00",
+    "iem_tmpf": 60.0,
     "iem_same_day": true,
     "iem_max_rejected": true,
     "high_so_far_f": 62.6,
@@ -3741,20 +3790,24 @@
      [
       1798215300,
       39.2
+     ],
+     [
+      1798216800,
+      41.0
      ]
     ],
-    "nws_max_f": 39.2,
+    "nws_max_f": 41.0,
     "six_hour_max_f": 32.0,
     "nws_min_f": 26.6,
     "six_hour_min_f": 27.0,
-    "current_f": 39.2,
-    "current_utc": "2026-12-25T16:15:00+00:00",
-    "iem_max_f": 38.0,
+    "current_f": 41.0,
+    "current_utc": "2026-12-25T16:40:00+00:00",
+    "iem_max_f": 42.0,
     "iem_min_f": 27.0,
-    "iem_local_valid": "2026-12-25T10:52:00",
-    "iem_tmpf": 38.0,
+    "iem_local_valid": "2026-12-25T11:52:00",
+    "iem_tmpf": 42.0,
     "iem_same_day": true,
-    "high_so_far_f": 39.2,
+    "high_so_far_f": 42.0,
     "low_so_far_f": 26.6
    },
    "curves": {
