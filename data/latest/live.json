@@ -1,5 +1,5 @@
 {
- "generated_at_utc": "2026-12-25T18:34:26+00:00",
+ "generated_at_utc": "2026-12-25T18:36:10+00:00",
  "mode": "obs",
  "note": "Weather only. Observations since the start of each city's climate day (local standard time), latest hourly model curves and LAMP.",
  "cities": {
@@ -225,14 +225,22 @@
      [
       1798219800,
       42.8
+     ],
+     [
+      1798221240,
+      42.1
+     ],
+     [
+      1798221960,
+      42.1
      ]
     ],
     "nws_max_f": 61.0,
     "six_hour_max_f": 61.0,
-    "nws_min_f": 42.8,
-    "six_hour_min_f": 54.0,
-    "current_f": 42.8,
-    "current_utc": "2026-12-25T17:30:00+00:00",
+    "nws_min_f": 42.1,
+    "six_hour_min_f": 42.1,
+    "current_f": 42.1,
+    "current_utc": "2026-12-25T18:06:00+00:00",
     "iem_max_f": 61.0,
     "iem_min_f": 42.0,
     "iem_local_valid": "2026-12-25T13:06:00",
@@ -774,9 +782,9 @@
      ]
     ],
     "nws_max_f": 59.0,
-    "six_hour_max_f": null,
+    "six_hour_max_f": 57.9,
     "nws_min_f": 45.0,
-    "six_hour_min_f": null,
+    "six_hour_min_f": 44.1,
     "current_f": 59.0,
     "current_utc": "2026-12-25T18:10:00+00:00",
     "iem_max_f": 58.0,
@@ -1282,7 +1290,7 @@
     "nws_max_f": 54.0,
     "six_hour_max_f": 51.1,
     "nws_min_f": 36.0,
-    "six_hour_min_f": 41.0,
+    "six_hour_min_f": 36.0,
     "current_f": 39.0,
     "current_utc": "2026-12-25T17:51:00+00:00",
     "iem_max_f": 54.0,
@@ -1866,7 +1874,7 @@
      ]
     ],
     "nws_max_f": 30.2,
-    "six_hour_max_f": 21.9,
+    "six_hour_max_f": 30.9,
     "nws_min_f": 19.4,
     "six_hour_min_f": 19.9,
     "current_f": 30.2,
@@ -2424,7 +2432,7 @@
      ]
     ],
     "nws_max_f": 62.6,
-    "six_hour_max_f": 61.0,
+    "six_hour_max_f": 62.1,
     "nws_min_f": 57.0,
     "six_hour_min_f": 57.0,
     "current_f": 61.0,
@@ -3487,7 +3495,7 @@
     "nws_max_f": 54.0,
     "six_hour_max_f": 51.1,
     "nws_min_f": 36.0,
-    "six_hour_min_f": 41.0,
+    "six_hour_min_f": 36.0,
     "current_f": 39.0,
     "current_utc": "2026-12-25T17:51:00+00:00",
     "iem_max_f": 54.0,
@@ -4039,7 +4047,7 @@
      ]
     ],
     "nws_max_f": 44.6,
-    "six_hour_max_f": 32.0,
+    "six_hour_max_f": 43.0,
     "nws_min_f": 26.6,
     "six_hour_min_f": 27.0,
     "current_f": 44.6,
