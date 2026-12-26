@@ -1,5 +1,5 @@
 {
- "generated_at_utc": "2026-12-26T09:10:07+00:00",
+ "generated_at_utc": "2026-12-26T09:20:06+00:00",
  "mode": "obs",
  "note": "Weather only. Observations since the start of each city's climate day (local standard time), latest hourly model curves and LAMP.",
  "cities": {
@@ -1381,6 +1381,14 @@
      [
       1798272300,
       37.4
+     ],
+     [
+      1798275600,
+      35.6
+     ],
+     [
+      1798275900,
+      37.4
      ]
     ],
     "nws_max_f": 37.4,
@@ -1388,7 +1396,7 @@
     "nws_min_f": 35.6,
     "six_hour_min_f": null,
     "current_f": 37.4,
-    "current_utc": "2026-12-26T08:05:00+00:00",
+    "current_utc": "2026-12-26T09:05:00+00:00",
     "iem_max_f": 37.0,
     "iem_min_f": 36.0,
     "iem_local_valid": "2026-12-26T02:53:00",
@@ -1847,6 +1855,14 @@
      [
       1798272300,
       51.8
+     ],
+     [
+      1798275600,
+      51.8
+     ],
+     [
+      1798275900,
+      51.8
      ]
     ],
     "nws_max_f": 53.6,
@@ -1854,7 +1870,7 @@
     "nws_min_f": 51.8,
     "six_hour_min_f": null,
     "current_f": 51.8,
-    "current_utc": "2026-12-26T08:05:00+00:00",
+    "current_utc": "2026-12-26T09:05:00+00:00",
     "iem_max_f": 53.0,
     "iem_min_f": 52.0,
     "iem_local_valid": "2026-12-26T03:53:00",
@@ -2273,14 +2289,26 @@
      [
       1798271460,
       43.0
+     ],
+     [
+      1798275060,
+      44.1
+     ],
+     [
+      1798275600,
+      44.6
+     ],
+     [
+      1798275900,
+      44.6
      ]
     ],
     "nws_max_f": 44.6,
     "six_hour_max_f": null,
     "nws_min_f": 43.0,
     "six_hour_min_f": null,
-    "current_f": 43.0,
-    "current_utc": "2026-12-26T07:51:00+00:00",
+    "current_f": 44.6,
+    "current_utc": "2026-12-26T09:05:00+00:00",
     "iem_max_f": 44.0,
     "iem_min_f": 43.0,
     "iem_local_valid": "2026-12-26T01:51:00",
