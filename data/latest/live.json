@@ -1,5 +1,5 @@
 {
- "generated_at_utc": "2026-12-26T14:13:57+00:00",
+ "generated_at_utc": "2026-12-26T14:23:56+00:00",
  "mode": "obs",
  "note": "Weather only. Observations since the start of each city's climate day (local standard time), latest hourly model curves and LAMP.",
  "cities": {
@@ -157,14 +157,22 @@
      [
       1798292100,
       35.6
+     ],
+     [
+      1798293240,
+      36.0
+     ],
+     [
+      1798293600,
+      35.6
      ]
     ],
-    "nws_max_f": 35.6,
+    "nws_max_f": 36.0,
     "six_hour_max_f": 34.0,
     "nws_min_f": 33.1,
     "six_hour_min_f": 33.1,
     "current_f": 35.6,
-    "current_utc": "2026-12-26T13:35:00+00:00",
+    "current_utc": "2026-12-26T14:00:00+00:00",
     "iem_max_f": 36.0,
     "iem_min_f": 33.0,
     "iem_local_valid": "2026-12-26T08:54:00",
@@ -647,6 +655,18 @@
      [
       1798292100,
       48.2
+     ],
+     [
+      1798293180,
+      50.0
+     ],
+     [
+      1798293300,
+      48.2
+     ],
+     [
+      1798293600,
+      48.2
      ]
     ],
     "nws_max_f": 53.6,
@@ -654,7 +674,7 @@
     "nws_min_f": 48.2,
     "six_hour_min_f": null,
     "current_f": 48.2,
-    "current_utc": "2026-12-26T13:35:00+00:00",
+    "current_utc": "2026-12-26T14:00:00+00:00",
     "iem_max_f": 53.0,
     "iem_min_f": 50.0,
     "iem_local_valid": "2026-12-26T05:53:00",
@@ -1085,14 +1105,18 @@
      [
       1798289460,
       34.0
+     ],
+     [
+      1798293060,
+      36.0
      ]
     ],
-    "nws_max_f": 35.1,
+    "nws_max_f": 36.0,
     "six_hour_max_f": 35.1,
     "nws_min_f": 34.0,
     "six_hour_min_f": 34.0,
-    "current_f": 34.0,
-    "current_utc": "2026-12-26T12:51:00+00:00",
+    "current_f": 36.0,
+    "current_utc": "2026-12-26T13:51:00+00:00",
     "iem_max_f": 36.0,
     "iem_min_f": 34.0,
     "iem_local_valid": "2026-12-26T08:51:00",
@@ -1647,6 +1671,22 @@
      [
       1798292100,
       37.4
+     ],
+     [
+      1798293000,
+      37.4
+     ],
+     [
+      1798293180,
+      37.9
+     ],
+     [
+      1798293300,
+      37.4
+     ],
+     [
+      1798293600,
+      37.4
      ]
     ],
     "nws_max_f": 37.9,
@@ -1654,7 +1694,7 @@
     "nws_min_f": 35.6,
     "six_hour_min_f": 36.0,
     "current_f": 37.4,
-    "current_utc": "2026-12-26T13:35:00+00:00",
+    "current_utc": "2026-12-26T14:00:00+00:00",
     "iem_max_f": 38.0,
     "iem_min_f": 36.0,
     "iem_local_valid": "2026-12-26T07:53:00",
@@ -2217,14 +2257,22 @@
      [
       1798292100,
       57.2
+     ],
+     [
+      1798293180,
+      57.9
+     ],
+     [
+      1798293600,
+      57.2
      ]
     ],
-    "nws_max_f": 57.2,
+    "nws_max_f": 57.9,
     "six_hour_max_f": 53.1,
     "nws_min_f": 51.8,
     "six_hour_min_f": 52.0,
     "current_f": 57.2,
-    "current_utc": "2026-12-26T13:35:00+00:00",
+    "current_utc": "2026-12-26T14:00:00+00:00",
     "iem_max_f": 58.0,
     "iem_min_f": 52.0,
     "iem_local_valid": "2026-12-26T08:53:00",
@@ -2723,14 +2771,22 @@
      [
       1798292100,
       37.4
+     ],
+     [
+      1798293060,
+      37.0
+     ],
+     [
+      1798293600,
+      37.4
      ]
     ],
     "nws_max_f": 44.6,
     "six_hour_max_f": null,
-    "nws_min_f": 37.4,
+    "nws_min_f": 37.0,
     "six_hour_min_f": null,
     "current_f": 37.4,
-    "current_utc": "2026-12-26T13:35:00+00:00",
+    "current_utc": "2026-12-26T14:00:00+00:00",
     "iem_max_f": 44.0,
     "iem_min_f": 37.0,
     "iem_local_valid": "2026-12-26T06:51:00",
@@ -3157,14 +3213,18 @@
      [
       1798289460,
       34.0
+     ],
+     [
+      1798293060,
+      36.0
      ]
     ],
-    "nws_max_f": 35.1,
+    "nws_max_f": 36.0,
     "six_hour_max_f": 35.1,
     "nws_min_f": 34.0,
     "six_hour_min_f": 34.0,
-    "current_f": 34.0,
-    "current_utc": "2026-12-26T12:51:00+00:00",
+    "current_f": 36.0,
+    "current_utc": "2026-12-26T13:51:00+00:00",
     "iem_max_f": 36.0,
     "iem_min_f": 34.0,
     "iem_local_valid": "2026-12-26T08:51:00",
@@ -3711,6 +3771,10 @@
      [
       1798293000,
       35.6
+     ],
+     [
+      1798293120,
+      36.0
      ],
      [
       1798293300,
