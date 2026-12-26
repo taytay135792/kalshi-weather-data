@@ -1,0 +1,62 @@
+{
+ "ecmwf_ifs025": {
+  "chunk_time_length": 104,
+  "crs_wkt": "GEOGCRS[\"WGS 84\",\n    DATUM[\"World Geodetic System 1984\",\n        ELLIPSOID[\"WGS 84\",6378137,298.257223563]],\n    CS[ellipsoidal,2],\n        AXIS[\"latitude\",north],\n        AXIS[\"longitude\",east],\n        ANGLEUNIT[\"degree\",0.0174532925199433]\n    USAGE[\n        SCOPE[\"grid\"],\n        BBOX[-90.0,-180.0,90.0,179.75]]]",
+  "data_end_time": 1799550000,
+  "last_run_availability_time": 1798273339,
+  "last_run_initialisation_time": 1798243200,
+  "last_run_modification_time": 1798273339,
+  "temporal_resolution_seconds": 10800,
+  "update_interval_seconds": 21600
+ },
+ "ecmwf_aifs025_single": {
+  "chunk_time_length": 72,
+  "crs_wkt": "GEOGCRS[\"WGS 84\",\n    DATUM[\"World Geodetic System 1984\",\n        ELLIPSOID[\"WGS 84\",6378137,298.257223563]],\n    CS[ellipsoidal,2],\n        AXIS[\"latitude\",north],\n        AXIS[\"longitude\",east],\n        ANGLEUNIT[\"degree\",0.0174532925199433]\n    USAGE[\n        SCOPE[\"grid\"],\n        BBOX[-90.0,-180.0,90.0,179.75]]]",
+  "data_end_time": 1799560800,
+  "last_run_availability_time": 1798263651,
+  "last_run_initialisation_time": 1798243200,
+  "last_run_modification_time": 1798263651,
+  "temporal_resolution_seconds": 21600,
+  "update_interval_seconds": 21600
+ },
+ "ncep_gfs013": {
+  "chunk_time_length": 481,
+  "crs_wkt": "GEOGCRS[\"WGS 84\",\n    DATUM[\"World Geodetic System 1984\",\n        ELLIPSOID[\"WGS 84\",6378137,298.257223563]],\n    CS[ellipsoidal,2],\n        AXIS[\"latitude\",north],\n        AXIS[\"longitude\",east],\n        ANGLEUNIT[\"degree\",0.0174532925199433]\n    USAGE[\n        SCOPE[\"grid\"],\n        BBOX[-89.912125,-180.0,89.912125,179.88281]]]",
+  "data_end_time": 1799629200,
+  "last_run_availability_time": 1798263019,
+  "last_run_initialisation_time": 1798243200,
+  "last_run_modification_time": 1798263019,
+  "temporal_resolution_seconds": 3600,
+  "update_interval_seconds": 21600
+ },
+ "ncep_hrrr_conus": {
+  "chunk_time_length": 145,
+  "crs_wkt": "PROJCRS[\"Lambert Conic Conformal\",\n    BASEGEOGCRS[\"GCS_Sphere\",\n        DATUM[\"D_Sphere\",\n            ELLIPSOID[\"Sphere\",6371229.0,0.0]]],\n    CONVERSION[\"Lambert Conic Conformal\",\n        METHOD[\"Lambert Conic Conformal (2SP)\"],\n        PARAMETER[\"Latitude of 1st standard parallel\",38.5],\n        PARAMETER[\"Latitude of 2nd standard parallel\",38.5],\n        PARAMETER[\"Latitude of false origin\",0.0],\n        PARAMETER[\"Longitude of false origin\",-97.5]],\n    CS[Cartesian,2],\n        AXIS[\"easting\",east],\n        AXIS[\"northing\",north],\n        LENGTHUNIT[\"metre\",1],\n    USAGE[\n        SCOPE[\"grid\"],\n        BBOX[21.137995,-122.72,47.842403,-60.918]]]",
+  "data_end_time": 1798441200,
+  "last_run_availability_time": 1798271486,
+  "last_run_initialisation_time": 1798264800,
+  "last_run_modification_time": 1798271486,
+  "temporal_resolution_seconds": 3600,
+  "update_interval_seconds": 3600
+ },
+ "ncep_nbm_conus": {
+  "chunk_time_length": 313,
+  "crs_wkt": "PROJCRS[\"Lambert Conic Conformal\",\n    BASEGEOGCRS[\"GCS_Sphere\",\n        DATUM[\"D_Sphere\",\n            ELLIPSOID[\"Sphere\",6371200.0,0.0]]],\n    CONVERSION[\"Lambert Conic Conformal\",\n        METHOD[\"Lambert Conic Conformal (2SP)\"],\n        PARAMETER[\"Latitude of 1st standard parallel\",25.0],\n        PARAMETER[\"Latitude of 2nd standard parallel\",25.0],\n        PARAMETER[\"Latitude of false origin\",0.0],\n        PARAMETER[\"Longitude of false origin\",-95.0]],\n    CS[Cartesian,2],\n        AXIS[\"easting\",east],\n        AXIS[\"northing\",north],\n        LENGTHUNIT[\"metre\",1],\n    USAGE[\n        SCOPE[\"grid\"],\n        BBOX[19.228985,-126.27699,54.372913,-59.042786]]]",
+  "data_end_time": 1799218800,
+  "last_run_availability_time": 1798268920,
+  "last_run_initialisation_time": 1798264800,
+  "last_run_modification_time": 1798268920,
+  "temporal_resolution_seconds": 3600,
+  "update_interval_seconds": 3600
+ },
+ "dwd_icon": {
+  "chunk_time_length": 253,
+  "crs_wkt": "GEOGCRS[\"ICON Native Grid\",\n    DATUM[\"Sphere\",\n        ELLIPSOID[\"Sphere\",6371229,0]],\n    CS[ellipsoidal,2],\n        AXIS[\"latitude\",north],\n        AXIS[\"longitude\",east],\n        ANGLEUNIT[\"degree\",0.0174532925199433]]",
+  "data_end_time": 1798894800,
+  "last_run_availability_time": 1798263166,
+  "last_run_initialisation_time": 1798243200,
+  "last_run_modification_time": 1798263166,
+  "temporal_resolution_seconds": 3600,
+  "update_interval_seconds": 21600
+ }
+}
