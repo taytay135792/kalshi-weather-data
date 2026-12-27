@@ -1,5 +1,5 @@
 {
- "generated_at_utc": "2026-12-27T10:20:01+00:00",
+ "generated_at_utc": "2026-12-27T10:30:01+00:00",
  "mode": "obs",
  "note": "Weather only. Observations since the start of each city's climate day (local standard time), latest hourly model curves and LAMP.",
  "cities": {
@@ -1508,14 +1508,22 @@
      [
       1798362300,
       41.0
+     ],
+     [
+      1798365900,
+      39.2
+     ],
+     [
+      1798366200,
+      39.2
      ]
     ],
     "nws_max_f": 41.0,
     "six_hour_max_f": null,
     "nws_min_f": 39.0,
     "six_hour_min_f": null,
-    "current_f": 41.0,
-    "current_utc": "2026-12-27T09:05:00+00:00",
+    "current_f": 39.2,
+    "current_utc": "2026-12-27T10:10:00+00:00",
     "iem_max_f": 41.0,
     "iem_min_f": 39.0,
     "iem_local_valid": "2026-12-27T03:53:00",
@@ -3181,6 +3189,107 @@
       ]
      ]
     },
+    "hrrr": {
+     "model_id": "ncep_hrrr_conus",
+     "points": [
+      [
+       1798347600,
+       38.0
+      ],
+      [
+       1798351200,
+       38.8
+      ],
+      [
+       1798354800,
+       37.7
+      ],
+      [
+       1798358400,
+       37.0
+      ],
+      [
+       1798362000,
+       35.7
+      ],
+      [
+       1798365600,
+       34.8
+      ],
+      [
+       1798369200,
+       34.4
+      ],
+      [
+       1798372800,
+       34.0
+      ],
+      [
+       1798376400,
+       34.5
+      ],
+      [
+       1798380000,
+       37.6
+      ],
+      [
+       1798383600,
+       40.6
+      ],
+      [
+       1798387200,
+       43.7
+      ],
+      [
+       1798390800,
+       45.9
+      ],
+      [
+       1798394400,
+       47.3
+      ],
+      [
+       1798398000,
+       47.4
+      ],
+      [
+       1798401600,
+       46.8
+      ],
+      [
+       1798405200,
+       45.3
+      ],
+      [
+       1798408800,
+       42.4
+      ],
+      [
+       1798412400,
+       40.3
+      ],
+      [
+       1798416000,
+       40.8
+      ],
+      [
+       1798419600,
+       40.9
+      ],
+      [
+       1798423200,
+       41.2
+      ],
+      [
+       1798426800,
+       41.6
+      ],
+      [
+       1798430400,
+       40.8
+      ]
+     ]
+    },
     "rrfs": {
      "model_id": "ncep_rrfs_conus",
      "points": [
@@ -3514,79 +3623,79 @@
       ],
       [
        1798362000,
-       41.5
+       42.7
       ],
       [
        1798365600,
-       40.9
+       41.8
       ],
       [
        1798369200,
-       39.9
+       40.6
       ],
       [
        1798372800,
-       39.3
+       40.1
       ],
       [
        1798376400,
-       39.9
+       40.2
       ],
       [
        1798380000,
-       39.9
+       40.0
       ],
       [
        1798383600,
-       39.9
+       40.0
       ],
       [
        1798387200,
-       41.3
+       41.0
       ],
       [
        1798390800,
-       43.1
+       43.5
       ],
       [
        1798394400,
-       43.8
+       44.6
       ],
       [
        1798398000,
-       44.3
+       44.4
       ],
       [
        1798401600,
-       44.2
+       44.4
       ],
       [
        1798405200,
-       44.1
+       44.3
       ],
       [
        1798408800,
-       44.1
+       44.0
       ],
       [
        1798412400,
-       44.2
+       44.0
       ],
       [
        1798416000,
-       44.0
+       44.1
       ],
       [
        1798419600,
-       44.0
+       43.9
       ],
       [
        1798423200,
-       43.8
+       43.6
       ],
       [
        1798426800,
-       41.8
+       43.2
       ],
       [
        1798430400,
@@ -3892,7 +4001,6 @@
   "Chicago curve hrrr dropped: identical to gfs (the data source is substituting one model for another)",
   "Miami curve hrrr dropped: identical to gfs (the data source is substituting one model for another)",
   "Phoenix curve hrrr dropped: identical to gfs (the data source is substituting one model for another)",
-  "NYC low curve hrrr dropped: identical to gfs (the data source is substituting one model for another)",
   "Atlanta low curve hrrr dropped: identical to gfs (the data source is substituting one model for another)"
  ]
 }
