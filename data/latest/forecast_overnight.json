@@ -1,6 +1,6 @@
 {
  "target_date": "2026-12-28",
- "generated_at_utc": "2026-12-28T06:30:28+00:00",
+ "generated_at_utc": "2026-12-28T07:30:28+00:00",
  "note": "Weather only. Daily highs and lows are for the NWS climate day (midnight to midnight local standard time). Entries named '<city> low' are daily LOW markets.",
  "cities": {
   "Boston": {
@@ -13,7 +13,7 @@
     },
     "rrfs": {
      "model_id": "ncep_rrfs_conus",
-     "max_f": 52.7,
+     "max_f": 51.8,
      "hours": 24
     },
     "nbm_om": {
@@ -255,8 +255,8 @@
     }
    },
    "nbm": {
-    "source": "https://nomads.ncep.noaa.gov/pub/data/nccf/com/blend/prod/blend.20261228/05/text/blend_nbstx.t05z",
-    "run_utc": "2026-12-28T05:00:00+00:00",
+    "source": "https://nomads.ncep.noaa.gov/pub/data/nccf/com/blend/prod/blend.20261228/06/text/blend_nbstx.t06z",
+    "run_utc": "2026-12-28T06:00:00+00:00",
     "age_hours": 1.5,
     "max_f": 53.0,
     "sd_f": 2.0
@@ -264,7 +264,7 @@
    "gfs_mos": {
     "source": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=MAVBOS&limit=1&fmt=text",
     "run_utc": "2026-12-28T00:00:00+00:00",
-    "age_hours": 6.5,
+    "age_hours": 7.5,
     "max_f": 49.0,
     "sd_f": null
    },
@@ -280,8 +280,8 @@
     "hourly_max_f": 53
    },
    "summary": {
-    "models_mean_f": 51.1,
-    "models_sd_f": 1.4,
+    "models_mean_f": 51.0,
+    "models_sd_f": 1.3,
     "models_count": 10,
     "ensemble_mean_f": 51.2,
     "ensemble_sd_f": 2.3,
@@ -298,12 +298,12 @@
    "models": {
     "gfs": {
      "model_id": "ncep_gfs_seamless",
-     "max_f": 71.0,
+     "max_f": 69.1,
      "hours": 24
     },
     "rrfs": {
      "model_id": "ncep_rrfs_conus",
-     "max_f": 70.6,
+     "max_f": 69.7,
      "hours": 24
     },
     "nbm_om": {
@@ -545,8 +545,8 @@
     }
    },
    "nbm": {
-    "source": "https://nomads.ncep.noaa.gov/pub/data/nccf/com/blend/prod/blend.20261228/05/text/blend_nbstx.t05z",
-    "run_utc": "2026-12-28T05:00:00+00:00",
+    "source": "https://nomads.ncep.noaa.gov/pub/data/nccf/com/blend/prod/blend.20261228/06/text/blend_nbstx.t06z",
+    "run_utc": "2026-12-28T06:00:00+00:00",
     "age_hours": 1.5,
     "max_f": 71.0,
     "sd_f": 2.0
@@ -554,7 +554,7 @@
    "gfs_mos": {
     "source": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=MAVLAX&limit=1&fmt=text",
     "run_utc": "2026-12-28T00:00:00+00:00",
-    "age_hours": 6.5,
+    "age_hours": 7.5,
     "max_f": 73.0,
     "sd_f": null
    },
@@ -565,13 +565,13 @@
    "nws": {
     "daytime_high_f": 71,
     "period_name": "Monday",
-    "short_forecast": "Partly Sunny then Light Rain Likely",
-    "forecast_updated": "2026-12-27T23:07:00+00:00",
-    "hourly_max_f": 71
+    "short_forecast": "Mostly Cloudy then Light Rain Likely",
+    "forecast_updated": "2026-12-28T06:26:46+00:00",
+    "hourly_max_f": 70
    },
    "summary": {
-    "models_mean_f": 68.9,
-    "models_sd_f": 2.5,
+    "models_mean_f": 68.6,
+    "models_sd_f": 2.4,
     "models_count": 10,
     "ensemble_mean_f": 68.7,
     "ensemble_sd_f": 1.9,
@@ -588,12 +588,12 @@
    "models": {
     "gfs": {
      "model_id": "ncep_gfs_seamless",
-     "max_f": 47.4,
+     "max_f": 49.1,
      "hours": 24
     },
     "rrfs": {
      "model_id": "ncep_rrfs_conus",
-     "max_f": 48.1,
+     "max_f": 49.1,
      "hours": 24
     },
     "nbm_om": {
@@ -835,8 +835,8 @@
     }
    },
    "nbm": {
-    "source": "https://nomads.ncep.noaa.gov/pub/data/nccf/com/blend/prod/blend.20261228/05/text/blend_nbstx.t05z",
-    "run_utc": "2026-12-28T05:00:00+00:00",
+    "source": "https://nomads.ncep.noaa.gov/pub/data/nccf/com/blend/prod/blend.20261228/06/text/blend_nbstx.t06z",
+    "run_utc": "2026-12-28T06:00:00+00:00",
     "age_hours": 1.5,
     "max_f": 50.0,
     "sd_f": 3.0
@@ -844,7 +844,7 @@
    "gfs_mos": {
     "source": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=MAVNYC&limit=1&fmt=text",
     "run_utc": "2026-12-28T00:00:00+00:00",
-    "age_hours": 6.5,
+    "age_hours": 7.5,
     "max_f": 50.0,
     "sd_f": null
    },
@@ -853,15 +853,15 @@
     "error": "KNYC block not found"
    },
    "nws": {
-    "daytime_high_f": 49,
+    "daytime_high_f": 50,
     "period_name": "Monday",
     "short_forecast": "Rain",
-    "forecast_updated": "2026-12-27T18:22:48+00:00",
-    "hourly_max_f": 48
+    "forecast_updated": "2026-12-28T06:55:02+00:00",
+    "hourly_max_f": 49
    },
    "summary": {
-    "models_mean_f": 46.1,
-    "models_sd_f": 1.6,
+    "models_mean_f": 46.4,
+    "models_sd_f": 1.9,
     "models_count": 10,
     "ensemble_mean_f": 46.9,
     "ensemble_sd_f": 3.4,
@@ -870,7 +870,7 @@
     "nbm_sd_f": 3.0,
     "gfs_mos_max_f": 50.0,
     "nam_mos_max_f": null,
-    "nws_high_f": 49
+    "nws_high_f": 50
    }
   },
   "Chicago": {
@@ -878,12 +878,12 @@
    "models": {
     "gfs": {
      "model_id": "ncep_gfs_seamless",
-     "max_f": 42.1,
+     "max_f": 41.8,
      "hours": 24
     },
     "rrfs": {
      "model_id": "ncep_rrfs_conus",
-     "max_f": 40.4,
+     "max_f": 41.4,
      "hours": 24
     },
     "nbm_om": {
@@ -1125,16 +1125,16 @@
     }
    },
    "nbm": {
-    "source": "https://nomads.ncep.noaa.gov/pub/data/nccf/com/blend/prod/blend.20261228/05/text/blend_nbstx.t05z",
-    "run_utc": "2026-12-28T05:00:00+00:00",
-    "age_hours": 1.5,
+    "source": "https://nomads.ncep.noaa.gov/pub/data/nccf/com/blend/prod/blend.20261228/06/text/blend_nbstx.t06z",
+    "run_utc": "2026-12-28T06:00:00+00:00",
+    "age_hours": 1.6,
     "max_f": 41.0,
     "sd_f": 1.0
    },
    "gfs_mos": {
     "source": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=MAVMDW&limit=1&fmt=text",
     "run_utc": "2026-12-28T00:00:00+00:00",
-    "age_hours": 6.5,
+    "age_hours": 7.6,
     "max_f": 45.0,
     "sd_f": null
    },
@@ -1143,15 +1143,15 @@
     "error": "KMDW block not found"
    },
    "nws": {
-    "daytime_high_f": 43,
+    "daytime_high_f": 41,
     "period_name": "Monday",
     "short_forecast": "Patchy Fog then Mostly Cloudy",
-    "forecast_updated": "2026-12-28T05:25:54+00:00",
+    "forecast_updated": "2026-12-28T06:20:52+00:00",
     "hourly_max_f": 41
    },
    "summary": {
-    "models_mean_f": 40.1,
-    "models_sd_f": 2.1,
+    "models_mean_f": 40.2,
+    "models_sd_f": 2.2,
     "models_count": 10,
     "ensemble_mean_f": 40.6,
     "ensemble_sd_f": 1.2,
@@ -1160,7 +1160,7 @@
     "nbm_sd_f": 1.0,
     "gfs_mos_max_f": 45.0,
     "nam_mos_max_f": null,
-    "nws_high_f": 43
+    "nws_high_f": 41
    }
   },
   "Miami": {
@@ -1173,7 +1173,7 @@
     },
     "rrfs": {
      "model_id": "ncep_rrfs_conus",
-     "max_f": 67.7,
+     "max_f": 67.1,
      "hours": 24
     },
     "nbm_om": {
@@ -1415,16 +1415,16 @@
     }
    },
    "nbm": {
-    "source": "https://nomads.ncep.noaa.gov/pub/data/nccf/com/blend/prod/blend.20261228/05/text/blend_nbstx.t05z",
-    "run_utc": "2026-12-28T05:00:00+00:00",
-    "age_hours": 1.5,
+    "source": "https://nomads.ncep.noaa.gov/pub/data/nccf/com/blend/prod/blend.20261228/06/text/blend_nbstx.t06z",
+    "run_utc": "2026-12-28T06:00:00+00:00",
+    "age_hours": 1.6,
     "max_f": 73.0,
     "sd_f": 2.0
    },
    "gfs_mos": {
     "source": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=MAVMIA&limit=1&fmt=text",
     "run_utc": "2026-12-28T00:00:00+00:00",
-    "age_hours": 6.5,
+    "age_hours": 7.6,
     "max_f": 71.0,
     "sd_f": null
    },
@@ -1433,15 +1433,15 @@
     "error": "KMIA block not found"
    },
    "nws": {
-    "daytime_high_f": 72,
+    "daytime_high_f": 73,
     "period_name": "Monday",
     "short_forecast": "Sunny",
-    "forecast_updated": "2026-12-27T20:31:57+00:00",
-    "hourly_max_f": 70
+    "forecast_updated": "2026-12-28T06:31:39+00:00",
+    "hourly_max_f": 71
    },
    "summary": {
     "models_mean_f": 68.6,
-    "models_sd_f": 1.0,
+    "models_sd_f": 1.1,
     "models_count": 10,
     "ensemble_mean_f": 68.9,
     "ensemble_sd_f": 2.3,
@@ -1450,7 +1450,7 @@
     "nbm_sd_f": 2.0,
     "gfs_mos_max_f": 71.0,
     "nam_mos_max_f": null,
-    "nws_high_f": 72
+    "nws_high_f": 73
    }
   },
   "Phoenix": {
@@ -1458,12 +1458,12 @@
    "models": {
     "gfs": {
      "model_id": "ncep_gfs_seamless",
-     "max_f": 75.3,
+     "max_f": 74.9,
      "hours": 24
     },
     "rrfs": {
      "model_id": "ncep_rrfs_conus",
-     "max_f": 72.4,
+     "max_f": 73.5,
      "hours": 24
     },
     "nbm_om": {
@@ -1705,8 +1705,8 @@
     }
    },
    "nbm": {
-    "source": "https://nomads.ncep.noaa.gov/pub/data/nccf/com/blend/prod/blend.20261228/05/text/blend_nbstx.t05z",
-    "run_utc": "2026-12-28T05:00:00+00:00",
+    "source": "https://nomads.ncep.noaa.gov/pub/data/nccf/com/blend/prod/blend.20261228/06/text/blend_nbstx.t06z",
+    "run_utc": "2026-12-28T06:00:00+00:00",
     "age_hours": 1.6,
     "max_f": 73.0,
     "sd_f": 2.0
@@ -1714,7 +1714,7 @@
    "gfs_mos": {
     "source": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=MAVPHX&limit=1&fmt=text",
     "run_utc": "2026-12-28T00:00:00+00:00",
-    "age_hours": 6.6,
+    "age_hours": 7.6,
     "max_f": 70.0,
     "sd_f": null
    },
@@ -1726,11 +1726,11 @@
     "daytime_high_f": 73,
     "period_name": "Monday",
     "short_forecast": "Mostly Sunny",
-    "forecast_updated": "2026-12-28T04:47:47+00:00",
+    "forecast_updated": "2026-12-28T06:32:35+00:00",
     "hourly_max_f": 73
    },
    "summary": {
-    "models_mean_f": 71.8,
+    "models_mean_f": 71.9,
     "models_sd_f": 1.5,
     "models_count": 10,
     "ensemble_mean_f": 70.2,
@@ -1749,12 +1749,12 @@
    "models": {
     "gfs": {
      "model_id": "ncep_gfs_seamless",
-     "min_f": 42.2,
+     "min_f": 42.3,
      "hours": 24
     },
     "rrfs": {
      "model_id": "ncep_rrfs_conus",
-     "min_f": 39.2,
+     "min_f": 40.5,
      "hours": 24
     },
     "nbm_om": {
@@ -1996,38 +1996,35 @@
     }
    },
    "nbm": {
-    "source": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=NBSNYC&limit=1&fmt=text",
-    "run_utc": "2026-12-28T00:00:00+00:00",
-    "age_hours": 6.6,
-    "min_f": 44.0,
-    "sd_f": 2.0
+    "source": "https://nomads.ncep.noaa.gov/pub/data/nccf/com/blend/prod/blend.20261228/06/text/blend_nbstx.t06z",
+    "run_utc": "2026-12-28T06:00:00+00:00",
+    "age_hours": 1.6,
+    "min_f": null,
+    "sd_f": null
    },
    "gfs_mos": {
     "source": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=MAVNYC&limit=1&fmt=text",
     "run_utc": "2026-12-28T00:00:00+00:00",
-    "age_hours": 6.6,
+    "age_hours": 7.6,
     "min_f": null,
     "sd_f": null
    },
    "nws": {
-    "overnight_low_f": 44,
-    "period_name": "Tonight",
-    "short_forecast": "Light Rain",
-    "forecast_updated": "2026-12-27T18:22:48+00:00",
+    "forecast_updated": "2026-12-28T06:55:02+00:00",
     "hourly_min_f": 45
    },
    "summary": {
     "kind": "low",
-    "models_mean_f": 41.4,
-    "models_sd_f": 2.2,
+    "models_mean_f": 41.5,
+    "models_sd_f": 2.1,
     "models_count": 10,
     "ensemble_mean_f": 41.3,
     "ensemble_sd_f": 2.3,
     "ensemble_members": 143,
-    "nbm_min_f": 44.0,
-    "nbm_sd_f": 2.0,
+    "nbm_min_f": null,
+    "nbm_sd_f": null,
     "gfs_mos_min_f": null,
-    "nws_low_f": 44
+    "nws_low_f": null
    }
   },
   "Atlanta low": {
@@ -2041,7 +2038,7 @@
     },
     "rrfs": {
      "model_id": "ncep_rrfs_conus",
-     "min_f": 35.3,
+     "min_f": 33.5,
      "hours": 24
     },
     "nbm_om": {
@@ -2283,8 +2280,8 @@
     }
    },
    "nbm": {
-    "source": "https://nomads.ncep.noaa.gov/pub/data/nccf/com/blend/prod/blend.20261228/05/text/blend_nbstx.t05z",
-    "run_utc": "2026-12-28T05:00:00+00:00",
+    "source": "https://nomads.ncep.noaa.gov/pub/data/nccf/com/blend/prod/blend.20261228/06/text/blend_nbstx.t06z",
+    "run_utc": "2026-12-28T06:00:00+00:00",
     "age_hours": 1.6,
     "min_f": null,
     "sd_f": null
@@ -2294,13 +2291,13 @@
     "error": "KATL block not found"
    },
    "nws": {
-    "forecast_updated": "2026-12-28T04:41:30+00:00",
+    "forecast_updated": "2026-12-28T06:26:18+00:00",
     "hourly_min_f": 37
    },
    "summary": {
     "kind": "low",
-    "models_mean_f": 35.6,
-    "models_sd_f": 1.8,
+    "models_mean_f": 35.4,
+    "models_sd_f": 1.9,
     "models_count": 10,
     "ensemble_mean_f": 34.7,
     "ensemble_sd_f": 1.9,
