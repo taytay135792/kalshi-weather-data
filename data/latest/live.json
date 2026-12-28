@@ -1,5 +1,5 @@
 {
- "generated_at_utc": "2026-12-28T20:17:49+00:00",
+ "generated_at_utc": "2026-12-28T20:27:49+00:00",
  "mode": "obs",
  "note": "Weather only. Observations since the start of each city's climate day (local standard time), latest hourly model curves and LAMP.",
  "cities": {
@@ -245,17 +245,29 @@
      [
       1798486080,
       48.0
+     ],
+     [
+      1798488000,
+      48.2
+     ],
+     [
+      1798488180,
+      48.0
+     ],
+     [
+      1798488300,
+      48.2
      ]
     ],
     "nws_max_f": 48.2,
     "six_hour_max_f": 48.0,
     "nws_min_f": 39.2,
     "six_hour_min_f": 39.9,
-    "current_f": 48.0,
-    "current_utc": "2026-12-28T19:28:00+00:00",
+    "current_f": 48.2,
+    "current_utc": "2026-12-28T20:05:00+00:00",
     "iem_max_f": 48.0,
     "iem_min_f": 40.0,
-    "iem_local_valid": "2026-12-28T15:03:00",
+    "iem_local_valid": "2026-12-28T15:14:00",
     "iem_tmpf": 48.0,
     "iem_same_day": true,
     "high_so_far_f": 48.2,
@@ -823,21 +835,28 @@
      [
       1798486500,
       66.2
+     ],
+     [
+      1798488000,
+      69.8
+     ],
+     [
+      1798488300,
+      69.8
      ]
     ],
-    "nws_max_f": 66.2,
+    "nws_max_f": 69.8,
     "six_hour_max_f": 61.0,
     "nws_min_f": 50.0,
     "six_hour_min_f": 50.0,
-    "current_f": 66.2,
-    "current_utc": "2026-12-28T19:35:00+00:00",
+    "current_f": 69.8,
+    "current_utc": "2026-12-28T20:05:00+00:00",
     "iem_max_f": 69.0,
     "iem_min_f": 50.0,
     "iem_local_valid": "2026-12-28T11:53:00",
     "iem_tmpf": 69.0,
     "iem_same_day": true,
-    "iem_max_rejected": true,
-    "high_so_far_f": 66.2,
+    "high_so_far_f": 69.8,
     "low_so_far_f": 50.0
    },
    "curves": {
@@ -1336,7 +1355,7 @@
     "current_utc": "2026-12-28T19:34:00+00:00",
     "iem_max_f": 46.0,
     "iem_min_f": 43.0,
-    "iem_local_valid": "2026-12-28T15:12:00",
+    "iem_local_valid": "2026-12-28T15:19:00",
     "iem_tmpf": 45.0,
     "iem_same_day": true,
     "high_so_far_f": 46.0,
@@ -2498,6 +2517,14 @@
      [
       1798486500,
       66.2
+     ],
+     [
+      1798488000,
+      66.2
+     ],
+     [
+      1798488300,
+      66.2
      ]
     ],
     "nws_max_f": 66.9,
@@ -2505,7 +2532,7 @@
     "nws_min_f": 59.0,
     "six_hour_min_f": 59.0,
     "current_f": 66.2,
-    "current_utc": "2026-12-28T19:35:00+00:00",
+    "current_utc": "2026-12-28T20:05:00+00:00",
     "iem_max_f": 67.0,
     "iem_min_f": 59.0,
     "iem_local_valid": "2026-12-28T14:53:00",
