@@ -1,5 +1,5 @@
 {
- "generated_at_utc": "2026-12-30T18:37:35+00:00",
+ "generated_at_utc": "2026-12-30T18:47:34+00:00",
  "mode": "obs",
  "note": "Weather only. Observations since the start of each city's climate day (local standard time), latest hourly model curves and LAMP.",
  "cities": {
@@ -280,9 +280,9 @@
      ]
     ],
     "nws_max_f": 37.4,
-    "six_hour_max_f": 34.0,
+    "six_hour_max_f": 37.0,
     "nws_min_f": 30.2,
-    "six_hour_min_f": 33.1,
+    "six_hour_min_f": 30.9,
     "current_f": 37.0,
     "current_utc": "2026-12-30T17:54:00+00:00",
     "iem_max_f": 37.0,
@@ -890,9 +890,9 @@
      ]
     ],
     "nws_max_f": 57.9,
-    "six_hour_max_f": null,
+    "six_hour_max_f": 57.9,
     "nws_min_f": 53.6,
-    "six_hour_min_f": null,
+    "six_hour_min_f": 54.0,
     "current_f": 57.9,
     "current_utc": "2026-12-30T17:53:00+00:00",
     "iem_max_f": 58.0,
@@ -1210,31 +1210,27 @@
    },
    "lamp": {
     "source": "IEM mos.json model=LAV",
-    "runtime": "2026-12-30 17:00",
+    "runtime": "2026-12-30 18:00",
     "points": [
-     [
-      1798653600,
-      57.0
-     ],
      [
       1798657200,
       59.0
      ],
      [
       1798660800,
-      59.0
+      58.0
      ],
      [
       1798664400,
-      60.0
+      59.0
      ],
      [
       1798668000,
-      61.0
+      60.0
      ],
      [
       1798671600,
-      59.0
+      60.0
      ],
      [
       1798675200,
@@ -1242,7 +1238,7 @@
      ],
      [
       1798678800,
-      60.0
+      59.0
      ],
      [
       1798682400,
@@ -1254,7 +1250,7 @@
      ],
      [
       1798689600,
-      61.0
+      60.0
      ],
      [
       1798693200,
@@ -1266,12 +1262,12 @@
      ],
      [
       1798700400,
-      61.0
+      60.0
      ]
     ],
-    "hours": 14,
+    "hours": 13,
     "max_f": 61.0,
-    "min_f": 57.0,
+    "min_f": 58.0,
     "covers_full_day": true
    }
   },
@@ -1384,7 +1380,7 @@
      ]
     ],
     "nws_max_f": 43.0,
-    "six_hour_max_f": 39.0,
+    "six_hour_max_f": 44.1,
     "nws_min_f": 32.0,
     "six_hour_min_f": 32.0,
     "current_f": 43.0,
@@ -1394,7 +1390,7 @@
     "iem_local_valid": "2026-12-30T12:51:00",
     "iem_tmpf": 43.0,
     "iem_same_day": true,
-    "high_so_far_f": 44.0,
+    "high_so_far_f": 44.1,
     "low_so_far_f": 32.0
    },
    "curves": {
@@ -1938,9 +1934,9 @@
      ]
     ],
     "nws_max_f": 39.9,
-    "six_hour_max_f": null,
+    "six_hour_max_f": 39.9,
     "nws_min_f": 26.6,
-    "six_hour_min_f": null,
+    "six_hour_min_f": 27.0,
     "current_f": 39.9,
     "current_utc": "2026-12-30T17:53:00+00:00",
     "iem_max_f": 40.0,
@@ -2258,12 +2254,8 @@
    },
    "lamp": {
     "source": "IEM mos.json model=LAV",
-    "runtime": "2026-12-30 17:00",
+    "runtime": "2026-12-30 18:00",
     "points": [
-     [
-      1798653600,
-      39.0
-     ],
      [
       1798657200,
       41.0
@@ -2274,7 +2266,7 @@
      ],
      [
       1798664400,
-      40.0
+      41.0
      ],
      [
       1798668000,
@@ -2286,7 +2278,7 @@
      ],
      [
       1798675200,
-      36.0
+      37.0
      ],
      [
       1798678800,
@@ -2306,12 +2298,12 @@
      ],
      [
       1798693200,
-      33.0
+      34.0
      ]
     ],
-    "hours": 12,
+    "hours": 11,
     "max_f": 41.0,
-    "min_f": 33.0,
+    "min_f": 34.0,
     "covers_full_day": true
    }
   },
@@ -2553,12 +2545,12 @@
     "six_hour_min_f": 57.0,
     "current_f": 60.8,
     "current_utc": "2026-12-30T17:55:00+00:00",
-    "iem_max_f": 60.8,
+    "iem_max_f": 61.0,
     "iem_min_f": 57.0,
-    "iem_local_valid": "2026-12-30T12:53:00",
-    "iem_tmpf": 60.0,
+    "iem_local_valid": "2026-12-30T13:41:00",
+    "iem_tmpf": 61.0,
     "iem_same_day": true,
-    "high_so_far_f": 60.8,
+    "high_so_far_f": 61.0,
     "low_so_far_f": 57.0
    },
    "curves": {
@@ -2868,27 +2860,23 @@
    },
    "lamp": {
     "source": "IEM mos.json model=LAV",
-    "runtime": "2026-12-30 17:00",
+    "runtime": "2026-12-30 18:00",
     "points": [
      [
-      1798653600,
+      1798657200,
       62.0
      ],
      [
-      1798657200,
-      64.0
-     ],
-     [
       1798660800,
-      64.0
+      62.0
      ],
      [
       1798664400,
-      65.0
+      63.0
      ],
      [
       1798668000,
-      64.0
+      62.0
      ],
      [
       1798671600,
@@ -2896,7 +2884,7 @@
      ],
      [
       1798675200,
-      64.0
+      63.0
      ],
      [
       1798678800,
@@ -2904,19 +2892,19 @@
      ],
      [
       1798682400,
-      64.0
+      63.0
      ],
      [
       1798686000,
-      64.0
+      63.0
      ],
      [
       1798689600,
       64.0
      ]
     ],
-    "hours": 11,
-    "max_f": 65.0,
+    "hours": 10,
+    "max_f": 64.0,
     "min_f": 62.0,
     "covers_full_day": true
    }
@@ -3592,17 +3580,17 @@
      ]
     ],
     "nws_max_f": 43.0,
-    "six_hour_max_f": 39.0,
+    "six_hour_max_f": 44.1,
     "nws_min_f": 32.0,
     "six_hour_min_f": 32.0,
     "current_f": 43.0,
     "current_utc": "2026-12-30T17:51:00+00:00",
     "iem_max_f": 44.0,
     "iem_min_f": 32.0,
-    "iem_local_valid": "2026-12-30T12:51:00",
-    "iem_tmpf": 43.0,
+    "iem_local_valid": "2026-12-30T13:51:00",
+    "iem_tmpf": 44.0,
     "iem_same_day": true,
-    "high_so_far_f": 44.0,
+    "high_so_far_f": 44.1,
     "low_so_far_f": 32.0
    },
    "curves": {
@@ -4490,27 +4478,23 @@
    },
    "lamp": {
     "source": "IEM mos.json model=LAV",
-    "runtime": "2026-12-30 17:00",
+    "runtime": "2026-12-30 18:00",
     "points": [
      [
-      1798653600,
-      48.0
-     ],
-     [
       1798657200,
-      49.0
+      51.0
      ],
      [
       1798660800,
-      50.0
+      51.0
      ],
      [
       1798664400,
-      49.0
+      50.0
      ],
      [
       1798668000,
-      47.0
+      48.0
      ],
      [
       1798671600,
@@ -4518,7 +4502,7 @@
      ],
      [
       1798675200,
-      42.0
+      43.0
      ],
      [
       1798678800,
@@ -4526,7 +4510,7 @@
      ],
      [
       1798682400,
-      39.0
+      40.0
      ],
      [
       1798686000,
@@ -4537,8 +4521,8 @@
       38.0
      ]
     ],
-    "hours": 11,
-    "max_f": 50.0,
+    "hours": 10,
+    "max_f": 51.0,
     "min_f": 38.0,
     "covers_full_day": true
    }
