@@ -1,6 +1,6 @@
 {
- "generated_at_utc": "2026-12-30T11:10:13+00:00",
- "mode": "obs",
+ "generated_at_utc": "2026-12-30T11:20:13+00:00",
+ "mode": "am",
  "note": "Weather only. Observations since the start of each city's climate day (local standard time), latest hourly model curves and LAMP.",
  "cities": {
   "Boston": {
@@ -1011,7 +1011,7 @@
     "current_utc": "2026-12-30T10:40:00+00:00",
     "iem_max_f": 39.0,
     "iem_min_f": 32.0,
-    "iem_local_valid": "2026-12-30T05:59:00",
+    "iem_local_valid": "2026-12-30T06:09:00",
     "iem_tmpf": 33.0,
     "iem_same_day": true,
     "high_so_far_f": 39.0,
@@ -2371,6 +2371,10 @@
      [
       1798624260,
       48.9
+     ],
+     [
+      1798627860,
+      48.9
      ]
     ],
     "nws_max_f": 51.8,
@@ -2378,7 +2382,7 @@
     "nws_min_f": 48.9,
     "six_hour_min_f": null,
     "current_f": 48.9,
-    "current_utc": "2026-12-30T09:51:00+00:00",
+    "current_utc": "2026-12-30T10:51:00+00:00",
     "iem_max_f": 51.0,
     "iem_min_f": 49.0,
     "iem_local_valid": "2026-12-30T03:51:00",
@@ -2855,7 +2859,7 @@
     "current_utc": "2026-12-30T10:40:00+00:00",
     "iem_max_f": 39.0,
     "iem_min_f": 32.0,
-    "iem_local_valid": "2026-12-30T05:59:00",
+    "iem_local_valid": "2026-12-30T06:20:00",
     "iem_tmpf": 33.0,
     "iem_same_day": true,
     "high_so_far_f": 39.0,
