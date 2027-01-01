@@ -1,5 +1,5 @@
 {
- "generated_at_utc": "2027-01-01T12:20:52+00:00",
+ "generated_at_utc": "2027-01-01T12:30:53+00:00",
  "mode": "obs",
  "note": "Weather only. Observations since the start of each city's climate day (local standard time), latest hourly model curves and LAMP.",
  "cities": {
@@ -2564,14 +2564,22 @@
      [
       1798804260,
       51.1
+     ],
+     [
+      1798805100,
+      51.8
+     ],
+     [
+      1798805400,
+      51.8
      ]
     ],
     "nws_max_f": 53.6,
     "six_hour_max_f": null,
     "nws_min_f": 51.1,
     "six_hour_min_f": null,
-    "current_f": 51.1,
-    "current_utc": "2027-01-01T11:51:00+00:00",
+    "current_f": 51.8,
+    "current_utc": "2027-01-01T12:10:00+00:00",
     "iem_max_f": 53.0,
     "iem_min_f": 51.0,
     "iem_local_valid": "2027-01-01T04:51:00",
