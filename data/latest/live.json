@@ -1,5 +1,5 @@
 {
- "generated_at_utc": "2027-01-02T01:29:43+00:00",
+ "generated_at_utc": "2027-01-02T01:39:44+00:00",
  "mode": "obs",
  "note": "Weather only. Observations since the start of each city's climate day (local standard time), latest hourly model curves and LAMP.",
  "cities": {
@@ -672,28 +672,24 @@
    },
    "lamp": {
     "source": "IEM mos.json model=LAV",
-    "runtime": "2027-01-02 00:00",
+    "runtime": "2027-01-02 01:00",
     "points": [
-     [
-      1798851600,
-      36.0
-     ],
      [
       1798855200,
       35.0
      ],
      [
       1798858800,
-      35.0
+      34.0
      ],
      [
       1798862400,
-      35.0
+      34.0
      ]
     ],
-    "hours": 4,
-    "max_f": 36.0,
-    "min_f": 35.0,
+    "hours": 3,
+    "max_f": 35.0,
+    "min_f": 34.0,
     "covers_full_day": true
    }
   },
@@ -3360,12 +3356,8 @@
    },
    "lamp": {
     "source": "IEM mos.json model=LAV",
-    "runtime": "2027-01-02 00:00",
+    "runtime": "2027-01-02 01:00",
     "points": [
-     [
-      1798851600,
-      68.0
-     ],
      [
       1798855200,
       67.0
@@ -3376,12 +3368,12 @@
      ],
      [
       1798862400,
-      66.0
+      65.0
      ]
     ],
-    "hours": 4,
-    "max_f": 68.0,
-    "min_f": 66.0,
+    "hours": 3,
+    "max_f": 67.0,
+    "min_f": 65.0,
     "covers_full_day": true
    }
   },
