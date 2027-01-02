@@ -1,6 +1,6 @@
 {
  "target_date": "2027-01-02",
- "generated_at_utc": "2027-01-02T07:45:12+00:00",
+ "generated_at_utc": "2027-01-02T08:30:09+00:00",
  "note": "Weather only. Daily highs and lows are for the NWS climate day (midnight to midnight local standard time). Entries named '<city> low' are daily LOW markets.",
  "cities": {
   "Boston": {
@@ -8,7 +8,7 @@
    "models": {
     "gfs": {
      "model_id": "ncep_gfs_seamless",
-     "max_f": 37.3,
+     "max_f": 37.4,
      "hours": 24
     },
     "rrfs": {
@@ -255,7 +255,7 @@
     }
    },
    "nbm": {
-    "source": "https://nomads.ncep.noaa.gov/pub/data/nccf/com/blend/prod/blend.20270102/06/text/blend_nbstx.t06z",
+    "source": "https://nomads.ncep.noaa.gov/pub/data/nccf/com/blend/prod/blend.20270102/07/text/blend_nbstx.t07z",
     "run_utc": null,
     "age_hours": null,
     "max_f": null,
@@ -298,7 +298,7 @@
    "models": {
     "gfs": {
      "model_id": "ncep_gfs_seamless",
-     "max_f": 59.1,
+     "max_f": 58.9,
      "hours": 24
     },
     "rrfs": {
@@ -545,7 +545,7 @@
     }
    },
    "nbm": {
-    "source": "https://nomads.ncep.noaa.gov/pub/data/nccf/com/blend/prod/blend.20270102/06/text/blend_nbstx.t06z",
+    "source": "https://nomads.ncep.noaa.gov/pub/data/nccf/com/blend/prod/blend.20270102/07/text/blend_nbstx.t07z",
     "run_utc": null,
     "age_hours": null,
     "max_f": null,
@@ -570,7 +570,7 @@
     "hourly_max_f": 62
    },
    "summary": {
-    "models_mean_f": 60.5,
+    "models_mean_f": 60.4,
     "models_sd_f": 1.5,
     "models_count": 10,
     "ensemble_mean_f": 60.5,
@@ -588,7 +588,7 @@
    "models": {
     "gfs": {
      "model_id": "ncep_gfs_seamless",
-     "max_f": 38.9,
+     "max_f": 38.7,
      "hours": 24
     },
     "rrfs": {
@@ -835,7 +835,7 @@
     }
    },
    "nbm": {
-    "source": "https://nomads.ncep.noaa.gov/pub/data/nccf/com/blend/prod/blend.20270102/06/text/blend_nbstx.t06z",
+    "source": "https://nomads.ncep.noaa.gov/pub/data/nccf/com/blend/prod/blend.20270102/07/text/blend_nbstx.t07z",
     "run_utc": null,
     "age_hours": null,
     "max_f": null,
@@ -878,7 +878,7 @@
    "models": {
     "gfs": {
      "model_id": "ncep_gfs_seamless",
-     "max_f": 38.9,
+     "max_f": 39.1,
      "hours": 24
     },
     "rrfs": {
@@ -1125,7 +1125,7 @@
     }
    },
    "nbm": {
-    "source": "https://nomads.ncep.noaa.gov/pub/data/nccf/com/blend/prod/blend.20270102/06/text/blend_nbstx.t06z",
+    "source": "https://nomads.ncep.noaa.gov/pub/data/nccf/com/blend/prod/blend.20270102/07/text/blend_nbstx.t07z",
     "run_utc": null,
     "age_hours": null,
     "max_f": null,
@@ -1168,7 +1168,7 @@
    "models": {
     "gfs": {
      "model_id": "ncep_gfs_seamless",
-     "max_f": 76.3,
+     "max_f": 76.2,
      "hours": 24
     },
     "rrfs": {
@@ -1415,7 +1415,7 @@
     }
    },
    "nbm": {
-    "source": "https://nomads.ncep.noaa.gov/pub/data/nccf/com/blend/prod/blend.20270102/06/text/blend_nbstx.t06z",
+    "source": "https://nomads.ncep.noaa.gov/pub/data/nccf/com/blend/prod/blend.20270102/07/text/blend_nbstx.t07z",
     "run_utc": null,
     "age_hours": null,
     "max_f": null,
@@ -1458,7 +1458,7 @@
    "models": {
     "gfs": {
      "model_id": "ncep_gfs_seamless",
-     "max_f": 65.1,
+     "max_f": 66.4,
      "hours": 24
     },
     "rrfs": {
@@ -1705,7 +1705,7 @@
     }
    },
    "nbm": {
-    "source": "https://nomads.ncep.noaa.gov/pub/data/nccf/com/blend/prod/blend.20270102/06/text/blend_nbstx.t06z",
+    "source": "https://nomads.ncep.noaa.gov/pub/data/nccf/com/blend/prod/blend.20270102/07/text/blend_nbstx.t07z",
     "run_utc": null,
     "age_hours": null,
     "max_f": null,
@@ -1726,12 +1726,12 @@
     "daytime_high_f": 64,
     "period_name": "Saturday",
     "short_forecast": "Chance Showers And Thunderstorms",
-    "forecast_updated": "2027-01-02T06:32:53+00:00",
+    "forecast_updated": "2027-01-02T07:27:17+00:00",
     "hourly_max_f": 64
    },
    "summary": {
-    "models_mean_f": 62.6,
-    "models_sd_f": 1.3,
+    "models_mean_f": 62.8,
+    "models_sd_f": 1.6,
     "models_count": 10,
     "ensemble_mean_f": 61.2,
     "ensemble_sd_f": 1.4,
@@ -1749,7 +1749,7 @@
    "models": {
     "gfs": {
      "model_id": "ncep_gfs_seamless",
-     "min_f": 30.4,
+     "min_f": 30.5,
      "hours": 24
     },
     "rrfs": {
@@ -1996,7 +1996,7 @@
     }
    },
    "nbm": {
-    "source": "https://nomads.ncep.noaa.gov/pub/data/nccf/com/blend/prod/blend.20270102/06/text/blend_nbstx.t06z",
+    "source": "https://nomads.ncep.noaa.gov/pub/data/nccf/com/blend/prod/blend.20270102/07/text/blend_nbstx.t07z",
     "run_utc": null,
     "age_hours": null,
     "min_f": null,
@@ -2015,7 +2015,7 @@
    },
    "summary": {
     "kind": "low",
-    "models_mean_f": 30.8,
+    "models_mean_f": 30.9,
     "models_sd_f": 1.7,
     "models_count": 10,
     "ensemble_mean_f": 29.5,
@@ -2033,7 +2033,7 @@
    "models": {
     "gfs": {
      "model_id": "ncep_gfs_seamless",
-     "min_f": 44.2,
+     "min_f": 45.3,
      "hours": 24
     },
     "rrfs": {
@@ -2280,7 +2280,7 @@
     }
    },
    "nbm": {
-    "source": "https://nomads.ncep.noaa.gov/pub/data/nccf/com/blend/prod/blend.20270102/06/text/blend_nbstx.t06z",
+    "source": "https://nomads.ncep.noaa.gov/pub/data/nccf/com/blend/prod/blend.20270102/07/text/blend_nbstx.t07z",
     "run_utc": null,
     "age_hours": null,
     "min_f": null,
@@ -2296,8 +2296,8 @@
    },
    "summary": {
     "kind": "low",
-    "models_mean_f": 43.2,
-    "models_sd_f": 2.7,
+    "models_mean_f": 43.3,
+    "models_sd_f": 2.8,
     "models_count": 10,
     "ensemble_mean_f": 43.0,
     "ensemble_sd_f": 3.6,
